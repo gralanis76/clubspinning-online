@@ -1,0 +1,30 @@
+# Secretos y configuraciones locales
+.env
+.env.*
+!.env.example
+config/*.local.json
+config/studio.json
+config/channels.json
+
+# Salidas en tiempo de ejecución y estado
+outbox/
+out/
+state/
+logs/
+*.log
+*.jsonl
+
+# Python / pytest / cachés / sistema operativo
+__pycache__/
+*.py[cod]
+*$py.class
+.pytest_cache/
+.coverage
+htmlcov/
+.venv/
+venv/
+*.egg-info/
+dist/
+build/
+.DS_Store
+Thumbs.db

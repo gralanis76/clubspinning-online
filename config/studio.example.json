@@ -1,0 +1,80 @@
+{
+  "schema_version": "1.0",
+  "studio_id": "club-spinning-cumbres",
+  "nombre": "Club Spinning Cumbres",
+  "marca_corta": "Club Spinning",
+  "sitio_web": "https://clubspinning.online",
+  "ciudad": "Monterrey",
+  "estado": "Nuevo León",
+  "colonia": "Cumbres (Plaza Kune)",
+  "codigo_postal": "64349",
+  "zona_influencia": "Cumbres, Patio Lincoln, Cumbres Elite, Mitras Poniente y Puerta de Hierro (radio 3–5 km)",
+  "direccion": "Plaza Kune, Local 208-A (frente a Patio Lincoln), Cumbres, Monterrey, Nuevo León",
+  "referencia_ubicacion": "Frente a Patio Lincoln, sobre Av. Abraham Lincoln / Cumbres; estacionamiento gratis en Plaza Kune",
+  "google_maps_url": "https://maps.google.com/?q=25.7646903,-100.4123466",
+  "geo": {
+    "latitude": 25.7646903,
+    "longitude": -100.4123466
+  },
+  "google_tag_id": "AW-1059777596",
+  "timezone": "America/Monterrey",
+  "horarios": {
+    "lunes_a_viernes": "Mañanas 6:00, 7:00, 8:00 y 9:00 AM | Tardes 6:00, 7:00 y 8:00 PM",
+    "sabado": "Consultar rodadas especiales en WhatsApp",
+    "domingo": "Descanso / rodadas temáticas mensuales",
+    "resumen": "Lun–Vie Mañanas 6, 7, 8 y 9 AM | Tardes 6, 7 y 8 PM (40 min)"
+  },
+  "url_reservas": "https://clubspinning.online/#horarios",
+  "url_horarios": "https://clubspinning.online/#horarios",
+  "url_blog": "https://clubspinning.online/blog",
+  "whatsapp_e164": "+528110352529",
+  "whatsapp_url_base": "https://wa.me/528110352529",
+  "instagram_handle": "@clubspinning.online",
+  "facebook_page_name": "Club Spinning Cumbres",
+  "capacidad_bicis": 12,
+  "duracion_clase_min": 40,
+  "oferta_primera_clase": "1ra Clase Muestra GRATIS + $0 Costo de Inscripción (grupos boutique de máximo 12 bicis, 40 min)",
+  "requisitos_primera_visita": "Llega 10–15 minutos antes para ajustar tu bici a tu estatura; no necesitas calzado especial, trae tenis cómodos y botella de agua.",
+  "utm_defaults": {
+    "utm_medium": "organic",
+    "utm_campaign_prefix": "clubspinning",
+    "wp_source": "blog",
+    "ig_source": "instagram",
+    "fb_source": "facebook"
+  },
+  "hashtags_locales": [
+    "#SpinningMonterrey",
+    "#SpinningCumbres",
+    "#PlazaKune",
+    "#IndoorCyclingMTY",
+    "#ClubSpinningCumbres",
+    "#CardioMonterrey",
+    "#FitnessCumbres",
+    "#CiclismoIndoor"
+  ],
+  "palabras_clave_dm": {
+    "PRUEBA": {
+      "keyword": "PRUEBA",
+      "intent": "Reservar 1ra Clase Muestra GRATIS en Plaza Kune, Cumbres",
+      "respuesta_corta": "¡Qué gusto verte rodar en Plaza Kune! ¿Prefieres turno Mañana (6, 7, 8 o 9 AM) o Tarde (6, 7 u 8 PM) para apartar tu 1ra Clase Muestra GRATIS?",
+      "cta_siguiente_paso": "Confirma tu horario y te reservamos una de nuestras 12 bicis con $0 inscripción."
+    },
+    "HORARIOS": {
+      "keyword": "HORARIOS",
+      "intent": "Consultar disponibilidad de clases de 40 minutos en Cumbres",
+      "respuesta_corta": "Rodamos Lunes a Viernes en clases de 40 min: Mañanas 6, 7, 8 y 9 AM (Plan Morning Rider $1,150/mes) y Tardes 6, 7 y 8 PM. ¿Qué horario te queda mejor?",
+      "cta_siguiente_paso": "Dinos tu turno favorito y te confirmamos lugares disponibles en sala al momento."
+    },
+    "BICI": {
+      "keyword": "BICI",
+      "intent": "Dudas de principiantes sobre ajuste de bici, calzado y nivel",
+      "respuesta_corta": "No necesitas experiencia previa ni calzado especial: puedes venir con tus tenis deportivos y tu coach ajusta tu bici a tu medida desde el minuto 1 (máximo 12 bicis).",
+      "cta_siguiente_paso": "Dinos si prefieres mañana o tarde para apartar tu primera clase muestra gratis."
+    }
+  },
+  "aliados_locales": [
+    "Cafeterías y locales vecinos en Plaza Kune y Patio Lincoln",
+    "Fisioterapeutas y nutriólogos deportivos en zona Cumbres",
+    "Comunidades de mamás y profesionistas en Cumbres / Puerta de Hierro"
+  ]
+}

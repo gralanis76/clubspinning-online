@@ -1,0 +1,2439 @@
+{
+  "schema_version": "1.0",
+  "clusters": [
+    {
+      "id": "principiantes_tecnica",
+      "nombre": "Principiantes y Técnica",
+      "objetivo": "Eliminar miedo inicial y facilitar la primera clase presencial"
+    },
+    {
+      "id": "salud_rendimiento",
+      "nombre": "Salud, Ciencia y Rendimiento",
+      "objetivo": "Educar sobre cardio, potencia, recuperación y constancia"
+    },
+    {
+      "id": "guia_local_comunidad",
+      "nombre": "Guía Local y Comunidad Presencial",
+      "objetivo": "Captar búsquedas locales y convertir tráfico en asistentes al estudio"
+    },
+    {
+      "id": "musica_mindset_retos",
+      "nombre": "Música, Mindset y Retos de Estudio",
+      "objetivo": "Generar Sends/Compartidos y retención con rodadas temáticas"
+    }
+  ],
+  "topics": [
+    {
+      "id": "spin-001",
+      "slug": "ajuste-bici-primera-clase-spinning",
+      "cluster": "principiantes_tecnica",
+      "cluster_nombre": "Principiantes y Técnica",
+      "wp_template_type": "post_infografia",
+      "titulo": "Cómo ajustar tu bicicleta de spinning en 4 pasos antes de tu primera clase",
+      "meta_description": "Aprende a ajustar altura del sillín, distancia al manubrio y calas antes de tu primera clase de spinning en Club Spinning Cumbres.",
+      "palabra_clave_principal": "cómo ajustar bicicleta de spinning",
+      "palabras_clave_secundarias": [
+        "primera clase de spinning",
+        "ajuste sillín indoor cycling",
+        "spinning principiantes Cumbres (Plaza Kune)"
+      ],
+      "resumen_ejecutivo": "Un ajuste ergonómico correcto evita molestias en rodillas y zona lumbar desde el primer minuto. Sigue estos cuatro puntos de referencia en el estudio antes de iniciar tu rodada de 40 minutos.",
+      "introduccion": "El mayor freno de quienes quieren probar su primera clase presencial de spinning es pensar que no aguantarán la postura o que terminarán con dolor de rodilla. En nueve de cada diez casos, la incomodidad no proviene de la condición física, sino de un sillín demasiado bajo o un manubrio mal alineado. En Club Spinning Cumbres te acompañamos quince minutos antes de cada turno para calibrar tu bici y que solo te concentres en disfrutar la música.",
+      "secciones": [
+        {
+          "subtitulo": "1. Altura del sillín alineada con tu cresta ilíaca",
+          "contenido": "Colócate de pie junto a la bicicleta y sube o baja el poste del asiento hasta que quede a la altura de la parte superior de tu hueso de la cadera. Al subirte y colocar el pedal en el punto más bajo, tu rodilla debe mantener una ligera flexión de 25 a 30 grados sin bloquearse.",
+          "punto_accion": "Pide al instructor verificar el número de poste en tu primera visita para recordarlo en tus siguientes rodadas."
+        },
+        {
+          "subtitulo": "2. Distancia horizontal entre sillín y manubrio",
+          "contenido": "Apoya el antebrazo desde la punta del sillín hacia el manubrio: la distancia ideal equivale aproximadamente al largo de tu codo a la punta de los dedos. Con los pedales paralelos al piso, la rótula de la pierna delantera debe caer alineada sobre el eje del pedal.",
+          "punto_accion": "Desliza el carro del asiento hasta sentir peso equilibrado en los isquiones y cero tensión en muñecas."
+        },
+        {
+          "subtitulo": "3. Altura del manubrio y ajuste seguro del calzado",
+          "contenido": "Si estás empezando o tienes poca movilidad lumbar, coloca el manubrio ligeramente por encima del nivel del sillín para cuidar cuello y espalda baja. Asegura tus tenis en la jaula o engancha las calas SPD que prestamos en recepción para repartir fuerza al empujar y jalar.",
+          "punto_accion": "Llega 15 minutos antes a tu clase muestra en Cumbres (Plaza Kune) para probar sin prisa tu talla de calzado SPD."
+        }
+      ],
+      "faq": [
+        {
+          "pregunta": "¿Necesito comprar tenis especiales para mi primera clase?",
+          "respuesta": "No. En Club Spinning Cumbres prestamos tenis con calas SPD sin costo en tu clase de prueba y nuestras bicis también cuentan con jaula ajustable para tus tenis deportivos."
+        },
+        {
+          "pregunta": "¿Qué pasa si no recuerdo cómo mover los seguros de la bici?",
+          "respuesta": "Nuestro equipo de recepción e instructores realizan el ajuste personalizado contigo antes de apagar las luces de la sala."
+        },
+        {
+          "pregunta": "¿El ajuste cambia si entreno de pie en la bici?",
+          "respuesta": "No se modifica durante la clase; una altura correcta permite tanto pedalear sentado como elevar la cadera en montaña sin golpear el manubrio."
+        }
+      ],
+      "cta_estudio_local": "Ven a comprobar cómo se siente rodar en una bici calibrada para tu estatura en nuestra sala de Cumbres (Plaza Kune). Envía la palabra BICI por DM o aparta tu clase muestra presencial hoy.",
+      "dm_keyword": "BICI",
+      "infografia": {
+        "titulo": "Checklist de Ajuste de Bici en 4 Pasos",
+        "subtitulo": "Calibración ergonómica en 3 minutos antes de rodar",
+        "metrica_destacada": "25°–30° de flexión óptima de rodilla en punto muerto inferior",
+        "pasos": [
+          {
+            "numero": "01",
+            "titulo": "Sillín a la cadera",
+            "detalle": "Nivela el asiento con la cresta ilíaca de pie; flexión suave de 25°–30° al pedalear."
+          },
+          {
+            "numero": "02",
+            "titulo": "Distancia codo-dedos",
+            "detalle": "Mide del borde del sillín al manubrio y alinea la rótula sobre el eje del pedal."
+          },
+          {
+            "numero": "03",
+            "titulo": "Manubrio cómodo",
+            "detalle": "Súbelo 2–3 cm sobre el sillín en tus primeras rodadas para relajar hombros y cuello."
+          },
+          {
+            "numero": "04",
+            "titulo": "Pie firme en pedal",
+            "detalle": "Ajusta calas SPD o correa de jaula sobre el metatarso antes de añadir resistencia."
+          }
+        ],
+        "alt_text": "Infografía de 4 pasos para ajustar la bicicleta de spinning: altura de sillín, distancia al manubrio, altura del manubrio y sujeción del pie.",
+        "archivo_svg_sugerido": "infografia-spin-001.svg",
+        "imagen_url_ejemplo": "https://clubspinning.online/blog/assets/spin-001-card.jpg"
+      },
+      "video": {
+        "titulo": "Ajusta tu bici en 60 segundos antes de rodar",
+        "plataforma_externa": "YouTube Shorts",
+        "youtube_embed_url": "https://www.youtube.com/embed/clubspinning-spin-001",
+        "reel_video_url_ejemplo": "https://clubspinning.online/media-preview/spin-001-reel.mp4",
+        "cover_url_ejemplo": "https://clubspinning.online/blog/assets/spin-001-cover.jpg",
+        "duracion_segundos": 32,
+        "hook_3s": "¿Sientes molestia en rodillas al hacer spinning? Casi siempre es este ajuste de 30 segundos.",
+        "musica_mood": "House melódico 124 BPM con pulso constante",
+        "guion_escenas": [
+          {
+            "tiempo": "0:00–0:04",
+            "visual": "Primer plano del instructor junto a una bici en sala iluminada en Cumbres (Plaza Kune)",
+            "audio_texto": "Antes de tu primera rodada, nunca subas a la bici sin revisar estos 4 puntos."
+          },
+          {
+            "tiempo": "0:04–0:14",
+            "visual": "Demostración rápida de altura de sillín a la cadera y medición con antebrazo",
+            "audio_texto": "Uno: sillín a tu cadera. Dos: distancia de tu codo al manubrio para cuidar rodillas."
+          },
+          {
+            "tiempo": "0:14–0:24",
+            "visual": "Detalle de ajuste de manubrio y colocación de tenis con cala SPD",
+            "audio_texto": "Tres: manubrio cómodo. Cuatro: pie firme en el pedal o cala SPD prestada."
+          },
+          {
+            "tiempo": "0:24–0:32",
+            "visual": "Toma amplia de grupo pedaleando sonriendo en sala",
+            "audio_texto": "Nosotros te la ajustamos 15 min antes. Comenta o envía BICI por DM y ven a probar."
+          }
+        ]
+      },
+      "carousel": {
+        "total_slides": 7,
+        "slides": [
+          {
+            "numero": 1,
+            "encabezado": "Ajusta tu bici en 4 pasos",
+            "cuerpo": "Evita dolor de rodillas y lumbar desde tu primera rodada presencial.",
+            "visual_nota": "Portada limpia sobre bici en sala oscura con luz cálida."
+          },
+          {
+            "numero": 2,
+            "encabezado": "Paso 1: Altura del sillín",
+            "cuerpo": "Alinéalo con tu cadera de pie; abajo tu rodilla queda con flexión suave de 25°.",
+            "visual_nota": "Diagrama lateral señalando cresta ilíaca y ángulo de rodilla."
+          },
+          {
+            "numero": 3,
+            "encabezado": "Paso 2: Sillín adelante/atrás",
+            "cuerpo": "Mide del pico del sillín al manubrio con tu antebrazo y dedos.",
+            "visual_nota": "Instructor midiendo distancia con antebrazo."
+          },
+          {
+            "numero": 4,
+            "encabezado": "Paso 3: Altura del manubrio",
+            "cuerpo": "Si vas empezando, déjalo un poco más alto que el sillín para liberar hombros.",
+            "visual_nota": "Zoom a perilla numerada del poste frontal."
+          },
+          {
+            "numero": 5,
+            "encabezado": "Paso 4: Ajuste del pie",
+            "cuerpo": "Apoya el metatarso sobre el eje del pedal; prestamos tenis con calas SPD.",
+            "visual_nota": "Primer plano de calzado ajustado en pedal."
+          },
+          {
+            "numero": 6,
+            "encabezado": "Guarda tus números",
+            "cuerpo": "Anota tus medidas (ej. Sillín 14 / Manubrio 6) para llegar directo a tu bici.",
+            "visual_nota": "Tarjeta visual con ejemplo de medidas."
+          },
+          {
+            "numero": 7,
+            "encabezado": "¿Listo para tu primera rodada?",
+            "cuerpo": "En Cumbres (Plaza Kune) ajustamos tu bici 15 min antes. Envía BICI por DM para apartar lugar.",
+            "visual_nota": "Foto del estudio y botón visual DM BICI."
+          }
+        ]
+      },
+      "stories": {
+        "tema_dia": "Ajuste sin miedo para tu primera clase presencial",
+        "frames": [
+          {
+            "frame": 1,
+            "tipo": "apertura",
+            "texto_pantalla": "¿Te frena probar spinning por no saber ajustar la bici? Hoy te resolvemos esa duda en 15 minutos.",
+            "sticker": "Ubicación: Plaza Kune, Cumbres, Monterrey"
+          },
+          {
+            "frame": 2,
+            "tipo": "encuesta",
+            "texto_pantalla": "Si vinieras esta semana, ¿qué te gustaría resolver primero?",
+            "sticker": "Encuesta: Ajuste de bici / Tenis SPD"
+          },
+          {
+            "frame": 3,
+            "tipo": "valor",
+            "texto_pantalla": "Tip rápido: el sillín va a la altura de tu hueso de la cadera, nunca más bajo.",
+            "sticker": "Cupos hoy: Bicis disponibles mañana y tarde"
+          },
+          {
+            "frame": 4,
+            "tipo": "cta",
+            "texto_pantalla": "Escríbenos BICI por DM o toca el enlace y llega 15 min antes para tu ajuste personalizado.",
+            "sticker": "Enlace: Clase de prueba"
+          }
+        ]
+      },
+      "facebook": {
+        "gancho_comunidad": "Muchos vecinos de Cumbres (Plaza Kune) nos preguntan si necesitan experiencia previa o equipo especial para su primera clase de spinning.",
+        "pregunta_debate": "Cuando probaste bicicleta fija por primera vez, ¿qué ajuste te costó más trabajo: altura del sillín o la resistencia?",
+        "evento_titulo": "Rodada de Inducción y Ajuste Personalizado — Principiantes Cumbres (Plaza Kune)",
+        "evento_horario": "Sábado 10:30 h (llegar 10:15 h para ajuste de bici)",
+        "evento_cupos": 12
+      },
+      "hashtags_tema": [
+        "#TecnicaSpinning",
+        "#PrimeraRodada",
+        "#AjusteDeBici"
+      ],
+      "estado": "pendiente"
+    },
+    {
+      "id": "spin-002",
+      "slug": "que-llevar-primera-rodada-45-minutos",
+      "cluster": "principiantes_tecnica",
+      "cluster_nombre": "Principiantes y Técnica",
+      "wp_template_type": "articulo_educativo",
+      "titulo": "Qué llevar y cómo preparar tu primera rodada de 40 minutos sin nervios",
+      "meta_description": "Guía práctica para tu primera clase de spinning de 40 minutos: ropa ideal, hidratación, llegada 15 min antes y clase muestra en Cumbres (Plaza Kune).",
+      "palabra_clave_principal": "qué llevar a clase de spinning",
+      "palabras_clave_secundarias": [
+        "primera rodada 40 minutos",
+        "ropa para spinning indoor",
+        "clase muestra spinning Monterrey"
+      ],
+      "resumen_ejecutivo": "Preparar tu primera clase de indoor cycling es sencillo cuando sabes exactamente qué empacar, qué comer ligero antes y qué esperar durante los 40 minutos de sesión.",
+      "introduccion": "Dar el paso de reservar tu primera bicicleta en un estudio físico suele venir acompañado de pequeñas dudas prácticas: qué ropa usar, cuánto tiempo antes llegar o qué hacer si necesitas bajar el ritmo a mitad de una canción. En Club Spinning Cumbres diseñamos una experiencia amigable donde cada persona controla su perilla de resistencia mientras comparte la energía de una sala de 12 bicis.",
+      "secciones": [
+        {
+          "subtitulo": "Ropa cómoda, botella de agua y lo que el estudio incluye",
+          "contenido": "Elige licras o shorts ajustados para evitar rozaduras con el sillín y una playera transpirable. Trae una botella reutilizable de al menos 750 ml; en nuestra sala de Cumbres (Plaza Kune) te incluimos toalla de mano, casilleros y préstamo de tenis con calas SPD.",
+          "punto_accion": "Prepara tu mochila desde la noche anterior con agua, cambio ligero y liga para el cabello si lo usas largo."
+        },
+        {
+          "subtitulo": "Hidratación y snack ligero 60 minutos antes",
+          "contenido": "Evita entrenar completamente en ayunas si es tu primera vez o justo después de una comida pesada. Un plátano, medio pan tostado o un puñado pequeño de nueces una hora antes te dará energía estable durante los 40 minutos.",
+          "punto_accion": "Toma sorbos pequeños de agua cada dos canciones sin esperar a sentir sed."
+        },
+        {
+          "subtitulo": "Tu ritmo vale más que la velocidad del grupo",
+          "contenido": "En la sala nadie juzga tu nivel: el instructor marca intervalos de cadencia y resistencia sugerida, pero tú decides cuándo girar un cuarto de vuelta menos o recuperar sentado. Terminar tus primeros 40 minutos con buenas sensaciones es la mejor victoria.",
+          "punto_accion": "Llega 15 minutos antes y avisa en recepción que es tu primera rodada para recibir bienvenida guiada."
+        }
+      ],
+      "faq": [
+        {
+          "pregunta": "¿Puedo descansar sentado si la coreografía es de pie?",
+          "respuesta": "Sí, por supuesto. Siempre puedes permanecer sentado manteniendo una resistencia moderada y volver a incorporarte cuando te sientas cómodo."
+        },
+        {
+          "pregunta": "¿Cuánto dura exactamente la clase?",
+          "respuesta": "La rodada dura 40 minutos efectivos incluyendo calentamiento inicial, bloques de ritmo y montaña, más 4 minutos finales de estiramiento."
+        },
+        {
+          "pregunta": "¿Hay regaderas y lockers en el estudio?",
+          "respuesta": "Contamos con lockers para tus pertenencias, vestidores y amenidades básicas para que puedas regresar a tu oficina o casa en Cumbres (Plaza Kune)."
+        }
+      ],
+      "cta_estudio_local": "¿Listo para vivir tus primeros 40 minutos sobre la bici? Reserva tu clase muestra presencial en Cumbres (Plaza Kune) enviando PRUEBA por DM o eligiendo turno en línea.",
+      "dm_keyword": "PRUEBA",
+      "infografia": {
+        "titulo": "Kit Esencial para tu Primera Rodada",
+        "subtitulo": "Qué traer de casa y qué te prestamos en estudio",
+        "metrica_destacada": "15 min de anticipación = ingreso tranquilo y bici ajustada",
+        "pasos": [
+          {
+            "numero": "01",
+            "titulo": "Ropa transpirable",
+            "detalle": "Shorts o leggings cómodos sin costuras gruesas y playera ligera."
+          },
+          {
+            "numero": "02",
+            "titulo": "Botella de 750 ml",
+            "detalle": "Tenemos estación de rellenado de agua purificada antes de entrar a sala."
+          },
+          {
+            "numero": "03",
+            "titulo": "Calzado incluido",
+            "detalle": "Te prestamos tenis con calas SPD en tu primera clase o traes tenis deportivos."
+          },
+          {
+            "numero": "04",
+            "titulo": "Llega 15 min antes",
+            "detalle": "Tiempo clave para check-in, locker y ajuste personalizado con tu coach."
+          }
+        ],
+        "alt_text": "Guía visual de qué llevar a tu primera clase de spinning de 40 minutos: ropa deportiva, agua, calzado SPD prestado y llegada 15 minutos antes.",
+        "archivo_svg_sugerido": "infografia-spin-002.svg",
+        "imagen_url_ejemplo": "https://clubspinning.online/blog/assets/spin-002-card.jpg"
+      },
+      "video": {
+        "titulo": "Checklist de 20 segundos para tu primera clase de spinning",
+        "plataforma_externa": "Instagram Reels",
+        "youtube_embed_url": "https://www.youtube.com/embed/clubspinning-spin-002",
+        "reel_video_url_ejemplo": "https://clubspinning.online/media-preview/spin-002-reel.mp4",
+        "cover_url_ejemplo": "https://clubspinning.online/blog/assets/spin-002-cover.jpg",
+        "duracion_segundos": 28,
+        "hook_3s": "Si mañana es tu primera clase de spinning, solo necesitas meter estas 3 cosas en tu mochila.",
+        "musica_mood": "Pop electrónico motivador 126 BPM",
+        "guion_escenas": [
+          {
+            "tiempo": "0:00–0:04",
+            "visual": "Persona guardando botella y playera en mochila frente a recepción del estudio",
+            "audio_texto": "¿Primera clase de spinning? No compres nada extra, solo trae esto."
+          },
+          {
+            "tiempo": "0:04–0:12",
+            "visual": "Mostrando ropa deportiva, botella de agua y tenis SPD del estudio",
+            "audio_texto": "Ropa cómoda, botella de agua y ganas de moverte. Los tenis SPD y toalla van por nuestra cuenta."
+          },
+          {
+            "tiempo": "0:12–0:21",
+            "visual": "Reloj marcando 15 min antes mientras ajustan la bici",
+            "audio_texto": "Llega quince minutos antes a nuestra sala en Cumbres (Plaza Kune) para ajustar tu bici sin prisas."
+          },
+          {
+            "tiempo": "0:21–0:28",
+            "visual": "Sala lista y luces encendiéndose al inicio de la rodada",
+            "audio_texto": "Envía PRUEBA por DM y aparta tu bici de 40 minutos."
+          }
+        ]
+      },
+      "carousel": {
+        "total_slides": 7,
+        "slides": [
+          {
+            "numero": 1,
+            "encabezado": "Tu primera rodada sin nervios",
+            "cuerpo": "Guía rápida de 40 minutos para principiantes en Cumbres (Plaza Kune).",
+            "visual_nota": "Foto luminosa de recepción y fila de bicis."
+          },
+          {
+            "numero": 2,
+            "encabezado": "1. Qué ponerte",
+            "cuerpo": "Leggings o shorts ajustados y playera fresca que permita transpirar.",
+            "visual_nota": "Iconografía de vestimenta cómoda."
+          },
+          {
+            "numero": 3,
+            "encabezado": "2. Qué incluye el estudio",
+            "cuerpo": "Préstamo de tenis con calas SPD, toalla fresca y locker durante tu clase.",
+            "visual_nota": "Foto de estante con tenis SPD limpios."
+          },
+          {
+            "numero": 4,
+            "encabezado": "3. Qué traer de casa",
+            "cuerpo": "Botella de agua de 750 ml y un snack ligero 1 hora antes de rodar.",
+            "visual_nota": "Botella reutilizable junto a bici."
+          },
+          {
+            "numero": 5,
+            "encabezado": "4. Llega 15 min antes",
+            "cuerpo": "Te explicamos cómo funciona el botón de resistencia y calibramos tu postura.",
+            "visual_nota": "Coach saludando a alumna nueva."
+          },
+          {
+            "numero": 6,
+            "encabezado": "5. Tú mandas en tu bici",
+            "cuerpo": "Si necesitas bajar resistencia o sentarte a recuperar, el ritmo es 100% tuyo.",
+            "visual_nota": "Mano girando suavemente la perilla roja."
+          },
+          {
+            "numero": 7,
+            "encabezado": "Aparta tu clase muestra",
+            "cuerpo": "Escríbenos PRUEBA por DM y elige turno de mañana o tarde en Cumbres (Plaza Kune).",
+            "visual_nota": "Horario resumido y CTA de DM."
+          }
+        ]
+      },
+      "stories": {
+        "tema_dia": "Lo que necesitas (y lo que no) en tu primera visita",
+        "frames": [
+          {
+            "frame": 1,
+            "tipo": "apertura",
+            "texto_pantalla": "¿Primer día en el estudio? Te quitamos el estrés: toalla y tenis SPD ya están listos aquí.",
+            "sticker": "Ubicación: Cumbres (Plaza Kune), Monterrey"
+          },
+          {
+            "frame": 2,
+            "tipo": "encuesta",
+            "texto_pantalla": "¿A qué hora te cuesta menos entrenar?",
+            "sticker": "Encuesta: Mañana 7am / Tarde 7pm"
+          },
+          {
+            "frame": 3,
+            "tipo": "valor",
+            "texto_pantalla": "Solo trae agua, ropa cómoda y llega 15 min antes para tu ajuste tranquilo.",
+            "sticker": "Cupo limitado: 12 bicis por turno"
+          },
+          {
+            "frame": 4,
+            "tipo": "cta",
+            "texto_pantalla": "Manda PRUEBA por DM y te reservamos tu bici de bienvenida hoy mismo.",
+            "sticker": "Enlace: Reserva primera rodada"
+          }
+        ]
+      },
+      "facebook": {
+        "gancho_comunidad": "¿Te gustaría empezar spinning pero te da pena ser la única persona nueva en el salón?",
+        "pregunta_debate": "Quienes ya ruedan con nosotros: ¿qué consejo le darían a alguien que viene a su primera clase esta semana?",
+        "evento_titulo": "Semana de Bienvenida: Clases Muestra de 45 Minutos",
+        "evento_horario": "Lunes a Viernes 08:30 h y 19:00 h",
+        "evento_cupos": 10
+      },
+      "hashtags_tema": [
+        "#SinMiedoAlSpinning",
+        "#ClaseMuestra",
+        "#PrimeraVez"
+      ],
+      "estado": "pendiente"
+    },
+    {
+      "id": "spin-003",
+      "slug": "cadencia-vs-resistencia-proteger-rodillas",
+      "cluster": "principiantes_tecnica",
+      "cluster_nombre": "Principiantes y Técnica",
+      "wp_template_type": "post_video",
+      "titulo": "Cadencia vs. resistencia: domina el botón rojo sin sobrecargar rodillas",
+      "meta_description": "Entiende la relación entre RPM y resistencia en spinning para pedalear con potencia, proteger tus rodillas y aprovechar cada clase.",
+      "palabra_clave_principal": "cadencia y resistencia en spinning",
+      "palabras_clave_secundarias": [
+        "proteger rodillas en spinning",
+        "RPM indoor cycling",
+        "técnica de pedaleo spinning"
+      ],
+      "resumen_ejecutivo": "Pedalear rápido sin carga provoca rebotes en el sillín y estrés articular. Aprende a equilibrar revoluciones por minuto (RPM) y resistencia en la perilla para entrenar seguro.",
+      "introduccion": "Uno de los errores más comunes al iniciar en el ciclismo indoor es dejar la perilla totalmente suelta para alcanzar el ritmo de la canción. Cuando la rueda gira sin freno, tus articulaciones absorben el impacto del rebote y desaprovechas el trabajo muscular. En nuestras clases presenciales de Club Spinning enseñamos desde el minuto uno cómo sentir la carga justa bajo tus pies.",
+      "secciones": [
+        {
+          "subtitulo": "Qué es la cadencia (RPM) y cómo seguir el beat",
+          "contenido": "La cadencia mide cuántas vueltas completas dan tus pedales en un minuto. En planos rápidos solemos trabajar entre 90 y 110 RPM siguiendo el pulso de la música, mientras que en subidas de montaña bajamos entre 60 y 75 RPM con mayor empuje.",
+          "punto_accion": "Si notas que tu cadera rebota sobre el sillín, agrega de inmediato un cuarto o medio giro de resistencia."
+        },
+        {
+          "subtitulo": "La base mínima de resistencia: tu cinturón de seguridad",
+          "contenido": "Nunca ruedes en cero absoluto. Incluso durante el calentamiento o los minutos de recuperación activa debe existir una sensación firme de contacto bajo el pedal para que el músculo cuádriceps e isquiotibial guíen el movimiento de forma redonda.",
+          "punto_accion": "Gira el botón en sentido horario hasta sentir un ligero peso uniforme en toda la circunferencia del pedal."
+        },
+        {
+          "subtitulo": "Subidas de pie sin recargar el peso sobre el manubrio",
+          "contenido": "Al ponerte de pie en montaña, añade resistencia suficiente para sostener tu peso corporal con piernas y abdomen activo, sin colgar las muñecas ni bloquear codos. La cadera se mantiene atrás, cerca de la punta del sillín.",
+          "punto_accion": "Practica transiciones suaves sentado-de pie guiado por nuestros instructores en estudio."
+        }
+      ],
+      "faq": [
+        {
+          "pregunta": "¿El spinning lastima las rodillas si tuve molestias al correr?",
+          "respuesta": "Al ser un ejercicio sin impacto contra el pavimento, suele ser muy amigable con las rodillas siempre que el sillín esté bien ajustado y mantengas resistencia mínima."
+        },
+        {
+          "pregunta": "¿Cuántas vueltas debo girar el botón en una subida?",
+          "respuesta": "Trabajamos por sensaciones del 1 al 10: cada cuarto de giro suma dificultad progresiva según tu propia fuerza del día."
+        },
+        {
+          "pregunta": "¿Las bicis del estudio muestran RPM en consola?",
+          "respuesta": "Sí, además nuestros instructores marcan el ritmo musical exacto para que te sea natural mantener una cadencia estable."
+        }
+      ],
+      "cta_estudio_local": "Aprende a sentir la mezcla exacta de ritmo y resistencia con corrección en vivo de nuestros coaches en Cumbres (Plaza Kune). Manda BICI por DM y agenda tu clase de prueba.",
+      "dm_keyword": "BICI",
+      "infografia": {
+        "titulo": "Zonas de Cadencia y Resistencia",
+        "subtitulo": "Referencia rápida para pedalear redondo y seguro",
+        "metrica_destacada": "60–75 RPM en montaña | 85–110 RPM en plano con carga base",
+        "pasos": [
+          {
+            "numero": "01",
+            "titulo": "Base siempre activa",
+            "detalle": "Nunca pedalees sin resistencia; evita rebotes en sillín y tirones articulares."
+          },
+          {
+            "numero": "02",
+            "titulo": "Plano rápido (90–110 RPM)",
+            "detalle": "Carga ligera-media que te permita acelerar sin perder control del torso."
+          },
+          {
+            "numero": "03",
+            "titulo": "Montaña (60–75 RPM)",
+            "detalle": "Resistencia media-alta; empuja con talón firme y abdomen activado."
+          },
+          {
+            "numero": "04",
+            "titulo": "Transición controlada",
+            "detalle": "Aumenta carga antes de ponerte de pie para sostener el cuerpo con fluidez."
+          }
+        ],
+        "alt_text": "Infografía sobre cadencia RPM y resistencia en spinning para proteger las rodillas en planos y subidas.",
+        "archivo_svg_sugerido": "infografia-spin-003.svg",
+        "imagen_url_ejemplo": "https://clubspinning.online/blog/assets/spin-003-card.jpg"
+      },
+      "video": {
+        "titulo": "El error #1 en spinning que cansa tus rodillas (y cómo corregirlo)",
+        "plataforma_externa": "YouTube Shorts",
+        "youtube_embed_url": "https://www.youtube.com/embed/clubspinning-spin-003",
+        "reel_video_url_ejemplo": "https://clubspinning.online/media-preview/spin-003-reel.mp4",
+        "cover_url_ejemplo": "https://clubspinning.online/blog/assets/spin-003-cover.jpg",
+        "duracion_segundos": 35,
+        "hook_3s": "Si sientes que rebotas en el asiento cuando sube el ritmo, estás cometiendo este error.",
+        "musica_mood": "Tech house energético 125 BPM",
+        "guion_escenas": [
+          {
+            "tiempo": "0:00–0:05",
+            "visual": "Toma lateral mostrando rebote exagerado sin resistencia vs pedaleo estable",
+            "audio_texto": "Pedalear rápido sin resistencia no quema más grasa, solo lastima tus rodillas."
+          },
+          {
+            "tiempo": "0:05–0:15",
+            "visual": "Mano girando el botón rojo un cuarto de vuelta hacia la derecha",
+            "audio_texto": "Esta perilla es tu cinturón de seguridad: siempre mantén base firme bajo tus pies."
+          },
+          {
+            "tiempo": "0:15–0:26",
+            "visual": "Coach corrigiendo postura de montaña de pie con cadera atrás",
+            "audio_texto": "En subidas agrega carga antes de levantarte y deja que las piernas hagan el trabajo."
+          },
+          {
+            "tiempo": "0:26–0:35",
+            "visual": "Grupo en Cumbres (Plaza Kune) pedaleando sincronizado al beat",
+            "audio_texto": "Ven a probar técnica real guiada en estudio. Escribe BICI por DM."
+          }
+        ]
+      },
+      "carousel": {
+        "total_slides": 7,
+        "slides": [
+          {
+            "numero": 1,
+            "encabezado": "Cadencia vs. Resistencia",
+            "cuerpo": "Cómo combinar velocidad y carga para resultados reales sin dolor.",
+            "visual_nota": "Close-up de perilla de resistencia con iluminación neón."
+          },
+          {
+            "numero": 2,
+            "encabezado": "¿Qué es la cadencia?",
+            "cuerpo": "Son tus RPM: qué tan rápido giran tus pies siguiendo el beat musical.",
+            "visual_nota": "Gráfico sencillo de círculo de pedalada."
+          },
+          {
+            "numero": 3,
+            "encabezado": "¿Qué es la resistencia?",
+            "cuerpo": "La tensión del volante que simula inclinación y protege tus articulaciones.",
+            "visual_nota": "Flecha girando perilla en sentido horario."
+          },
+          {
+            "numero": 4,
+            "encabezado": "Señal de alerta: rebote",
+            "cuerpo": "Si tu cadera salta en el sillín, te falta resistencia inmediata.",
+            "visual_nota": "Comparativa postura inestable vs estable."
+          },
+          {
+            "numero": 5,
+            "encabezado": "Plano rápido: 90–110 RPM",
+            "cuerpo": "Carga moderada, torso quieto, respiración fluida por nariz y boca.",
+            "visual_nota": "Instructor en posición 2 sentado."
+          },
+          {
+            "numero": 6,
+            "encabezado": "Montaña: 60–75 RPM",
+            "cuerpo": "Suma carga antes de ponerte de pie y mantén peso sobre el eje trasero.",
+            "visual_nota": "Instructor de pie en posición 3."
+          },
+          {
+            "numero": 7,
+            "encabezado": "Entrena con técnica en vivo",
+            "cuerpo": "Nuestros coaches te guían en cada bloque en Cumbres (Plaza Kune). Envía BICI por DM.",
+            "visual_nota": "Foto de sala y CTA directo."
+          }
+        ]
+      },
+      "stories": {
+        "tema_dia": "El secreto del botón rojo en cada rodada",
+        "frames": [
+          {
+            "frame": 1,
+            "tipo": "apertura",
+            "texto_pantalla": "Mito común: rodar sin resistencia es más fácil. Realidad: te cansas más y cuidas menos tus rodillas.",
+            "sticker": "Ubicación: Club Spinning Cumbres"
+          },
+          {
+            "frame": 2,
+            "tipo": "encuesta",
+            "texto_pantalla": "¿Qué disfrutas más en clase?",
+            "sticker": "Encuesta: Sprints rápidos / Montañas pesadas"
+          },
+          {
+            "frame": 3,
+            "tipo": "valor",
+            "texto_pantalla": "Regla de oro hoy: antes de levantarte del sillín, gira un cuarto extra tu perilla.",
+            "sticker": "Cupos hoy disponibles"
+          },
+          {
+            "frame": 4,
+            "tipo": "cta",
+            "texto_pantalla": "Envía BICI por DM si quieres aprender técnica segura desde tu primera clase muestra.",
+            "sticker": "Enlace: Agenda tu bici"
+          }
+        ]
+      },
+      "facebook": {
+        "gancho_comunidad": "Muchos creen que sudar más significa pedalear a toda velocidad con la bici suelta, pero la verdadera potencia viene del control.",
+        "pregunta_debate": "En clase, ¿eres team sprints veloces en plano o team montañas pesadas con ritmo lento?",
+        "evento_titulo": "Clínica Práctica de Técnica y Potencia en Bici",
+        "evento_horario": "Jueves 19:00 h (turno guiado 40 min)",
+        "evento_cupos": 14
+      },
+      "hashtags_tema": [
+        "#CadenciaYResistencia",
+        "#CuidaTusRodillas",
+        "#TecnicaIndoor"
+      ],
+      "estado": "pendiente"
+    },
+    {
+      "id": "spin-004",
+      "slug": "zonas-frecuencia-cardiaca-spinning-vo2",
+      "cluster": "salud_rendimiento",
+      "cluster_nombre": "Salud, Ciencia y Rendimiento",
+      "wp_template_type": "articulo_educativo",
+      "titulo": "Zonas de frecuencia cardíaca en spinning: quema grasa y mejora tu VO2 máx",
+      "meta_description": "Descubre cómo alternar zonas 2, 3 y 4 en una clase de spinning de 40 minutos para mejorar tu resistencia y capacidad cardiovascular.",
+      "palabra_clave_principal": "zonas de frecuencia cardíaca spinning",
+      "palabras_clave_secundarias": [
+        "beneficios cardiovasculares spinning",
+        "VO2 max ciclismo indoor",
+        "entrenamiento por intervalos spinning"
+      ],
+      "resumen_ejecutivo": "Una clase bien estructurada combina bloques aeróbicos sostenidos con picos cortos de alta intensidad. Entender tus zonas cardíacas te permite progresar sin agotamiento crónico.",
+      "introduccion": "Entrenar al máximo de pulsaciones durante 40 minutos seguidos no es la forma más inteligente de ganar condición física. El diseño inteligente de una rodada alterna esfuerzo y recuperación activa para estimular tanto la eficiencia metabólica como la potencia del corazón. En Club Spinning Cumbres planificamos la curva musical de cada sesión para llevarte por las zonas ideales de manera segura.",
+      "secciones": [
+        {
+          "subtitulo": "Zona 2 y 3: la base aeróbica que sostiene tu energía",
+          "contenido": "Entre el 60% y 80% de tu frecuencia cardíaca máxima construyes capilares, mejoras la oxidación de grasas y enseñas a tus músculos a reciclar lactato. En clase corresponde a tramos donde aún podrías decir una frase corta.",
+          "punto_accion": "Aprovecha los bloques de ritmo estable para respirar profundo y afinar postura."
+        },
+        {
+          "subtitulo": "Zona 4 y picos en Zona 5: el motor de tu VO2 máx",
+          "contenido": "Los sprints de 30 a 45 segundos y las subidas intensas elevan tu pulso al 85%–92%, generando el estímulo que aumenta tu consumo máximo de oxígeno y gasto calórico posterior al entrenamiento.",
+          "punto_accion": "Da tu mejor esfuerzo en los picos sabiendo que enseguida llega un minuto de recuperación guiada."
+        },
+        {
+          "subtitulo": "Cómo medir tu progreso sin obsesionarte con el reloj",
+          "contenido": "Si usas reloj deportivo o banda cardíaca, observarás cómo en tres a cuatro semanas tu pulso baja más rápido durante los descansos. Esa velocidad de recuperación es el mejor indicador de salud cardíaca.",
+          "punto_accion": "Registra tus clases semanales en nuestro estudio y compara cómo te sientes en la cuarta semana."
+        }
+      ],
+      "faq": [
+        {
+          "pregunta": "¿Necesito un smartwatch para hacer spinning?",
+          "respuesta": "No es obligatorio; nuestros coaches traducen las zonas cardíacas a escala de esfuerzo percibido del 1 al 10 durante toda la clase."
+        },
+        {
+          "pregunta": "¿Cuántas calorías se queman aproximadamente en 40 minutos?",
+          "respuesta": "Dependiendo de peso corporal e intensidad, suele oscilar entre 350 y 600 kcal, además de la mejora sostenida en sensibilidad a la insulina y ánimo."
+        },
+        {
+          "pregunta": "¿Es seguro si retomo ejercicio tras meses de oficina?",
+          "respuesta": "Sí, iniciando en zonas 2 y 3 durante las primeras dos semanas y subiendo intensidad progresivamente."
+        }
+      ],
+      "cta_estudio_local": "Siente la diferencia de una clase estructurada científicamente con música que guía tu pulso en Cumbres (Plaza Kune). Envía PRUEBA por DM y reserva tu primera bicicleta.",
+      "dm_keyword": "PRUEBA",
+      "infografia": {
+        "titulo": "Mapa de Zonas Cardíacas en 45 Minutos",
+        "subtitulo": "Cómo se distribuye una rodada equilibrada en estudio",
+        "metrica_destacada": "Alternancia de zonas 2–4 optimiza resistencia y gasto energético",
+        "pasos": [
+          {
+            "numero": "01",
+            "titulo": "Zona 2 (60–70%)",
+            "detalle": "Calentamiento y base aeróbica; respiración cómoda y constante."
+          },
+          {
+            "numero": "02",
+            "titulo": "Zona 3 (70–80%)",
+            "detalle": "Ritmo sostenido; mejora capacidad de trabajo sin fatiga prematura."
+          },
+          {
+            "numero": "03",
+            "titulo": "Zona 4 (80–90%)",
+            "detalle": "Montañas e intervalos intensos; impulsa tu VO2 máx y resistencia."
+          },
+          {
+            "numero": "04",
+            "titulo": "Recuperación activa",
+            "detalle": "Baja carga y respira profundo; aquí se consolida la adaptación cardíaca."
+          }
+        ],
+        "alt_text": "Infografía sobre zonas de frecuencia cardíaca en spinning: zona 2 aeróbica, zona 3 ritmo, zona 4 umbral y recuperación activa.",
+        "archivo_svg_sugerido": "infografia-spin-004.svg",
+        "imagen_url_ejemplo": "https://clubspinning.online/blog/assets/spin-004-card.jpg"
+      },
+      "video": {
+        "titulo": "Por qué no debes ir al 100% toda la clase de spinning",
+        "plataforma_externa": "Instagram Reels",
+        "youtube_embed_url": "https://www.youtube.com/embed/clubspinning-spin-004",
+        "reel_video_url_ejemplo": "https://clubspinning.online/media-preview/spin-004-reel.mp4",
+        "cover_url_ejemplo": "https://clubspinning.online/blog/assets/spin-004-cover.jpg",
+        "duracion_segundos": 30,
+        "hook_3s": "Si terminas tus clases de cardio totalmente fundido todos los días, mira esta gráfica.",
+        "musica_mood": "Electro-pop rítmico 122 BPM",
+        "guion_escenas": [
+          {
+            "tiempo": "0:00–0:05",
+            "visual": "Coach señalando curva de zonas de pulso en pantalla del estudio",
+            "audio_texto": "Entrenar al tope los 40 minutos no es la vía más rápida para mejorar tu condición."
+          },
+          {
+            "tiempo": "0:05–0:15",
+            "visual": "Alumna rodando en ritmo fluido vs bloque intenso de montaña",
+            "audio_texto": "La clave está en alternar base aeróbica en Zona 2–3 con picos cortos en Zona 4."
+          },
+          {
+            "tiempo": "0:15–0:23",
+            "visual": "Minuto de recuperación tomando agua sobre la bici",
+            "audio_texto": "En cada descanso tu corazón aprende a recuperarse más rápido semana a semana."
+          },
+          {
+            "tiempo": "0:23–0:30",
+            "visual": "Cierre energético en sala presencial Cumbres (Plaza Kune)",
+            "audio_texto": "Prueba nuestra programación de 40 min. Envía PRUEBA por DM."
+          }
+        ]
+      },
+      "carousel": {
+        "total_slides": 7,
+        "slides": [
+          {
+            "numero": 1,
+            "encabezado": "Zonas cardíacas en spinning",
+            "cuerpo": "Entrena más inteligente y mejora tu condición en menos semanas.",
+            "visual_nota": "Gráfico de pulso sobre foto de sala."
+          },
+          {
+            "numero": 2,
+            "encabezado": "Zona 2: tu base",
+            "cuerpo": "60–70% FC máx. Quema eficiente y construcción de resistencia sin agotarte.",
+            "visual_nota": "Tarjeta color azul con porcentaje."
+          },
+          {
+            "numero": 3,
+            "encabezado": "Zona 3: ritmo sostenido",
+            "cuerpo": "70–80% FC máx. Ideal para canciones de cadencia continua.",
+            "visual_nota": "Tarjeta verde con ejemplo de RPM."
+          },
+          {
+            "numero": 4,
+            "encabezado": "Zona 4: potencia y VO2 máx",
+            "cuerpo": "80–90% FC máx en intervalos de 30–90 segundos que disparan tu capacidad.",
+            "visual_nota": "Tarjeta naranja con barra de intervalo."
+          },
+          {
+            "numero": 5,
+            "encabezado": "El secreto: recuperar",
+            "cuerpo": "Bajar pulsaciones entre bloques permite repetir picos de calidad.",
+            "visual_nota": "Foto de hidratación en pausa activa."
+          },
+          {
+            "numero": 6,
+            "encabezado": "Señal de avance en 30 días",
+            "cuerpo": "Notas que tu pulso baja más rápido al terminar cada montaña.",
+            "visual_nota": "Comparativa semana 1 vs semana 4."
+          },
+          {
+            "numero": 7,
+            "encabezado": "Vívelo en Cumbres (Plaza Kune)",
+            "cuerpo": "Cada sesión está diseñada por bloques reales. Manda PRUEBA por DM.",
+            "visual_nota": "CTA de clase muestra presencial."
+          }
+        ]
+      },
+      "stories": {
+        "tema_dia": "Cómo trabaja tu corazón en 40 minutos de rodada",
+        "frames": [
+          {
+            "frame": 1,
+            "tipo": "apertura",
+            "texto_pantalla": "¿Usas reloj para entrenar? Hoy te contamos por qué alternar zonas rinde el doble.",
+            "sticker": "Ubicación: Cumbres (Plaza Kune), Monterrey"
+          },
+          {
+            "frame": 2,
+            "tipo": "encuesta",
+            "texto_pantalla": "¿Mides tu frecuencia cardíaca al hacer ejercicio?",
+            "sticker": "Encuesta: Sí con reloj / Por sensación"
+          },
+          {
+            "frame": 3,
+            "tipo": "valor",
+            "texto_pantalla": "Los descansos entre canciones son parte del entrenamiento: bajan tu pulso para atacar el siguiente pico.",
+            "sticker": "Turnos 18:00, 19:00 y 20:00 h"
+          },
+          {
+            "frame": 4,
+            "tipo": "cta",
+            "texto_pantalla": "Manda PRUEBA por DM y estrena condición física en nuestra sala presencial.",
+            "sticker": "Enlace: Reserva tu bici"
+          }
+        ]
+      },
+      "facebook": {
+        "gancho_comunidad": "Entrenar inteligente vence a entrenar agotado: así se ve la ciencia detrás de una clase de 40 minutos bien guiada.",
+        "pregunta_debate": "¿Notas mejor tu progreso cuando mides pulsaciones o cuando ves que aguantas más canciones sin bajar la perilla?",
+        "evento_titulo": "Rodada de Resistencia Inteligente — Intervalos Zona 3/4",
+        "evento_horario": "Martes y Jueves 19:00 h",
+        "evento_cupos": 14
+      },
+      "hashtags_tema": [
+        "#CienciaDelCardio",
+        "#ZonasCardiacas",
+        "#RendimientoReal"
+      ],
+      "estado": "pendiente"
+    },
+    {
+      "id": "spin-005",
+      "slug": "recuperacion-post-rodada-frecuencia-semanal",
+      "cluster": "salud_rendimiento",
+      "cluster_nombre": "Salud, Ciencia y Rendimiento",
+      "wp_template_type": "post_infografia",
+      "titulo": "Recuperación post-rodada: hidratación, estiramientos y frecuencia ideal semanal",
+      "meta_description": "Cuántas veces a la semana hacer spinning y qué hábitos de recuperación aceleran tus resultados sin fatiga muscular.",
+      "palabra_clave_principal": "cuántas veces a la semana hacer spinning",
+      "palabras_clave_secundarias": [
+        "recuperación después de spinning",
+        "estiramientos ciclismo indoor",
+        "constancia en spinning semanal"
+      ],
+      "resumen_ejecutivo": "El cuerpo mejora mientras descansa, no solo cuando suda. Conoce la frecuencia semanal recomendada según tu nivel y tres hábitos de recuperación inmediata tras bajar de la bici.",
+      "introduccion": "Quienes se enamoran del ambiente de una clase presencial suelen querer rodar todos los días desde la primera semana. Aunque el entusiasmo es el mejor combustible, respetar los tiempos de recuperación muscular es lo que convierte un impulso de enero o noviembre en un hábito duradero para todo el año.",
+      "secciones": [
+        {
+          "subtitulo": "Frecuencia recomendada: de 2–3 a 4–5 sesiones semanales",
+          "contenido": "Si estás empezando o retomas actividad física, dos a tres rodadas por semana con al menos un día intermedio permiten que tus piernas se adapten sin rigidez excesiva. Quienes ya tienen base aeróbica disfrutan cuatro o cinco clases alternando días suaves.",
+          "punto_accion": "Elige hoy tus tres días fijos en nuestro horario de Cumbres (Plaza Kune) y tráelos a tu calendario."
+        },
+        {
+          "subtitulo": "Los 5 minutos clave de estiramiento al bajar de la bici",
+          "contenido": "Cuádriceps, flexores de cadera, glúteos y pantorrillas acumulan tensión tras 40 minutos de flexión repetida. Dedicar cinco minutos a estirar al final de la sesión mejora la circulación y reduce la pesadez al día siguiente.",
+          "punto_accion": "Quédate a los estiramientos guiados con luz tenue antes de salir de la sala."
+        },
+        {
+          "subtitulo": "Hidratación y proteína en la primera hora",
+          "contenido": "Reponer entre 500 y 750 ml de agua (con electrolitos si sudaste mucho) y consumir una comida equilibrada con proteína y carbohidratos complejos favorece la reparación muscular.",
+          "punto_accion": "Aprovecha nuestros aliados locales de la colonia Cumbres (Plaza Kune) para recargar energía tras la clase matutina."
+        }
+      ],
+      "faq": [
+        {
+          "pregunta": "¿Es normal sentir los músculos cansados las primeras dos clases?",
+          "respuesta": "Sí, una ligera fatiga muscular en piernas durante 24–48 horas es normal al iniciar; suele disminuir notablemente a partir de la tercera sesión."
+        },
+        {
+          "pregunta": "¿Puedo combinar spinning con pesas o pilates?",
+          "respuesta": "Es una combinación excelente: el spinning potencia tu corazón y resistencia, mientras el entrenamiento de fuerza protege articulaciones y postura."
+        },
+        {
+          "pregunta": "¿Tienen horarios variados para no repetir dos días seguidos a la misma hora?",
+          "respuesta": "Sí, operamos turnos matutinos (06:00–08:30), vespertinos (18:00–20:00) y fines de semana para adaptarnos a tu agenda."
+        }
+      ],
+      "cta_estudio_local": "Arma tu rutina realista de 3 rodadas a la semana en nuestro estudio de Cumbres (Plaza Kune). Envía HORARIOS por DM y encuentra los turnos que mejor encajan con tu día.",
+      "dm_keyword": "HORARIOS",
+      "infografia": {
+        "titulo": "Guía de Recuperación y Frecuencia Semanal",
+        "subtitulo": "Progresa constante sin sobrecargar tus piernas",
+        "metrica_destacada": "3 rodadas/semana = punto ideal para principiantes constantes",
+        "pasos": [
+          {
+            "numero": "01",
+            "titulo": "Semanas 1–4: 2 a 3 días",
+            "detalle": "Deja 48 h de adaptación entre sesiones intensas para ganar fuerza progresiva."
+          },
+          {
+            "numero": "02",
+            "titulo": "5 min de estiramiento",
+            "detalle": "Enfócate en cuádriceps, psoas e isquios justo al terminar la última canción."
+          },
+          {
+            "numero": "03",
+            "titulo": "Rehidratación rápida",
+            "detalle": "500–750 ml de agua y electrolitos si la sala estuvo a máxima intensidad."
+          },
+          {
+            "numero": "04",
+            "titulo": "Sueño y nutrición",
+            "detalle": "Incluye proteína en tu siguiente comida y prioriza 7–8 horas de descanso."
+          }
+        ],
+        "alt_text": "Infografía con frecuencia semanal recomendada de spinning y pasos de recuperación: estiramientos, hidratación y descanso.",
+        "archivo_svg_sugerido": "infografia-spin-005.svg",
+        "imagen_url_ejemplo": "https://clubspinning.online/blog/assets/spin-005-card.jpg"
+      },
+      "video": {
+        "titulo": "3 estiramientos obligatorios al bajar de tu bici de spinning",
+        "plataforma_externa": "YouTube Shorts",
+        "youtube_embed_url": "https://www.youtube.com/embed/clubspinning-spin-005",
+        "reel_video_url_ejemplo": "https://clubspinning.online/media-preview/spin-005-reel.mp4",
+        "cover_url_ejemplo": "https://clubspinning.online/blog/assets/spin-005-cover.jpg",
+        "duracion_segundos": 29,
+        "hook_3s": "No salgas corriendo al terminar la clase: estos 3 estiramientos salvan tus piernas mañana.",
+        "musica_mood": "Chill electronic suave 100 BPM",
+        "guion_escenas": [
+          {
+            "tiempo": "0:00–0:04",
+            "visual": "Alumna bajando de la bici en sala tranquila tras la clase",
+            "audio_texto": "Tu rodada termina cuando estiras, no cuando se apaga la música."
+          },
+          {
+            "tiempo": "0:04–0:13",
+            "visual": "Estiramiento de cuádriceps y flexor de cadera apoyado en la bici",
+            "audio_texto": "Uno: cuádriceps y flexor de cadera, los músculos que más trabajan sentados."
+          },
+          {
+            "tiempo": "0:13–0:22",
+            "visual": "Estiramiento de isquiotibiales y pantorrilla sobre el pedal",
+            "audio_texto": "Dos: isquios y pantorrilla. Tres: agua y proteína en la siguiente hora."
+          },
+          {
+            "tiempo": "0:22–0:29",
+            "visual": "Recepción y tabla de horarios del estudio en Cumbres (Plaza Kune)",
+            "audio_texto": "¿Cuántos días vas a rodar esta semana? Escribe HORARIOS por DM."
+          }
+        ]
+      },
+      "carousel": {
+        "total_slides": 7,
+        "slides": [
+          {
+            "numero": 1,
+            "encabezado": "¿Cuántas veces rodar?",
+            "cuerpo": "La frecuencia semanal ideal según tu nivel y cómo recuperarte mejor.",
+            "visual_nota": "Calendario semanal estilizado sobre fondo oscuro."
+          },
+          {
+            "numero": 2,
+            "encabezado": "Nivel inicio: 2–3 días",
+            "cuerpo": "Alterna un día de rodada con uno de caminata o descanso activo.",
+            "visual_nota": "Ejemplo Lun / Mié / Vie destacado."
+          },
+          {
+            "numero": 3,
+            "encabezado": "Nivel constante: 4–5 días",
+            "cuerpo": "Combina sesiones fuertes con días enfocados en cadencia fluida.",
+            "visual_nota": "Bloque semanal de 4 turnos."
+          },
+          {
+            "numero": 4,
+            "encabezado": "No te saltes los 5 min finales",
+            "cuerpo": "Estirar cuádriceps y cadera devuelve movilidad tras 40 min en flexión.",
+            "visual_nota": "Coach guiando estiramiento final."
+          },
+          {
+            "numero": 5,
+            "encabezado": "Agua + electrolitos",
+            "cuerpo": "Repone líquidos al salir para evitar dolor de cabeza y fatiga vespertina.",
+            "visual_nota": "Estación de hidratación en estudio."
+          },
+          {
+            "numero": 6,
+            "encabezado": "Combina con fuerza",
+            "cuerpo": "Dos sesiones breves de fuerza semanal potencian tu estabilidad en montaña.",
+            "visual_nota": "Icono de equilibrio cardio + fuerza."
+          },
+          {
+            "numero": 7,
+            "encabezado": "Arma tu semana en Cumbres (Plaza Kune)",
+            "cuerpo": "Tenemos turnos desde 06:00 hasta 20:00 h. Envía HORARIOS por DM.",
+            "visual_nota": "Horarios semanales y botón DM."
+          }
+        ]
+      },
+      "stories": {
+        "tema_dia": "Planifica tus 3 rodadas de la semana sin saturarte",
+        "frames": [
+          {
+            "frame": 1,
+            "tipo": "apertura",
+            "texto_pantalla": "La constancia le gana a la intensidad de un solo día. ¿Ya agendaste tus rodadas de esta semana?",
+            "sticker": "Ubicación: Plaza Kune, Cumbres"
+          },
+          {
+            "frame": 2,
+            "tipo": "encuesta",
+            "texto_pantalla": "¿Cuántas veces por semana te funciona mejor entrenar?",
+            "sticker": "Encuesta: 2–3 días / 4+ días"
+          },
+          {
+            "frame": 3,
+            "tipo": "valor",
+            "texto_pantalla": "Tip de recuperación: quédate los 5 minutos de estiramiento y toma 500 ml de agua al salir.",
+            "sticker": "Horarios Lun–Dom disponibles"
+          },
+          {
+            "frame": 4,
+            "tipo": "cta",
+            "texto_pantalla": "Envía HORARIOS por DM y te ayudamos a armar tu combo ideal de mañana o tarde.",
+            "sticker": "Enlace: Ver horarios"
+          }
+        ]
+      },
+      "facebook": {
+        "gancho_comunidad": "Entrenar tres veces a la semana con constancia transforma mucho más que hacer seis clases seguidas y abandonar al día diez.",
+        "pregunta_debate": "¿Qué días de la semana son innegociables para tu entrenamiento: arranque de lunes o cierre de fin de semana?",
+        "evento_titulo": "Rodada de Recuperación Activa y Estiramiento Guiado",
+        "evento_horario": "Domingo 10:00 h",
+        "evento_cupos": 16
+      },
+      "hashtags_tema": [
+        "#RecuperacionActiva",
+        "#HabitoSaludable",
+        "#Constancia"
+      ],
+      "estado": "pendiente"
+    },
+    {
+      "id": "spin-006",
+      "slug": "spinning-vs-correr-impacto-beneficios",
+      "cluster": "salud_rendimiento",
+      "cluster_nombre": "Salud, Ciencia y Rendimiento",
+      "wp_template_type": "post_video",
+      "titulo": "Spinning vs. correr en asfalto: impacto articular y beneficios reales",
+      "meta_description": "Comparativa objetiva entre spinning indoor y correr en calle: impacto en articulaciones, capacidad aeróbica y continuidad todo el año.",
+      "palabra_clave_principal": "spinning vs correr beneficios",
+      "palabras_clave_secundarias": [
+        "cardio sin impacto rodillas",
+        "indoor cycling vs running",
+        "ejercicio bajo impacto Monterrey"
+      ],
+      "resumen_ejecutivo": "Correr y hacer spinning son grandes herramientas cardiovasculares, pero el ciclismo indoor reduce drásticamente el impacto articular y elimina las excusas de lluvia, tráfico o contaminación.",
+      "introduccion": "Si alguna vez intentaste empezar a correr por los parques de la ciudad y tuviste que parar por molestias en rodillas, espinillas o por la lluvia de la tarde, el indoor cycling ofrece una alternativa poderosa. Más que competir entre disciplinas, entender en qué destaca cada una te ayuda a elegir el entrenamiento que sí podrás sostener mes con mes.",
+      "secciones": [
+        {
+          "subtitulo": "Cero impacto repetitivo contra el asfalto",
+          "contenido": "Cada zancada al correr multiplica entre dos y tres veces tu peso corporal sobre tobillos y rodillas. En la bicicleta estática el peso descansa sobre el sillín y el movimiento circular fluido cuida las articulaciones.",
+          "punto_accion": "Si vienes de una pausa larga o tienes historial de molestias articulares, inicia en estudio antes de sumar kilómetros."
+        },
+        {
+          "subtitulo": "Mismo estímulo cardiovascular en entorno controlado",
+          "contenido": "En 40 minutos de spinning puedes trabajar zonas aeróbicas y anaeróbicas con precisión de resistencia sin depender de semáforos, banquetas irregulares ni cambios bruscos de clima en la Monterrey.",
+          "punto_accion": "Usa nuestras sesiones de montaña e intervalos para fortalecer cuádriceps incluso si también corres los domingos."
+        },
+        {
+          "subtitulo": "Energía grupal que dispara la adherencia",
+          "contenido": "Correr en solitario exige mucha fuerza de voluntad en días pesados. En una sala presencial de 12 bicis, el sonido envolvente y la guía del instructor hacen que los 40 minutos pasen volando.",
+          "punto_accion": "Ven a probar una clase en Cumbres (Plaza Kune) y comprueba cómo cambia tu motivación entrenando en grupo."
+        }
+      ],
+      "faq": [
+        {
+          "pregunta": "¿Si soy corredor de fin de semana, el spinning me ayuda a mejorar tiempos?",
+          "respuesta": "Sí, fortalece piernas y aumenta tu capacidad pulmonar sin agregar desgaste de impacto a tus articulaciones."
+        },
+        {
+          "pregunta": "¿El spinning tonifica piernas y glúteos?",
+          "respuesta": "Sí, los bloques con resistencia media y alta trabajan intensamente cuádriceps, glúteos e isquiotibiales."
+        },
+        {
+          "pregunta": "¿Qué pasa si nunca he aguantado más de 15 minutos corriendo?",
+          "respuesta": "En spinning controlas la carga en todo momento; la mayoría de principiantes completan los 40 minutos desde su primera visita."
+        }
+      ],
+      "cta_estudio_local": "¿Buscas cardio intenso sin castigar tus articulaciones? Agenda tu clase muestra presencial en Club Spinning Cumbres enviando PRUEBA por DM.",
+      "dm_keyword": "PRUEBA",
+      "infografia": {
+        "titulo": "Spinning Indoor vs. Correr en Asfalto",
+        "subtitulo": "Comparativa práctica para elegir cardio sostenible",
+        "metrica_destacada": "0 impacto contra pavimento + 40 min de intensidad regulable",
+        "pasos": [
+          {
+            "numero": "01",
+            "titulo": "Impacto articular",
+            "detalle": "Spinning: movimiento circular sin impacto | Running: 2–3x peso en cada paso."
+          },
+          {
+            "numero": "02",
+            "titulo": "Control de intensidad",
+            "detalle": "Perilla graduable al instante sin depender de pendientes de la calle."
+          },
+          {
+            "numero": "03",
+            "titulo": "Clima y seguridad",
+            "detalle": "Sala ventilada en Cumbres (Plaza Kune) sin lluvia, baches ni tráfico nocturno."
+          },
+          {
+            "numero": "04",
+            "titulo": "Sinergia ideal",
+            "detalle": "Excelente cardio principal o entrenamiento cruzado para corredores."
+          }
+        ],
+        "alt_text": "Infografía comparativa entre spinning indoor y correr en asfalto destacando bajo impacto articular, control y constancia.",
+        "archivo_svg_sugerido": "infografia-spin-006.svg",
+        "imagen_url_ejemplo": "https://clubspinning.online/blog/assets/spin-006-card.jpg"
+      },
+      "video": {
+        "titulo": "Por qué muchos corredores están sumando 2 rodadas de spinning a la semana",
+        "plataforma_externa": "Instagram Reels",
+        "youtube_embed_url": "https://www.youtube.com/embed/clubspinning-spin-006",
+        "reel_video_url_ejemplo": "https://clubspinning.online/media-preview/spin-006-reel.mp4",
+        "cover_url_ejemplo": "https://clubspinning.online/blog/assets/spin-006-cover.jpg",
+        "duracion_segundos": 31,
+        "hook_3s": "¿Tus rodillas piden descanso del asfalto pero no quieres perder condición? Mira esto.",
+        "musica_mood": "Indie dance dinámico 124 BPM",
+        "guion_escenas": [
+          {
+            "tiempo": "0:00–0:05",
+            "visual": "Texto en pantalla comparando zancada en calle vs pedalada fluida en sala",
+            "audio_texto": "Correr te da fondo, pero el asfalto cobra factura si cargas volumen de golpe."
+          },
+          {
+            "tiempo": "0:05–0:15",
+            "visual": "Toma de piernas pedaleando en subida con buena resistencia",
+            "audio_texto": "En 40 minutos de spinning entrenas corazón y piernas fuertes con cero impacto."
+          },
+          {
+            "tiempo": "0:15–0:24",
+            "visual": "Ambiente del estudio con iluminación y grupo sincronizado",
+            "audio_texto": "Sin lluvia, sin semáforos y con música que te empuja hasta el último bloque."
+          },
+          {
+            "tiempo": "0:24–0:31",
+            "visual": "Fachada / interior en Plaza Kune, Cumbres con CTA en texto",
+            "audio_texto": "Prueba una rodada presencial esta semana. Envía PRUEBA por DM."
+          }
+        ]
+      },
+      "carousel": {
+        "total_slides": 7,
+        "slides": [
+          {
+            "numero": 1,
+            "encabezado": "Spinning vs. Correr",
+            "cuerpo": "¿Cuál conviene más para cuidar articulaciones y ser constante?",
+            "visual_nota": "Pantalla dividida tenis running vs bici de estudio."
+          },
+          {
+            "numero": 2,
+            "encabezado": "Impacto en rodillas",
+            "cuerpo": "Al pedalear no hay golpe contra el suelo; ideal si retomas o te recuperas.",
+            "visual_nota": "Enfoque limpio en movimiento circular del pedal."
+          },
+          {
+            "numero": 3,
+            "encabezado": "Control de resistencia",
+            "cuerpo": "Ajustas la dificultad en segundos según cómo amaneció tu energía hoy.",
+            "visual_nota": "Detalle de perilla roja."
+          },
+          {
+            "numero": 4,
+            "encabezado": "Cero excusas de clima",
+            "cuerpo": "Lluvia, frío o tráfico de Monterrey no detienen tu turno de 40 minutos.",
+            "visual_nota": "Sala climatizada y lista."
+          },
+          {
+            "numero": 5,
+            "encabezado": "Fuerza en piernas",
+            "cuerpo": "Las montañas con carga alta fortalecen cuádriceps y glúteos para cualquier deporte.",
+            "visual_nota": "Grupo subiendo en posición 3."
+          },
+          {
+            "numero": 6,
+            "encabezado": "¿Y si ya corres?",
+            "cuerpo": "Sumar 1 o 2 rodadas semanales mejora tu VO2 máx sin fatiga articular.",
+            "visual_nota": "Plan sugerido para corredores de Cumbres."
+          },
+          {
+            "numero": 7,
+            "encabezado": "Ven a comprobarlo",
+            "cuerpo": "Reserva tu clase muestra en Cumbres (Plaza Kune) enviando PRUEBA por DM.",
+            "visual_nota": "CTA presencial con dirección resumida."
+          }
+        ]
+      },
+      "stories": {
+        "tema_dia": "Cardio potente sin castigar tus articulaciones",
+        "frames": [
+          {
+            "frame": 1,
+            "tipo": "apertura",
+            "texto_pantalla": "¿Te encanta el cardio pero tus rodillas se quejan del pavimento? Tienes que probar rodar en sala.",
+            "sticker": "Ubicación: Cumbres (Plaza Kune), Monterrey"
+          },
+          {
+            "frame": 2,
+            "tipo": "encuesta",
+            "texto_pantalla": "¿Qué prefieres para tu corazón?",
+            "sticker": "Encuesta: Spinning indoor / Correr fuera"
+          },
+          {
+            "frame": 3,
+            "tipo": "valor",
+            "texto_pantalla": "40 minutos sin impacto, con música envolvente y resistencia personalizada para tu nivel.",
+            "sticker": "12 bicis en sala"
+          },
+          {
+            "frame": 4,
+            "tipo": "cta",
+            "texto_pantalla": "Manda PRUEBA por DM y aparta tu bici de bienvenida hoy.",
+            "sticker": "Enlace: Clase de prueba"
+          }
+        ]
+      },
+      "facebook": {
+        "gancho_comunidad": "Muchos vecinos que corren en Cumbres o Tlacoquemécatl complementan su semana con spinning para cuidar rodillas.",
+        "pregunta_debate": "¿Qué actividad te ayuda a liberar más estrés después de la oficina: salir a correr o encerrarte 40 min con música alta en spinning?",
+        "evento_titulo": "Rodada Cross-Training para Corredores y Principiantes",
+        "evento_horario": "Sábado 09:00 h",
+        "evento_cupos": 12
+      },
+      "hashtags_tema": [
+        "#CardioSinImpacto",
+        "#CrossTraining",
+        "#SaludArticular"
+      ],
+      "estado": "pendiente"
+    },
+    {
+      "id": "spin-007",
+      "slug": "clases-spinning-del-valle-cdmx-horarios",
+      "cluster": "guia_local_comunidad",
+      "cluster_nombre": "Guía Local y Comunidad Presencial",
+      "wp_template_type": "articulo_educativo",
+      "titulo": "Clases de spinning en Cumbres (Plaza Kune) Monterrey: horarios, bici de prueba y qué esperar",
+      "meta_description": "Conoce los horarios, ubicación en Plaza Kune, Local 208-A, préstamo de tenis SPD y cómo apartar tu clase de prueba en Cumbres (Plaza Kune).",
+      "palabra_clave_principal": "clases de spinning en Cumbres (Plaza Kune) Monterrey",
+      "palabras_clave_secundarias": [
+        "estudio spinning Monterrey",
+        "indoor cycling Cumbres (Plaza Kune) horarios",
+        "clase prueba spinning Cumbres (Plaza Kune)"
+      ],
+      "resumen_ejecutivo": "Si vives o trabajas en Cumbres (Plaza Kune), Patio Lincoln o Cumbres Elite, conoce cómo funcionan nuestras clases presenciales de 40 minutos, horarios de mañana y tarde, y cómo llegar.",
+      "introduccion": "Cuando buscas un estudio físico cerca de casa o de la oficina, el factor decisivo es la logística: horarios que sí empaten con el tráfico de la ciudad, fácil acceso y un ambiente donde te reciban por tu nombre desde el primer día. Club Spinning Cumbres está ubicado en el corazón de la colonia Cumbres (Plaza Kune) para que entrenar 40 minutos quepa sin fricción en tu rutina diaria.",
+      "secciones": [
+        {
+          "subtitulo": "Ubicación céntrica y acceso rápido en Cumbres (Plaza Kune)",
+          "contenido": "Nos encuentras en Plaza Kune, Local 208-A, a dos cuadras del Patio Lincoln, muy cerca de Patio Lincoln, Cumbres Elite y Cumbres. Contamos con estacionamiento para bicicletas y autos para que no pierdas tiempo dando vueltas.",
+          "punto_accion": "Guarda nuestra ubicación antes de tu visita y calcula llegar 15 minutos antes de tu turno."
+        },
+        {
+          "subtitulo": "Horarios diseñados para antes y después de trabajar",
+          "contenido": "De lunes a viernes abrimos tres bloques en la mañana (06:00, 07:00 y 08:30 h) y tres en la tarde-noche (18:00, 19:00 y 20:00 h). Los sábados rodamos a las 07:30, 09:00 y 10:30 h, y los domingos a las 08:30 y 10:00 h.",
+          "punto_accion": "Elige hoy el turno que menos compita con tus juntas o traslados."
+        },
+        {
+          "subtitulo": "Qué incluye tu primera clase de prueba presencial",
+          "contenido": "Tu primera visita incluye reserva de una de nuestras 24 bicicletas, ajuste ergonómico personalizado con el equipo, préstamo de tenis con calas SPD y toalla. No necesitas experiencia previa ni equipo propio.",
+          "punto_accion": "Aparta tu lugar en dos minutos enviando HORARIOS por DM o reservando directo en línea."
+        }
+      ],
+      "faq": [
+        {
+          "pregunta": "¿Cuántas bicicletas tiene la sala?",
+          "respuesta": "Contamos con 24 bicicletas para mantener atención cercana de nuestros coaches en cada fila."
+        },
+        {
+          "pregunta": "¿Tienen estacionamiento para bicicleta o auto?",
+          "respuesta": "Sí, tenemos espacio seguro para bicicletas y acceso de estacionamiento para quienes vienen en auto desde colonias vecinas."
+        },
+        {
+          "pregunta": "¿Cómo reservo si quiero ir con un amigo o pareja?",
+          "respuesta": "Solo envíanos la palabra HORARIOS por DM o WhatsApp indicando el turno y les apartamos dos bicis juntas."
+        }
+      ],
+      "cta_estudio_local": "Deja de posponer el entrenamiento por falta de tiempo: ven a rodar a dos cuadras de Patio Lincoln. Envía HORARIOS por DM y aparta tu bici en Cumbres (Plaza Kune).",
+      "dm_keyword": "HORARIOS",
+      "infografia": {
+        "titulo": "Horarios y Guía de Llegada — Cumbres (Plaza Kune)",
+        "subtitulo": "Plaza Kune, Local 208-A | 12 bicis | 40 minutos",
+        "metrica_destacada": "11 turnos entre mañana, tarde y fin de semana",
+        "pasos": [
+          {
+            "numero": "01",
+            "titulo": "Turnos Lun–Vie",
+            "detalle": "Mañanas 06:00, 07:00, 08:30 h | Tardes 18:00, 19:00, 20:00 h."
+          },
+          {
+            "numero": "02",
+            "titulo": "Sábado y Domingo",
+            "detalle": "Sáb 07:30, 09:00, 10:30 h | Dom 08:30 y 10:00 h."
+          },
+          {
+            "numero": "03",
+            "titulo": "Fácil acceso",
+            "detalle": "A 2 cuadras de Patio Lincoln con espacio para bicis y autos."
+          },
+          {
+            "numero": "04",
+            "titulo": "Clase muestra lista",
+            "detalle": "Tenis SPD prestados, toalla y ajuste guiado 15 min antes."
+          }
+        ],
+        "alt_text": "Guía visual con horarios de Club Spinning Cumbres, ubicación en Plaza Kune, Local 208-A y beneficios de clase muestra.",
+        "archivo_svg_sugerido": "infografia-spin-007.svg",
+        "imagen_url_ejemplo": "https://clubspinning.online/blog/assets/spin-007-card.jpg"
+      },
+      "video": {
+        "titulo": "Así llegas en 2 minutos a nuestro estudio en Cumbres (Plaza Kune)",
+        "plataforma_externa": "Instagram Reels",
+        "youtube_embed_url": "https://www.youtube.com/embed/clubspinning-spin-007",
+        "reel_video_url_ejemplo": "https://clubspinning.online/media-preview/spin-007-reel.mp4",
+        "cover_url_ejemplo": "https://clubspinning.online/blog/assets/spin-007-cover.jpg",
+        "duracion_segundos": 27,
+        "hook_3s": "Si buscas clases de spinning cerca de Cumbres (Plaza Kune), Patio Lincoln o Cumbres Elite, mira dónde estamos.",
+        "musica_mood": "House urbano fresco 123 BPM",
+        "guion_escenas": [
+          {
+            "tiempo": "0:00–0:05",
+            "visual": "Toma exterior caminando desde Av. División del Norte hacia la entrada del estudio",
+            "audio_texto": "A dos cuadras del Patio Lincoln está tu nueva rutina de 40 minutos."
+          },
+          {
+            "tiempo": "0:05–0:14",
+            "visual": "Recepción mostrando horarios de mañana y tarde y estante de tenis SPD",
+            "audio_texto": "Turnos desde las 6 de la mañana y hasta las 8 de la noche, con préstamo de calzado incluido."
+          },
+          {
+            "tiempo": "0:14–0:21",
+            "visual": "Sala de 12 bicis encendiendo luces al arrancar la clase",
+            "audio_texto": "Grupo cercano de 12 bicis para que cada clase se sienta personalizada."
+          },
+          {
+            "tiempo": "0:21–0:27",
+            "visual": "Texto con palabra clave HORARIOS",
+            "audio_texto": "Envía HORARIOS por DM y ven a tu primera rodada presencial."
+          }
+        ]
+      },
+      "carousel": {
+        "total_slides": 7,
+        "slides": [
+          {
+            "numero": 1,
+            "encabezado": "Spinning en Cumbres (Plaza Kune)",
+            "cuerpo": "Horarios, ubicación exacta y todo lo que incluye tu primera clase.",
+            "visual_nota": "Foto de estudio con pin de ubicación Cumbres (Plaza Kune)."
+          },
+          {
+            "numero": 2,
+            "encabezado": "Dónde estamos",
+            "cuerpo": "Plaza Kune, Local 208-A, a 2 cuadras de Patio Lincoln.",
+            "visual_nota": "Mapa estilizado con Patio Lincoln y Cumbres Elite cerca."
+          },
+          {
+            "numero": 3,
+            "encabezado": "Horarios entre semana",
+            "cuerpo": "06:00, 07:00 y 08:30 h en la mañana | 18:00, 19:00 y 20:00 h en la tarde.",
+            "visual_nota": "Tabla limpia de horarios Lun–Vie."
+          },
+          {
+            "numero": 4,
+            "encabezado": "Fines de semana",
+            "cuerpo": "Sábados 07:30, 09:00 y 10:30 h | Domingos 08:30 y 10:00 h.",
+            "visual_nota": "Tabla limpia de Sáb–Dom."
+          },
+          {
+            "numero": 5,
+            "encabezado": "Sala de 12 bicis",
+            "cuerpo": "Capacidad cuidada para que el coach sí te conozca y corrija tu postura.",
+            "visual_nota": "Vista panorámica de la sala."
+          },
+          {
+            "numero": 6,
+            "encabezado": "Primera clase todo incluido",
+            "cuerpo": "Ajuste ergonómico 15 min antes, préstamo de tenis SPD y toalla.",
+            "visual_nota": "Checklist de bienvenida."
+          },
+          {
+            "numero": 7,
+            "encabezado": "¿Qué horario te queda hoy?",
+            "cuerpo": "Escríbenos HORARIOS por DM y te confirmamos bicis disponibles al momento.",
+            "visual_nota": "CTA con WhatsApp y DM."
+          }
+        ]
+      },
+      "stories": {
+        "tema_dia": "Horarios y ubicación en Cumbres (Plaza Kune) para entrenar sin traslados largos",
+        "frames": [
+          {
+            "frame": 1,
+            "tipo": "apertura",
+            "texto_pantalla": "¿Trabajas o vives por Cumbres (Plaza Kune), Patio Lincoln o Cumbres Elite? Ya no cruces media ciudad para entrenar.",
+            "sticker": "Ubicación: Plaza Kune, Local 208-A"
+          },
+          {
+            "frame": 2,
+            "tipo": "encuesta",
+            "texto_pantalla": "¿Qué turno prefieres probar primero?",
+            "sticker": "Encuesta: 07:00 h antes de oficina / 19:00 h saliendo"
+          },
+          {
+            "frame": 3,
+            "tipo": "valor",
+            "texto_pantalla": "Tenemos espacio para bici/auto y préstamo de tenis SPD en tu clase muestra.",
+            "sticker": "40 min efectivos de rodada"
+          },
+          {
+            "frame": 4,
+            "tipo": "cta",
+            "texto_pantalla": "Envía HORARIOS por DM y aparta tu turno de hoy o mañana.",
+            "sticker": "Enlace: Ver horarios y reservar"
+          }
+        ]
+      },
+      "facebook": {
+        "gancho_comunidad": "Entrenar cerca de casa en la colonia Cumbres (Plaza Kune) cambia por completo la probabilidad de cumplir tus 3 rodadas semanales.",
+        "pregunta_debate": "Vecinos de Monterrey: ¿prefieren quitarse el pendiente a las 6–7 am o desconectarse del trabajo en el turno de las 7 pm?",
+        "evento_titulo": "Puertas Abiertas Cumbres (Plaza Kune) — Ven a Conocer el Estudio",
+        "evento_horario": "Sábado 10:30 h",
+        "evento_cupos": 12
+      },
+      "hashtags_tema": [
+        "#DelValleMonterrey",
+        "#BenitoJuarezFitness",
+        "#EntrenaCerca"
+      ],
+      "estado": "pendiente"
+    },
+    {
+      "id": "spin-008",
+      "slug": "como-elegir-estudio-presencial-indoor-cycling",
+      "cluster": "guia_local_comunidad",
+      "cluster_nombre": "Guía Local y Comunidad Presencial",
+      "wp_template_type": "post_infografia",
+      "titulo": "Cómo elegir estudio presencial de indoor cycling cerca de tu casa",
+      "meta_description": "5 criterios clave para elegir un buen estudio de spinning presencial: mantenimiento de bicis, guía técnica, acústica y cercanía local.",
+      "palabra_clave_principal": "cómo elegir estudio de spinning",
+      "palabras_clave_secundarias": [
+        "mejor estudio indoor cycling",
+        "beneficios estudio físico spinning",
+        "spinning presencial cerca de mí"
+      ],
+      "resumen_ejecutivo": "No todos los salones de bicicleta ofrecen la misma experiencia ni el mismo cuidado postural. Evalúa estos cinco puntos antes de comprometerte con un estudio presencial.",
+      "introduccion": "Quien busca un lugar para rodar no solo busca bicicletas estáticas bajo un techo: busca consistencia, buena música, bicicletas bien calibradas y un equipo humano que note cuando llegas por primera vez. Si estás comparando opciones en la zona sur-centro de la Monterrey, estos cinco criterios prácticos te ayudarán a tomar una decisión inteligente.",
+      "secciones": [
+        {
+          "subtitulo": "1. Mantenimiento mecánico y ergonomía real de las bicis",
+          "contenido": "Una bicicleta bien mantenida pedalea suave, sin ruidos metálicos ni juegos laterales en el manubrio, y cuenta con ajuste milimétrico tanto de altura como de distancia horizontal.",
+          "punto_accion": "En tu clase muestra revisa que los seguros de poste cierren firme y sin holguras."
+        },
+        {
+          "subtitulo": "2. Instructores que cuidan técnica además de motivar",
+          "contenido": "La energía del coach es fundamental, pero debe ir acompañada de indicaciones claras de cadencia, resistencia y postura para cuidar rodillas y espalda baja.",
+          "punto_accion": "Observa si el instructor baja a revisar ajustes antes de apagar la luz de la sala."
+        },
+        {
+          "subtitulo": "3. Ventilación, acústica y distancia real a tu rutina",
+          "contenido": "Un salón con buena circulación de aire, audio nítido sin saturar oídos y ubicado a menos de 15 minutos de tu casa u oficina multiplica tus probabilidades de mantener el hábito.",
+          "punto_accion": "Prueba una clase en tu horario real de tráfico para validar qué tan cómodo te queda llegar."
+        }
+      ],
+      "faq": [
+        {
+          "pregunta": "¿Conviene más un estudio boutique de 12 bicis que un gimnasio masivo de 60?",
+          "respuesta": "Un estudio enfocado de 12 bicis permite mejor acústica, ventilación controlada, mantenimiento más frecuente y acompañamiento cercano para principiantes."
+        },
+        {
+          "pregunta": "¿Puedo probar una sola clase antes de comprar paquete?",
+          "respuesta": "Sí, contamos con clase de prueba individual para que conozcas nuestras instalaciones, coaches y bicis sin compromiso."
+        },
+        {
+          "pregunta": "¿Qué amenidades suman valor real al estudio?",
+          "respuesta": "Préstamo de calzado SPD, toallas limpias, agua purificada, lockers seguros y alianzas con negocios locales del barrio."
+        }
+      ],
+      "cta_estudio_local": "Pon a prueba estos 5 criterios en persona visitando Club Spinning Cumbres en Cumbres (Plaza Kune). Escribe PRUEBA por DM y agenda tu primera rodada hoy.",
+      "dm_keyword": "PRUEBA",
+      "infografia": {
+        "titulo": "5 Señales de un Gran Estudio de Spinning",
+        "subtitulo": "Checklist antes de elegir dónde rodar cada semana",
+        "metrica_destacada": "Cercanía <15 min + bici estable = mayor adherencia anual",
+        "pasos": [
+          {
+            "numero": "01",
+            "titulo": "Bicis calibradas",
+            "detalle": "Pedaleo suave, resistencia precisa y postes numerados sin holguras."
+          },
+          {
+            "numero": "02",
+            "titulo": "Coach presente",
+            "detalle": "Te ayuda con tu ajuste inicial y cuida postura durante toda la clase."
+          },
+          {
+            "numero": "03",
+            "titulo": "Audio y ventilación",
+            "detalle": "Sonido envolvente claro y renovación constante de aire fresco."
+          },
+          {
+            "numero": "04",
+            "titulo": "Comunidad cercana",
+            "detalle": "Ubicación práctica en tu colonia y alianzas con cafeterías y fisios locales."
+          }
+        ],
+        "alt_text": "Infografía con 5 criterios para elegir un estudio físico de indoor cycling: bicis calibradas, coach presente, audio/ventilación y cercanía.",
+        "archivo_svg_sugerido": "infografia-spin-008.svg",
+        "imagen_url_ejemplo": "https://clubspinning.online/blog/assets/spin-008-card.jpg"
+      },
+      "video": {
+        "titulo": "5 detalles que debes revisar al entrar a un estudio de spinning",
+        "plataforma_externa": "YouTube Shorts",
+        "youtube_embed_url": "https://www.youtube.com/embed/clubspinning-spin-008",
+        "reel_video_url_ejemplo": "https://clubspinning.online/media-preview/spin-008-reel.mp4",
+        "cover_url_ejemplo": "https://clubspinning.online/blog/assets/spin-008-cover.jpg",
+        "duracion_segundos": 33,
+        "hook_3s": "Antes de pagar un paquete mensual en cualquier estudio de spinning, fíjate en estas 4 cosas.",
+        "musica_mood": "Groove house moderno 122 BPM",
+        "guion_escenas": [
+          {
+            "tiempo": "0:00–0:05",
+            "visual": "Coach revisando manubrio y pedal de bicicleta en sala",
+            "audio_texto": "No todas las bicis ni todos los salones cuidan igual tu entrenamiento."
+          },
+          {
+            "tiempo": "0:05–0:16",
+            "visual": "Tomas rápidas de ajuste de bici, ventilación y tenis SPD limpios",
+            "audio_texto": "Uno: bicis firmes sin ruidos. Dos: préstamo de tenis SPD y buena ventilación."
+          },
+          {
+            "tiempo": "0:16–0:25",
+            "visual": "Instructor corrigiendo amablemente a alumno nuevo antes de empezar",
+            "audio_texto": "Tres: un coach que sí baja a ajustar contigo. Cuatro: a menos de 15 min de tu ruta."
+          },
+          {
+            "tiempo": "0:25–0:33",
+            "visual": "Puerta del estudio en Cumbres (Plaza Kune) abriendo para la clase",
+            "audio_texto": "Ven a evaluarnos en vivo. Manda PRUEBA por DM."
+          }
+        ]
+      },
+      "carousel": {
+        "total_slides": 7,
+        "slides": [
+          {
+            "numero": 1,
+            "encabezado": "¿Cómo elegir estudio?",
+            "cuerpo": "5 claves para elegir un estudio presencial de spinning que sí disfrutes.",
+            "visual_nota": "Foto editorial de sala iluminada."
+          },
+          {
+            "numero": 2,
+            "encabezado": "1. Mantenimiento de bicis",
+            "cuerpo": "Pedaleo fluido y postes firmes sin vibraciones molestas.",
+            "visual_nota": "Close-up de transmisión de bicicleta."
+          },
+          {
+            "numero": 3,
+            "encabezado": "2. Guía para principiantes",
+            "cuerpo": "Que alguien te reciba 15 min antes y te enseñe ajuste y resistencia.",
+            "visual_nota": "Coach ajustando sillín con alumna."
+          },
+          {
+            "numero": 4,
+            "encabezado": "3. Ventilación y sonido",
+            "cuerpo": "Aire fresco constante y música clara que motive sin lastimar oídos.",
+            "visual_nota": "Detalle de iluminación y acústica."
+          },
+          {
+            "numero": 5,
+            "encabezado": "4. Tamaño de grupo",
+            "cuerpo": "12 bicis es el punto justo entre energía colectiva y atención real.",
+            "visual_nota": "Vista de sala ordenada."
+          },
+          {
+            "numero": 6,
+            "encabezado": "5. Cercanía y comunidad",
+            "cuerpo": "Estar cerca de casa u oficina y rodeado de aliados del barrio.",
+            "visual_nota": "Mapa Cumbres (Plaza Kune) y cafetería aliada."
+          },
+          {
+            "numero": 7,
+            "encabezado": "Pruébanos sin compromiso",
+            "cuerpo": "Envía PRUEBA por DM y vive tu primera rodada presencial en Cumbres (Plaza Kune).",
+            "visual_nota": "CTA directo de reserva."
+          }
+        ]
+      },
+      "stories": {
+        "tema_dia": "Lo que hace diferente a un estudio local cercano",
+        "frames": [
+          {
+            "frame": 1,
+            "tipo": "apertura",
+            "texto_pantalla": "¿Qué valoras más al elegir un estudio presencial para entrenar?",
+            "sticker": "Ubicación: Cumbres (Plaza Kune), Monterrey"
+          },
+          {
+            "frame": 2,
+            "tipo": "encuesta",
+            "texto_pantalla": "Para ti lo número 1 es:",
+            "sticker": "Encuesta: Que me quede cerca / Buen coach y música"
+          },
+          {
+            "frame": 3,
+            "tipo": "valor",
+            "texto_pantalla": "Aquí combinamos ambos: 12 bicis mantenidas al día, coaches cercanos y ubicación a 2 cuadras del metro.",
+            "sticker": "Préstamo de tenis SPD incluido"
+          },
+          {
+            "frame": 4,
+            "tipo": "cta",
+            "texto_pantalla": "Manda PRUEBA por DM y ven a conocernos en tu horario favorito.",
+            "sticker": "Enlace: Clase de prueba"
+          }
+        ]
+      },
+      "facebook": {
+        "gancho_comunidad": "Cuando el estudio está en tu propia colonia y el equipo conoce tu nombre, faltar al entrenamiento deja de ser opción.",
+        "pregunta_debate": "Para ti, ¿qué detalle convierte una clase de ejercicio en un lugar al que sí te dan ganas de regresar cada semana?",
+        "evento_titulo": "Mañana de Café Post-Rodada con Aliado Local Cumbres (Plaza Kune)",
+        "evento_horario": "Sábado 09:00 h (café de especialidad vecino al salir)",
+        "evento_cupos": 14
+      },
+      "hashtags_tema": [
+        "#EstudioLocal",
+        "#ComunidadDelValle",
+        "#IndoorBoutique"
+      ],
+      "estado": "pendiente"
+    },
+    {
+      "id": "spin-009",
+      "slug": "un-dia-dentro-club-spinning-del-valle",
+      "cluster": "guia_local_comunidad",
+      "cluster_nombre": "Guía Local y Comunidad Presencial",
+      "wp_template_type": "post_video",
+      "titulo": "Un día dentro de Club Spinning: llegada, ajuste, rodada y comunidad",
+      "meta_description": "Recorre paso a paso cómo se vive una sesión presencial de 40 minutos en Club Spinning Cumbres desde que llegas hasta que sales.",
+      "palabra_clave_principal": "cómo es una clase en Club Spinning",
+      "palabras_clave_secundarias": [
+        "experiencia estudio spinning Cumbres (Plaza Kune)",
+        "rodada presencial 40 minutos",
+        "comunidad spinning Monterrey"
+      ],
+      "resumen_ejecutivo": "Conoce exactamente qué pasa desde que cruzas la puerta en Plaza Kune, Local 208-A hasta que sales con energía renovada y beneficio en nuestra cafetería aliada.",
+      "introduccion": "A veces lo único que falta para animarte a reservar es visualizar cómo será tu primera visita minuto a minuto. No hay sorpresas incómodas ni rituales complicados: diseñamos un recorrido claro desde recepción hasta la sala para que tanto quienes ruedan por primera vez como nuestros socios frecuentes se sientan en casa.",
+      "secciones": [
+        {
+          "subtitulo": "Minuto -15: Bienvenida, tenis SPD y tu lugar reservado",
+          "contenido": "Al llegar das tu nombre en recepción, recibes tu par de tenis con calas SPD de tu talla (si los necesitas), guardas tus cosas en locker y entras a conocer tu bicicleta ya apartada.",
+          "punto_accion": "Avisa al staff si es tu primera visita para acompañarte directo a calibrar sillín y manubrio."
+        },
+        {
+          "subtitulo": "Minuto 0 a 45: Música, bloques guiados y luces bajas",
+          "contenido": "Arrancamos con un calentamiento progresivo para despertar piernas y respirar en ritmo, continuamos con bloques alternados de velocidad y montaña, y cerramos con una canción intensa final más cinco minutos de estiramiento.",
+          "punto_accion": "Enfócate en tu propia respiración y deja que el beat del grupo te impulse."
+        },
+        {
+          "subtitulo": "Post-rodada: Hidratación y comunidad en el barrio",
+          "contenido": "Al salir recoges tu agua fría o pasas con nuestros vecinos aliados por un café de especialidad con beneficio para miembros del estudio antes de seguir con tu día.",
+          "punto_accion": "Comparte una foto o historia desde el estudio para motivar a un amigo a acompañarte la próxima vez."
+        }
+      ],
+      "faq": [
+        {
+          "pregunta": "¿Las luces se apagan por completo durante la clase?",
+          "respuesta": "Trabajamos con iluminación ambiental tenue que permite ver al coach y disfrutar sin distracciones ni oscuridad incómoda."
+        },
+        {
+          "pregunta": "¿Puedo elegir mi bicicleta al reservar?",
+          "respuesta": "Sí, si prefieres una fila trasera o lateral en tu primera clase te ubicamos donde te sientas más cómodo."
+        },
+        {
+          "pregunta": "¿Qué pasa si llego justo a la hora en punto?",
+          "respuesta": "Por seguridad y ajuste ergonómico, recomendamos llegar 15 minutos antes en tu primera vez y al menos 5 minutos antes en tus clases siguientes."
+        }
+      ],
+      "cta_estudio_local": "Deja de imaginarlo y vive tus propios 40 minutos en nuestra sala de Cumbres (Plaza Kune). Envía HORARIOS por DM para elegir tu turno esta semana.",
+      "dm_keyword": "HORARIOS",
+      "infografia": {
+        "titulo": "Línea de Tiempo de tu Visita Presencial",
+        "subtitulo": "60 minutos totales que transforman tu día",
+        "metrica_destacada": "15 min de bienvenida + 40 min de rodada = cero estrés",
+        "pasos": [
+          {
+            "numero": "01",
+            "titulo": "Llegada (-15 min)",
+            "detalle": "Check-in, préstamo de tenis SPD, locker y llenado de botella de agua."
+          },
+          {
+            "numero": "02",
+            "titulo": "Ajuste (-5 min)",
+            "detalle": "Calibración de sillín, manubrio y explicación rápida de la perilla."
+          },
+          {
+            "numero": "03",
+            "titulo": "La rodada (40 min)",
+            "detalle": "Calentamiento, sprints, subidas, canción cumbre y estiramiento final."
+          },
+          {
+            "numero": "04",
+            "titulo": "Post-clase (+10 min)",
+            "detalle": "Hidratación, cambio rápido y café vecino o vuelta ligera a casa."
+          }
+        ],
+        "alt_text": "Línea de tiempo visual de una visita presencial a Club Spinning Cumbres desde la llegada 15 minutos antes hasta el post-clase.",
+        "archivo_svg_sugerido": "infografia-spin-009.svg",
+        "imagen_url_ejemplo": "https://clubspinning.online/blog/assets/spin-009-card.jpg"
+      },
+      "video": {
+        "titulo": "POV: Así se vive una mañana completa en Club Spinning Cumbres",
+        "plataforma_externa": "Instagram Reels",
+        "youtube_embed_url": "https://www.youtube.com/embed/clubspinning-spin-009",
+        "reel_video_url_ejemplo": "https://clubspinning.online/media-preview/spin-009-reel.mp4",
+        "cover_url_ejemplo": "https://clubspinning.online/blog/assets/spin-009-cover.jpg",
+        "duracion_segundos": 34,
+        "hook_3s": "Acompáñanos en primera persona a una rodada de 40 minutos en Cumbres (Plaza Kune).",
+        "musica_mood": "Melodic progressive house 124 BPM",
+        "guion_escenas": [
+          {
+            "tiempo": "0:00–0:07",
+            "visual": "Entrada al estudio a las 06:45 h, recibiendo tenis SPD y toalla en recepción",
+            "audio_texto": "6:45 de la mañana: llegas, recibes tenis SPD y toalla sin complicaciones."
+          },
+          {
+            "tiempo": "0:07–0:16",
+            "visual": "Ajuste rápido de bicicleta y saludo entre compañeros",
+            "audio_texto": "Ajustamos tu bici en tres minutos y entras a una sala de solo 24 lugares."
+          },
+          {
+            "tiempo": "0:16–0:26",
+            "visual": "Clips dinámicos de clase con luces ambientales y energía del coach",
+            "audio_texto": "40 minutos de música, ritmo y resistencia a tu medida."
+          },
+          {
+            "tiempo": "0:26–0:34",
+            "visual": "Salida sonriendo con café en mano cerca del estudio",
+            "audio_texto": "Sales listo para tu día. Escribe HORARIOS por DM y agenda tu turno."
+          }
+        ]
+      },
+      "carousel": {
+        "total_slides": 7,
+        "slides": [
+          {
+            "numero": 1,
+            "encabezado": "Un día en Club Spinning",
+            "cuerpo": "Así se vive paso a paso tu visita presencial en Cumbres (Plaza Kune).",
+            "visual_nota": "Entrada cálida del estudio con letrero."
+          },
+          {
+            "numero": 2,
+            "encabezado": "06:45 — Check-in sin prisas",
+            "cuerpo": "Recoges tu toalla, tus tenis SPD prestados y guardas todo en locker.",
+            "visual_nota": "Mostrador de recepción ordenado."
+          },
+          {
+            "numero": 3,
+            "encabezado": "06:50 — Tu bici a la medida",
+            "cuerpo": "Calibramos sillín y manubrio contigo antes de arrancar.",
+            "visual_nota": "Coach ajustando bici junto a alumna."
+          },
+          {
+            "numero": 4,
+            "encabezado": "07:00 — Arranca la música",
+            "cuerpo": "Luces tenues, sonido envolvente y bloques claros de cadencia y carga.",
+            "visual_nota": "Sala en acción con luces cálidas."
+          },
+          {
+            "numero": 5,
+            "encabezado": "07:40 — Estiramiento guiado",
+            "cuerpo": "Cinco minutos para bajar pulsaciones y relajar piernas.",
+            "visual_nota": "Grupo estirando al final."
+          },
+          {
+            "numero": 6,
+            "encabezado": "07:50 — Comunidad local",
+            "cuerpo": "Café de especialidad vecino y energía para toda tu jornada.",
+            "visual_nota": "Amigos saliendo con vasos de café."
+          },
+          {
+            "numero": 7,
+            "encabezado": "¿En qué horario te vemos?",
+            "cuerpo": "Envía HORARIOS por DM y elige tu turno en Cumbres (Plaza Kune).",
+            "visual_nota": "Resumen de horarios y enlace."
+          }
+        ]
+      },
+      "stories": {
+        "tema_dia": "Detrás de cámaras de una mañana en el estudio",
+        "frames": [
+          {
+            "frame": 1,
+            "tipo": "apertura",
+            "texto_pantalla": "Así arranca nuestro turno de las 07:00 h en Cumbres (Plaza Kune): sala lista, música lista y bicis esperando.",
+            "sticker": "Ubicación: Cumbres (Plaza Kune), Monterrey"
+          },
+          {
+            "frame": 2,
+            "tipo": "encuesta",
+            "texto_pantalla": "¿Qué parte del día te recarga más energía?",
+            "sticker": "Encuesta: Entrenar antes de trabajar / Al salir"
+          },
+          {
+            "frame": 3,
+            "tipo": "valor",
+            "texto_pantalla": "En solo 60 minutos totales (15 de ajuste + 45 de clase) ya cumpliste con tu salud del día.",
+            "sticker": "12 bicis disponibles por turno"
+          },
+          {
+            "frame": 4,
+            "tipo": "cta",
+            "texto_pantalla": "Manda HORARIOS por DM y reserva el turno que mejor se adapte a tu semana.",
+            "sticker": "Enlace: Ver horarios"
+          }
+        ]
+      },
+      "facebook": {
+        "gancho_comunidad": "Muchos vecinos pasan frente a Plaza Kune, Local 208-A preguntándose cómo se vive por dentro una clase de 40 minutos.",
+        "pregunta_debate": "Cuando sales de entrenar, ¿eres de los que corren directo a bañarse para la oficina o se quedan cinco minutos platicando y tomando café?",
+        "evento_titulo": "Rodada Matutina Comunitaria + Descuento Café Aliado",
+        "evento_horario": "Viernes 07:00 h y Sábado 09:00 h",
+        "evento_cupos": 14
+      },
+      "hashtags_tema": [
+        "#UnDiaEnElEstudio",
+        "#RutinaMatutina",
+        "#ComunidadSpinning"
+      ],
+      "estado": "pendiente"
+    },
+    {
+      "id": "spin-010",
+      "slug": "poder-del-beat-ritmo-musical-spinning",
+      "cluster": "musica_mindset_retos",
+      "cluster_nombre": "Música, Mindset y Retos de Estudio",
+      "wp_template_type": "post_video",
+      "titulo": "El poder del beat: cómo el ritmo sincroniza tu pedalada y energía",
+      "meta_description": "Descubre la ciencia detrás de pedalear al ritmo de la música en spinning: menor percepción de fatiga, enfoque mental y energía grupal.",
+      "palabra_clave_principal": "música y ritmo en spinning",
+      "palabras_clave_secundarias": [
+        "beneficios mentales spinning",
+        "pedalear al beat indoor cycling",
+        "playlist spinning motivadora"
+      ],
+      "resumen_ejecutivo": "Pedalear sincronizado con el tempo musical reduce la percepción del esfuerzo y libera tu mente del estrés diario. Conoce por qué la curaduría musical hace la diferencia en sala.",
+      "introduccion": "¿Por qué una canción de cuatro minutos en el estudio pasa volando mientras que cuatro minutos viendo el reloj en una caminadora parecen eternos? La respuesta está en cómo el cerebro sincroniza el movimiento motor con el pulso auditivo. En Club Spinning Cumbres diseñamos cada playlist como una historia sonora que guía tu intensidad sin que tengas que mirar cronómetros.",
+      "secciones": [
+        {
+          "subtitulo": "Sincronización auditivo-motora y menor fatiga percibida",
+          "contenido": "Estudios en ciencia del deporte muestran que moverse al compás de un tempo constante (entre 120 y 135 BPM para planos o 65–75 BPM equivalentes en montaña) optimiza el gasto de oxígeno y disminuye la sensación de cansancio hasta en un 10%.",
+          "punto_accion": "En lugar de contar segundos, escucha el bombo de la batería y alinea cada pisada derecha con el pulso."
+        },
+        {
+          "subtitulo": "Efecto colectivo de rodar 24 personas al unísono",
+          "contenido": "Cuando toda la sala sube o acelera en el mismo compás, se genera una sincronía social que eleva la motivación y ayuda a cruzar ese bloque exigente donde en solitario habrías bajado el ritmo.",
+          "punto_accion": "Siéntate en fila media en tu siguiente clase para absorber toda la energía visual y sonora del grupo."
+        },
+        {
+          "subtitulo": "Desconexión mental de pantallas por 40 minutos",
+          "contenido": "Sin notificaciones ni correos durante tres cuartos de hora, el enfoque en el ritmo y la respiración funciona como una meditación activa en movimiento que despeja la mente después del trabajo.",
+          "punto_accion": "Deja el celular guardado en el locker y regálate 40 minutos continuos solo para ti."
+        }
+      ],
+      "faq": [
+        {
+          "pregunta": "¿Qué géneros musicales suenan en las clases?",
+          "respuesta": "Alternamos electrónica melódica, pop rítmico, rock clásico, urbano y sesiones temáticas especiales los fines de semana."
+        },
+        {
+          "pregunta": "¿Qué pasa si pierdo el ritmo de la canción?",
+          "respuesta": "No pasa nada: solo vuelve a escuchar el pulso o sigue los pies del instructor durante un par de compases."
+        },
+        {
+          "pregunta": "¿El volumen de la sala es cómodo?",
+          "respuesta": "Sí, calibramos el audio para sentir el beat con claridad sin generar fatiga auditiva."
+        }
+      ],
+      "cta_estudio_local": "Ven a sentir cómo una buena playlist cambia por completo tu forma de hacer cardio. Envía PRUEBA por DM y aparta tu bici en Cumbres (Plaza Kune).",
+      "dm_keyword": "PRUEBA",
+      "infografia": {
+        "titulo": "Cómo el Beat Transforma tu Rodada",
+        "subtitulo": "La psicología musical detrás de 40 minutos sin reloj",
+        "metrica_destacada": "Hasta -10% en percepción de fatiga al sincronizar pedalada y ritmo",
+        "pasos": [
+          {
+            "numero": "01",
+            "titulo": "Pulso guía (BPM)",
+            "detalle": "El bombo marca tus RPM naturales sin mirar consolas ni pantallas."
+          },
+          {
+            "numero": "02",
+            "titulo": "Flujo mental",
+            "detalle": "Tu atención cambia de preocupaciones diarias a ritmo y respiración."
+          },
+          {
+            "numero": "03",
+            "titulo": "Impulso grupal",
+            "detalle": "12 bicis moviéndose al mismo tiempo multiplican tu resistencia mental."
+          },
+          {
+            "numero": "04",
+            "titulo": "Cierre eufórico",
+            "detalle": "Endorfinas altas y sensación real de logro al terminar la última canción."
+          }
+        ],
+        "alt_text": "Infografía sobre los beneficios de la música y el beat en spinning: pulso guía, flujo mental, impulso grupal y liberación de endorfinas.",
+        "archivo_svg_sugerido": "infografia-spin-010.svg",
+        "imagen_url_ejemplo": "https://clubspinning.online/blog/assets/spin-010-card.jpg"
+      },
+      "video": {
+        "titulo": "El momento exacto en que cae el beat y toda la sala pedalea junta",
+        "plataforma_externa": "Instagram Reels",
+        "youtube_embed_url": "https://www.youtube.com/embed/clubspinning-spin-010",
+        "reel_video_url_ejemplo": "https://clubspinning.online/media-preview/spin-010-reel.mp4",
+        "cover_url_ejemplo": "https://clubspinning.online/blog/assets/spin-010-cover.jpg",
+        "duracion_segundos": 26,
+        "hook_3s": "Por esto 40 minutos en esta sala se pasan mucho más rápido que 15 minutos viendo el reloj.",
+        "musica_mood": "Progressive house épico 126 BPM",
+        "guion_escenas": [
+          {
+            "tiempo": "0:00–0:05",
+            "visual": "Toma lenta previa al drop con luces bajando y respiraciones profundas",
+            "audio_texto": "Cuando suena el conteo antes del beat, el cansancio del día desaparece."
+          },
+          {
+            "tiempo": "0:05–0:15",
+            "visual": "Explosión de luz sutil y 24 ciclistas pedaleando al unísono",
+            "audio_texto": "El cerebro sincroniza tus piernas con el ritmo y reduce la fatiga percibida."
+          },
+          {
+            "tiempo": "0:15–0:21",
+            "visual": "Sonrisas al terminar el bloque de sprint",
+            "audio_texto": "Cero celular, cero correos: 40 minutos reales de desconexión."
+          },
+          {
+            "tiempo": "0:21–0:26",
+            "visual": "Texto con invitación a enviar DM PRUEBA",
+            "audio_texto": "Comparte este Reel con quien necesita energía hoy y manden PRUEBA por DM."
+          }
+        ]
+      },
+      "carousel": {
+        "total_slides": 7,
+        "slides": [
+          {
+            "numero": 1,
+            "encabezado": "El poder del beat",
+            "cuerpo": "Por qué la música hace que aguantes más y disfrutes cada minuto.",
+            "visual_nota": "Ondas de audio sobre toma de sala en movimiento."
+          },
+          {
+            "numero": 2,
+            "encabezado": "Menos esfuerzo percibido",
+            "cuerpo": "Seguir un tempo claro distrae la mente de la fatiga y ordena la respiración.",
+            "visual_nota": "Icono de audífonos + corazón."
+          },
+          {
+            "numero": 3,
+            "encabezado": "Adiós al cronómetro",
+            "cuerpo": "No cuentas segundos interminables: solo disfrutas canción tras canción.",
+            "visual_nota": "Lista de reproducción de 10 temas."
+          },
+          {
+            "numero": 4,
+            "encabezado": "Sincronía de 12 bicis",
+            "cuerpo": "Rodar al ritmo de otros multiplica tu motivación en los momentos duros.",
+            "visual_nota": "Toma lateral de fila sincronizada."
+          },
+          {
+            "numero": 5,
+            "encabezado": "40 min sin pantallas",
+            "cuerpo": "Desconexión mental total del trabajo y tráfico de la ciudad.",
+            "visual_nota": "Locker cerrado y botella lista."
+          },
+          {
+            "numero": 6,
+            "encabezado": "Playlists temáticas",
+            "cuerpo": "Desde house energético hasta clásicos de rock, pop o duelos de DJ.",
+            "visual_nota": "Cartelera de temáticas del mes."
+          },
+          {
+            "numero": 7,
+            "encabezado": "Ven a sentirlo en vivo",
+            "cuerpo": "Manda PRUEBA por DM y reserva tu lugar en Cumbres (Plaza Kune).",
+            "visual_nota": "CTA presencial con dirección."
+          }
+        ]
+      },
+      "stories": {
+        "tema_dia": "¿Qué música te hace dar un extra en la bici?",
+        "frames": [
+          {
+            "frame": 1,
+            "tipo": "apertura",
+            "texto_pantalla": "Hoy la playlist viene cargada para despejar la cabeza después de la oficina.",
+            "sticker": "Ubicación: Club Spinning Cumbres"
+          },
+          {
+            "frame": 2,
+            "tipo": "encuesta",
+            "texto_pantalla": "¿Qué género te prende más para una montaña?",
+            "sticker": "Encuesta: Electrónica / Rock-Pop"
+          },
+          {
+            "frame": 3,
+            "tipo": "valor",
+            "texto_pantalla": "Tip: en clase apóyate en el pulso del bajo con tu pie derecho para agarrar el beat en 5 segundos.",
+            "sticker": "Turnos tarde: 18:00, 19:00 y 20:00 h"
+          },
+          {
+            "frame": 4,
+            "tipo": "cta",
+            "texto_pantalla": "Envía PRUEBA por DM y ven a liberar endorfinas hoy mismo.",
+            "sticker": "Enlace: Reserva primera rodada"
+          }
+        ]
+      },
+      "facebook": {
+        "gancho_comunidad": "La música correcta en una sala de 24 bicicletas convierte el ejercicio pendiente en tu mejor hora del día.",
+        "pregunta_debate": "¿Qué canción nunca puede faltar en una playlist de spinning para darte el último empujón en la recta final?",
+        "evento_titulo": "Rodada Temática: Electrónica & Pop Anthems",
+        "evento_horario": "Viernes 19:00 h",
+        "evento_cupos": 14
+      },
+      "hashtags_tema": [
+        "#PoderDelBeat",
+        "#Endorfinas",
+        "#MusicaYMente"
+      ],
+      "estado": "pendiente"
+    },
+    {
+      "id": "spin-011",
+      "slug": "reto-12-rodadas-30-dias-habito",
+      "cluster": "musica_mindset_retos",
+      "cluster_nombre": "Música, Mindset y Retos de Estudio",
+      "wp_template_type": "articulo_educativo",
+      "titulo": "Reto 12 rodadas en 30 días: plan realista para crear el hábito",
+      "meta_description": "Completa 12 clases de spinning en 30 días (3 por semana) con este plan sostenible para transformar tu energía y condición física.",
+      "palabra_clave_principal": "reto 30 días spinning",
+      "palabras_clave_secundarias": [
+        "crear hábito de ejercicio en 30 días",
+        "plan 3 clases spinning semana",
+        "reto fitness Cumbres (Plaza Kune)"
+      ],
+      "resumen_ejecutivo": "No necesitas entrenar los 30 días seguidos para ver un cambio real. Tres rodadas semanales suman 12 clases al mes y construyen un hábito sólido sin desgaste.",
+      "introduccion": "La mayoría de los propósitos fracasan por ser extremos: prometer ir seis días a la semana funciona cuatro días y se rompe al primero que surge un imprevisto en el trabajo. El Reto 12 Rodadas en 30 Días parte de una meta humana y alcanzable: tres sesiones de 40 minutos por semana en nuestro estudio de Cumbres (Plaza Kune) para notar cambios visibles en sueño, energía y piernas.",
+      "secciones": [
+        {
+          "subtitulo": "Semana 1 y 2: prioriza asistencia sobre intensidad",
+          "contenido": "Las primeras seis rodadas tienen un solo objetivo: que cruces la puerta en tus días elegidos y termines cada clase sintiendo que podrías volver pasado mañana. Ajusta tus medidas de bici y encuentra tus horarios ancla.",
+          "punto_accion": "Bloquea desde hoy tus tres turnos de la semana en el calendario de tu celular como una junta inamovible."
+        },
+        {
+          "subtitulo": "Semana 3: sube un cuarto de vuelta tu resistencia base",
+          "contenido": "Cuando ya completaste seis sesiones, tu sistema cardiovascular responde mejor. Es el momento ideal para retarte ligeramente en las subidas y mantener la cadencia constante en los coros.",
+          "punto_accion": "Pide al instructor retroalimentación sobre tu postura de pie durante la séptima u octava rodada."
+        },
+        {
+          "subtitulo": "Semana 4: consolida el logro y celebra con tu dupla",
+          "contenido": "Al llegar a la rodada 10, 11 y 12 notarás menos agitación al subir escaleras y mejor descanso nocturno. Invitar a un amigo a tu clase de cierre refuerza el compromiso para el segundo mes.",
+          "punto_accion": "Reclama tu tarjeta de seguimiento en recepción y marca tus 12 sellos."
+        }
+      ],
+      "faq": [
+        {
+          "pregunta": "¿Qué pasa si una semana solo logro ir dos veces?",
+          "respuesta": "Puedes reponer la tercera sesión el sábado o domingo de la siguiente semana sin perder el ritmo del reto."
+        },
+        {
+          "pregunta": "¿Puedo iniciar el reto cualquier lunes o día del mes?",
+          "respuesta": "Sí, los 30 días cuentan desde tu primera clase muestra en estudio."
+        },
+        {
+          "pregunta": "¿Es apto si llevo meses sin hacer ejercicio?",
+          "respuesta": "Totalmente; justamente 3 clases por semana con días de descanso entre medio es el esquema más seguro para empezar."
+        }
+      ],
+      "cta_estudio_local": "Arranca hoy tu Reto 12 Rodadas en 30 Días en Club Spinning Cumbres. Envía PRUEBA por DM y da la primera pedalada de tu mes.",
+      "dm_keyword": "PRUEBA",
+      "infografia": {
+        "titulo": "Ruta del Reto: 12 Rodadas en 30 Días",
+        "subtitulo": "3 sesiones de 40 min/semana = hábito sostenible",
+        "metrica_destacada": "12 clases/mes = 9 horas reales de salud cardiovascular",
+        "pasos": [
+          {
+            "numero": "01",
+            "titulo": "Semana 1 (Rodadas 1–3)",
+            "detalle": "Aprende ajuste de bici, conoce coaches y establece tus 3 horarios fijos."
+          },
+          {
+            "numero": "02",
+            "titulo": "Semana 2 (Rodadas 4–6)",
+            "detalle": "Domina tu respiración y el control básico de cadencia sin rebotes."
+          },
+          {
+            "numero": "03",
+            "titulo": "Semana 3 (Rodadas 7–9)",
+            "detalle": "Suma 1/4 de giro extra en montañas; nota cómo recuperas más rápido."
+          },
+          {
+            "numero": "04",
+            "titulo": "Semana 4 (Rodadas 10–12)",
+            "detalle": "Cierra tus 12 clases, invita a una dupla y consolida tu hábito."
+          }
+        ],
+        "alt_text": "Plan semanal del Reto 12 Rodadas en 30 Días en Club Spinning Cumbres distribuido en 4 semanas progresivas.",
+        "archivo_svg_sugerido": "infografia-spin-011.svg",
+        "imagen_url_ejemplo": "https://clubspinning.online/blog/assets/spin-011-card.jpg"
+      },
+      "video": {
+        "titulo": "El reto realista de 30 días que sí vas a terminar",
+        "plataforma_externa": "YouTube Shorts",
+        "youtube_embed_url": "https://www.youtube.com/embed/clubspinning-spin-011",
+        "reel_video_url_ejemplo": "https://clubspinning.online/media-preview/spin-011-reel.mp4",
+        "cover_url_ejemplo": "https://clubspinning.online/blog/assets/spin-011-cover.jpg",
+        "duracion_segundos": 30,
+        "hook_3s": "Deja de prometer entrenar 6 días a la semana: prueba este reto de solo 12 rodadas al mes.",
+        "musica_mood": "Motivacional upbeat 125 BPM",
+        "guion_escenas": [
+          {
+            "tiempo": "0:00–0:05",
+            "visual": "Calendario mensual con 12 sellos marcados en días alternos",
+            "audio_texto": "No necesitas vivir en el gimnasio para transformar tu energía en un mes."
+          },
+          {
+            "tiempo": "0:05–0:15",
+            "visual": "Alumna marcando Lun / Mié / Vie en su horario del estudio",
+            "audio_texto": "Solo 3 rodadas de 40 minutos a la semana: 12 clases en 30 días."
+          },
+          {
+            "tiempo": "0:15–0:23",
+            "visual": "Progresión en clase del día 1 al día 30 con sonrisa de logro",
+            "audio_texto": "Semanas 1 y 2 agarras ritmo; semanas 3 y 4 sientes piernas y pulmones nuevos."
+          },
+          {
+            "tiempo": "0:23–0:30",
+            "visual": "Invitación a empezar en Cumbres (Plaza Kune) con palabra PRUEBA",
+            "audio_texto": "Empieza con tu clase 1 de 12. Envía PRUEBA por DM."
+          }
+        ]
+      },
+      "carousel": {
+        "total_slides": 7,
+        "slides": [
+          {
+            "numero": 1,
+            "encabezado": "Reto 12 Rodadas en 30 Días",
+            "cuerpo": "El plan realista para construir el hábito sin agotarte en la semana uno.",
+            "visual_nota": "Tarjeta de 12 casillas lista para sellar."
+          },
+          {
+            "numero": 2,
+            "encabezado": "La regla de 3 por semana",
+            "cuerpo": "Ejemplo: Lunes, Miércoles y Viernes (o Sábado). Días de descanso reales.",
+            "visual_nota": "Calendario con 3 días resaltados."
+          },
+          {
+            "numero": 3,
+            "encabezado": "Semana 1: Preséntate",
+            "cuerpo": "Aprende tu ajuste de bici y termina cómodo sin comparar tu ritmo.",
+            "visual_nota": "Casillas 1–3 selladas."
+          },
+          {
+            "numero": 4,
+            "encabezado": "Semana 2: Encuentra tu turno",
+            "cuerpo": "Repite horario para volver automático el camino al estudio en Cumbres (Plaza Kune).",
+            "visual_nota": "Casillas 4–6 selladas."
+          },
+          {
+            "numero": 5,
+            "encabezado": "Semana 3: Sube 1/4 de carga",
+            "cuerpo": "Tu corazón ya recupera más rápido; reta un poco más tus montañas.",
+            "visual_nota": "Casillas 7–9 selladas."
+          },
+          {
+            "numero": 6,
+            "encabezado": "Semana 4: Cierra fuerte",
+            "cuerpo": "Completa las 12 sesiones y evalúa cómo duermes y rindes en tu día.",
+            "visual_nota": "Casillas 10–12 selladas."
+          },
+          {
+            "numero": 7,
+            "encabezado": "¿Cuándo empiezas tu #1?",
+            "cuerpo": "Envía PRUEBA por DM y aparta la primera rodada de tu reto.",
+            "visual_nota": "CTA presencial con dirección."
+          }
+        ]
+      },
+      "stories": {
+        "tema_dia": "Reto 12 rodadas en 30 días — arranca sin presiones",
+        "frames": [
+          {
+            "frame": 1,
+            "tipo": "apertura",
+            "texto_pantalla": "¿Listo para un reto que sí puedas cumplir entre trabajo, casa y tráfico?",
+            "sticker": "Ubicación: Cumbres (Plaza Kune), Monterrey"
+          },
+          {
+            "frame": 2,
+            "tipo": "encuesta",
+            "texto_pantalla": "¿Te sumas a completar 12 rodadas en los próximos 30 días?",
+            "sticker": "Encuesta: ¡Sí, voy por 12! / Quiero info"
+          },
+          {
+            "frame": 3,
+            "tipo": "valor",
+            "texto_pantalla": "Solo 3 clases de 40 min por semana. Con días de recuperación entre sesiones.",
+            "sticker": "Turnos Lun–Dom"
+          },
+          {
+            "frame": 4,
+            "tipo": "cta",
+            "texto_pantalla": "Envía PRUEBA por DM y da hoy tu rodada 1 de 12.",
+            "sticker": "Enlace: Reserva clase 1"
+          }
+        ]
+      },
+      "facebook": {
+        "gancho_comunidad": "La diferencia entre empezar un propósito y cumplirlo está en ponerse una meta realista: 12 rodadas en 30 días.",
+        "pregunta_debate": "¿Con quién te comprometerías a completar 3 clases a la semana este mes? Etiquétalo en comentarios si viven o trabajan cerca.",
+        "evento_titulo": "Arranque del Reto 12 Rodadas en 30 Días — Cumbres (Plaza Kune)",
+        "evento_horario": "Lunes 07:00 h y 19:00 h",
+        "evento_cupos": 14
+      },
+      "hashtags_tema": [
+        "#Reto12Rodadas",
+        "#Habito30Dias",
+        "#ConstanciaReal"
+      ],
+      "estado": "pendiente"
+    },
+    {
+      "id": "spin-012",
+      "slug": "rodadas-tematicas-fin-de-semana-dupla",
+      "cluster": "musica_mindset_retos",
+      "cluster_nombre": "Música, Mindset y Retos de Estudio",
+      "wp_template_type": "post_infografia",
+      "titulo": "Rodadas temáticas de fin de semana: invita a tu dupla en estudio",
+      "meta_description": "Entrenar en pareja o con amigos aumenta la adherencia. Conoce nuestras rodadas temáticas de sábado y domingo en Club Spinning Cumbres.",
+      "palabra_clave_principal": "rodadas temáticas spinning fin de semana",
+      "palabras_clave_secundarias": [
+        "hacer spinning con amigos Monterrey",
+        "plan fin de semana saludable Cumbres (Plaza Kune)",
+        "clase en pareja indoor cycling"
+      ],
+      "resumen_ejecutivo": "Cambiar la rutina del fin de semana por una rodada temática de 40 minutos junto a tu pareja o mejor amigo duplica la diversión y dispara las probabilidades de regresar.",
+      "introduccion": "El sábado y domingo por la mañana son los mejores momentos para probar algo diferente sin la presión de correr a la junta de las nueve. Entrenar acompañado de tu dupla —ya sea tu pareja, roomie o compañero de oficina— transforma el esfuerzo en una experiencia compartida que además termina con un buen café en la colonia.",
+      "secciones": [
+        {
+          "subtitulo": "Por qué entrenar en dupla dispara tu constancia",
+          "contenido": "Está comprobado que cuando apartas bicicleta junto a alguien más, la tasa de asistencia supera el 85%: es mucho más fácil levantarse el sábado cuando sabes que alguien te espera en la puerta del estudio.",
+          "punto_accion": "Envía esta guía a tu dupla hoy y elijan juntos el horario de fin de semana."
+        },
+        {
+          "subtitulo": "Temáticas musicales y duelos de energía en sala",
+          "contenido": "Cada fin de semana programamos playlists especiales —desde clásicos de los 90s y 2000s hasta sesiones de electrónica melódica o pop latino— manteniendo siempre opciones claras para principiantes.",
+          "punto_accion": "Cuéntanos en comentarios o DM qué temática te gustaría escuchar el próximo sábado."
+        },
+        {
+          "subtitulo": "El plan completo: 40 min de bici + café vecino",
+          "contenido": "Después de los turnos de 07:30, 09:00 o 10:30 h en Plaza Kune, Local 208-A, pueden caminar unos pasos hacia nuestra cafetería aliada en Cumbres (Plaza Kune) y disfrutar un desayuno ligero con beneficio de alumno.",
+          "punto_accion": "Aparta dos bicis juntas enviando PRUEBA por DM."
+        }
+      ],
+      "faq": [
+        {
+          "pregunta": "¿Podemos sentarnos en bicicletas contiguas?",
+          "respuesta": "Sí, al reservar juntos o avisarnos por DM bloqueamos dos bicis lado a lado en la sala."
+        },
+        {
+          "pregunta": "¿Qué pasa si mi amigo tiene más condición física que yo?",
+          "respuesta": "Cada quien regula su propia perilla de resistencia; ambos disfrutan la misma música y ritmo al lado del otro."
+        },
+        {
+          "pregunta": "¿Las rodadas temáticas tienen costo extra sobre la clase muestra?",
+          "respuesta": "No, tu primera clase muestra aplica igual para sesiones temáticas de fin de semana."
+        }
+      ],
+      "cta_estudio_local": "Arma el plan saludable de este fin de semana en Cumbres (Plaza Kune): 40 minutos juntos en bici y café vecino después. Envía PRUEBA por DM para apartar sus dos lugares.",
+      "dm_keyword": "PRUEBA",
+      "infografia": {
+        "titulo": "Plan Fin de Semana en Dupla — Cumbres (Plaza Kune)",
+        "subtitulo": "Más de 85% de asistencia cuando entrenas acompañado",
+        "metrica_destacada": "Sáb 07:30 / 09:00 / 10:30 h | Dom 08:30 / 10:00 h",
+        "pasos": [
+          {
+            "numero": "01",
+            "titulo": "Elige tu dupla",
+            "detalle": "Comparte el post con tu amigo, pareja o compañero para fijar día y hora."
+          },
+          {
+            "numero": "02",
+            "titulo": "Dos bicis juntas",
+            "detalle": "Apartamos sus lugares lado a lado y prestamos tenis SPD a ambos."
+          },
+          {
+            "numero": "03",
+            "titulo": "Playlist temática",
+            "detalle": "40 minutos con temáticas musicales especiales y energía de sábado."
+          },
+          {
+            "numero": "04",
+            "titulo": "Café post-rodada",
+            "detalle": "Cierre relajado en nuestra cafetería vecina aliada en Cumbres (Plaza Kune)."
+          }
+        ],
+        "alt_text": "Infografía de plan saludable de fin de semana en dupla en Club Spinning Cumbres con horarios y beneficio en cafetería aliada.",
+        "archivo_svg_sugerido": "infografia-spin-012.svg",
+        "imagen_url_ejemplo": "https://clubspinning.online/blog/assets/spin-012-card.jpg"
+      },
+      "video": {
+        "titulo": "El plan de sábado por la mañana que sustituye la flojera en Cumbres (Plaza Kune)",
+        "plataforma_externa": "Instagram Reels",
+        "youtube_embed_url": "https://www.youtube.com/embed/clubspinning-spin-012",
+        "reel_video_url_ejemplo": "https://clubspinning.online/media-preview/spin-012-reel.mp4",
+        "cover_url_ejemplo": "https://clubspinning.online/blog/assets/spin-012-cover.jpg",
+        "duracion_segundos": 28,
+        "hook_3s": "Mándale este video a la persona con la que vas a entrenar este sábado antes de ir por café.",
+        "musica_mood": "Pop dance festivo 124 BPM",
+        "guion_escenas": [
+          {
+            "tiempo": "0:00–0:05",
+            "visual": "Dos amigos chocando manos entrando al estudio en sábado soleado",
+            "audio_texto": "Cambiar una hora de sofá por 40 minutos en dupla te arregla todo el fin de semana."
+          },
+          {
+            "tiempo": "0:05–0:14",
+            "visual": "Ambos en bicis contiguas siguiendo canción temática alegre",
+            "audio_texto": "Cada quien controla su resistencia, pero la energía se comparte al cien."
+          },
+          {
+            "tiempo": "0:14–0:21",
+            "visual": "Saliendo de sala caminando por Cumbres (Plaza Kune) con café en mano",
+            "audio_texto": "Y saliendo, café vecino con beneficio para seguir la plática."
+          },
+          {
+            "tiempo": "0:21–0:28",
+            "visual": "Horarios de Sáb/Dom y llamado a enviar PRUEBA por DM",
+            "audio_texto": "Aparten dos bicis juntas enviando PRUEBA por DM."
+          }
+        ]
+      },
+      "carousel": {
+        "total_slides": 7,
+        "slides": [
+          {
+            "numero": 1,
+            "encabezado": "Rodadas de Fin de Semana",
+            "cuerpo": "Envía esto a tu dupla y armen el mejor plan saludable en Cumbres (Plaza Kune).",
+            "visual_nota": "Dos bicicletas juntas iluminadas en estudio."
+          },
+          {
+            "numero": 2,
+            "encabezado": "1. Cero cancelaciones",
+            "cuerpo": "Cuando alguien te espera en recepción, es mucho más fácil cumplir.",
+            "visual_nota": "Icono de dos personas + 85% asistencia."
+          },
+          {
+            "numero": 3,
+            "encabezado": "2. Cada quien a su ritmo",
+            "cuerpo": "No importa si uno lleva meses y otro es principiante: la perilla es personal.",
+            "visual_nota": "Dos bicis paralelas con perillas independientes."
+          },
+          {
+            "numero": 4,
+            "encabezado": "3. Temáticas del mes",
+            "cuerpo": "90s/2000s, Pop Anthems, Rock vs Electrónica y sesiones especiales.",
+            "visual_nota": "Cartel de temáticas de sábado."
+          },
+          {
+            "numero": 5,
+            "encabezado": "4. Horarios Sáb y Dom",
+            "cuerpo": "Sábados 07:30, 09:00 y 10:30 h | Domingos 08:30 y 10:00 h.",
+            "visual_nota": "Reloj matutino de fin de semana."
+          },
+          {
+            "numero": 6,
+            "encabezado": "5. Café post-rodada",
+            "cuerpo": "Salen de rodar directo a disfrutar beneficio en cafetería aliada.",
+            "visual_nota": "Taza de espresso junto a calle arbolada."
+          },
+          {
+            "numero": 7,
+            "encabezado": "Reserva sus 2 bicis",
+            "cuerpo": "Envía PRUEBA por DM con el horario que elijan para Cumbres (Plaza Kune).",
+            "visual_nota": "CTA directo de reserva."
+          }
+        ]
+      },
+      "stories": {
+        "tema_dia": "Plan de fin de semana en dupla en Club Spinning Cumbres",
+        "frames": [
+          {
+            "frame": 1,
+            "tipo": "apertura",
+            "texto_pantalla": "¿Cuál es tu excusa para no venir este sábado? Invita a tu dupla y entrenen juntos.",
+            "sticker": "Ubicación: Cumbres (Plaza Kune), Monterrey"
+          },
+          {
+            "frame": 2,
+            "tipo": "encuesta",
+            "texto_pantalla": "¿Qué temática prefieren este fin?",
+            "sticker": "Encuesta: Throwback 2000s / House Energy"
+          },
+          {
+            "frame": 3,
+            "tipo": "valor",
+            "texto_pantalla": "Les apartamos dos bicis juntas y tenis SPD para ambos. Al salir, beneficio en café vecino.",
+            "sticker": "Sáb 07:30, 09:00, 10:30 h | Dom 08:30, 10:00 h"
+          },
+          {
+            "frame": 4,
+            "tipo": "cta",
+            "texto_pantalla": "Manda PRUEBA por DM y aparta los dos lugares antes de que se llenen.",
+            "sticker": "Enlace: Apartar bicis"
+          }
+        ]
+      },
+      "facebook": {
+        "gancho_comunidad": "El mejor plan de sábado en la colonia Cumbres (Plaza Kune) empieza con 40 minutos de música alta sobre la bici y termina con café entre amigos.",
+        "pregunta_debate": "¿A qué amigo o familiar de Monterrey traerías a su primera rodada temática este fin de semana?",
+        "evento_titulo": "Rodada Temática de Fin de Semana en Dupla — Cumbres (Plaza Kune)",
+        "evento_horario": "Sábado 09:00 h y Domingo 10:00 h",
+        "evento_cupos": 16
+      },
+      "hashtags_tema": [
+        "#RodadaTematica",
+        "#EntrenaEnDupla",
+        "#SabadoSaludable"
+      ],
+      "estado": "pendiente"
+    }
+  ]
+}

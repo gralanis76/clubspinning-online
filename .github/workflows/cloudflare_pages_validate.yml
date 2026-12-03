@@ -1,0 +1,35 @@
+name: Validate Static Site & Automation
+
+on:
+  push:
+    branches: [main]
+  pull_request:
+    branches: [main]
+
+jobs:
+  validate:
+    runs-on: ubuntu-latest
+    steps:
+      - name: Checkout repository
+        uses: actions/checkout@v4
+
+      - name: Set up Python 3.13
+        uses: actions/setup-python@v5
+        with:
+          python-version: "3.13"
+
+      - name: Validate workspace configs, templates and zero secrets
+        run: python -m automation.cli validate --config-dir config --strict-secrets
+
+      - name: Verify Cloudflare Pages static site integrity
+        run: |
+          python -c "
+          from pathlib import Path
+          import xml.etree.ElementTree as ET
+          site = Path('site')
+          for req in ['index.html', 'blog/index.html', 'sitemap.xml', 'robots.txt', '_headers']:
+              p = site / req
+              assert p.exists(), f'Missing required static file: {p}'
+          ET.fromstring((site / 'sitemap.xml').read_text(encoding='utf-8'))
+          print('Static site verification passed (Cloudflare Pages ready).')
+          "

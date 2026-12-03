@@ -1,0 +1,52 @@
+{
+  "schema_version": "1.0",
+  "studio_id": "club-spinning-del-valle",
+  "semana_inicio": "2026-11-16",
+  "semana_fin": "2026-11-22",
+  "instagram": {
+    "alcance_total": 4850,
+    "impresiones": 6420,
+    "sends_dm_compartidos": 168,
+    "guardados": 215,
+    "likes": 412,
+    "comentarios": 54,
+    "visitas_perfil": 340,
+    "reels_reproducciones_3s": 3120,
+    "tiempo_promedio_reel_seg": 14.8,
+    "seguidores_nuevos": 46,
+    "mensajes_dm_palabra_clave": {
+      "PRUEBA": 19,
+      "HORARIOS": 11,
+      "BICI": 8
+    }
+  },
+  "facebook": {
+    "alcance_total": 2940,
+    "interacciones": 185,
+    "clics_enlace_blog": 94,
+    "respuestas_eventos": 27,
+    "mensajes_recibidos": 14
+  },
+  "wordpress": {
+    "articulos_publicados": 3,
+    "sesiones_organicas": 410,
+    "paginas_vistas": 690,
+    "clics_cta_whatsapp": 34,
+    "clics_cta_reserva": 22,
+    "tasa_rebote_pct": 48.5,
+    "top_articulo_slug": "ajuste-bici-primera-clase-spinning"
+  },
+  "estudio_fisico": {
+    "consultas_clase_prueba": 52,
+    "clases_prueba_agendadas": 28,
+    "asistencias_reales_show_up": 23,
+    "conversiones_paquete_membresia": 9,
+    "ocupacion_promedio_bicis_pct": 76.4
+  },
+  "objetivos_referencia": {
+    "ig_sends_per_reach_min_pct": 2.5,
+    "ig_saves_per_reach_min_pct": 3.5,
+    "estudio_show_up_min_pct": 75.0,
+    "wp_articulos_semana_min": 2
+  }
+}

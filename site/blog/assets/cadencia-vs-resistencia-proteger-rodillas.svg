@@ -1,0 +1,49 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1080 1350" width="1080" height="1350" role="img" aria-label="Zonas de Cadencia y Resistencia">
+  <defs>
+    <linearGradient id="bgGrad" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#0f172a"/>
+      <stop offset="100%" stop-color="#1e293b"/>
+    </linearGradient>
+    <linearGradient id="accentGrad" x1="0%" y1="0%" x2="100%" y2="0%">
+      <stop offset="0%" stop-color="#f97316"/>
+      <stop offset="100%" stop-color="#ef4444"/>
+    </linearGradient>
+  </defs>
+  <rect width="1080" height="1350" fill="url(#bgGrad)"/>
+  <rect x="60" y="55" width="960" height="10" rx="5" fill="url(#accentGrad)"/>
+
+  <text x="60" y="115" fill="#fb923c" font-family="Arial, Helvetica, sans-serif" font-size="26" font-weight="700">Club Spinning Cumbres · Cumbres (Plaza Kune)</text>
+  <text x="60" y="185" fill="#ffffff" font-family="Arial, Helvetica, sans-serif" font-size="44" font-weight="700">Zonas de Cadencia y Resistencia</text>
+  <text x="60" y="235" fill="#cbd5e1" font-family="Arial, Helvetica, sans-serif" font-size="26">Referencia rápida para pedalear redondo y seguro</text>
+
+  <rect x="60" y="275" width="960" height="76" rx="14" fill="#334155"/>
+  <text x="90" y="323" fill="#fde047" font-family="Arial, Helvetica, sans-serif" font-size="24" font-weight="700">60–75 RPM en montaña | 85–110 RPM en plano con carga base</text>
+
+  <rect x="60" y="390" width="960" height="175" rx="18" fill="#1e293b" stroke="#475569" stroke-width="2"/>
+  <circle cx="130" cy="477" r="40" fill="url(#accentGrad)"/>
+  <text x="130" y="489" text-anchor="middle" fill="#ffffff" font-family="Arial, Helvetica, sans-serif" font-size="30" font-weight="700">01</text>
+  <text x="200" y="458" fill="#ffffff" font-family="Arial, Helvetica, sans-serif" font-size="30" font-weight="700">Base siempre activa</text>
+  <text x="200" y="505" fill="#cbd5e1" font-family="Arial, Helvetica, sans-serif" font-size="22">Nunca pedalees sin resistencia; evita rebotes en sillín y tirones articulares.</text>
+
+  <rect x="60" y="590" width="960" height="175" rx="18" fill="#1e293b" stroke="#475569" stroke-width="2"/>
+  <circle cx="130" cy="677" r="40" fill="url(#accentGrad)"/>
+  <text x="130" y="689" text-anchor="middle" fill="#ffffff" font-family="Arial, Helvetica, sans-serif" font-size="30" font-weight="700">02</text>
+  <text x="200" y="658" fill="#ffffff" font-family="Arial, Helvetica, sans-serif" font-size="30" font-weight="700">Plano rápido (90–110 RPM)</text>
+  <text x="200" y="705" fill="#cbd5e1" font-family="Arial, Helvetica, sans-serif" font-size="22">Carga ligera-media que te permita acelerar sin perder control del torso.</text>
+
+  <rect x="60" y="790" width="960" height="175" rx="18" fill="#1e293b" stroke="#475569" stroke-width="2"/>
+  <circle cx="130" cy="877" r="40" fill="url(#accentGrad)"/>
+  <text x="130" y="889" text-anchor="middle" fill="#ffffff" font-family="Arial, Helvetica, sans-serif" font-size="30" font-weight="700">03</text>
+  <text x="200" y="858" fill="#ffffff" font-family="Arial, Helvetica, sans-serif" font-size="30" font-weight="700">Montaña (60–75 RPM)</text>
+  <text x="200" y="905" fill="#cbd5e1" font-family="Arial, Helvetica, sans-serif" font-size="22">Resistencia media-alta; empuja con talón firme y abdomen activado.</text>
+
+  <rect x="60" y="990" width="960" height="175" rx="18" fill="#1e293b" stroke="#475569" stroke-width="2"/>
+  <circle cx="130" cy="1077" r="40" fill="url(#accentGrad)"/>
+  <text x="130" y="1089" text-anchor="middle" fill="#ffffff" font-family="Arial, Helvetica, sans-serif" font-size="30" font-weight="700">04</text>
+  <text x="200" y="1058" fill="#ffffff" font-family="Arial, Helvetica, sans-serif" font-size="30" font-weight="700">Transición controlada</text>
+  <text x="200" y="1105" fill="#cbd5e1" font-family="Arial, Helvetica, sans-serif" font-size="22">Aumenta carga antes de ponerte de pie para sostener el cuerpo con fluidez.</text>
+
+  <rect x="60" y="1195" width="960" height="105" rx="16" fill="url(#accentGrad)"/>
+  <text x="90" y="1240" fill="#ffffff" font-family="Arial, Helvetica, sans-serif" font-size="24" font-weight="700">Lun–Vie Mañanas 6, 7, 8 y 9 AM | Tardes 6, 7 y 8 PM (40 min)</text>
+  <text x="90" y="1276" fill="#fff7ed" font-family="Arial, Helvetica, sans-serif" font-size="22">Reserva tu primera rodada presencial: https://clubspinning.online/#horarios</text>
+</svg>

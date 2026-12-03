@@ -1,0 +1,12 @@
+[project]
+name = "clubspinning-automation"
+version = "0.1.0"
+description = "Motor de automatización orgánica para estudio presencial de spinning y WordPress en clubspinning.online"
+requires-python = ">=3.13"
+dependencies = []
+
+[tool.pytest.ini_options]
+testpaths = ["tests"]
+python_files = ["test_*.py"]
+pythonpath = ["."]
+addopts = "-q"

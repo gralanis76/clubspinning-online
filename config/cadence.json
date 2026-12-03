@@ -1,0 +1,117 @@
+{
+  "schema_version": "1.0",
+  "timezone": "America/Mexico_City",
+  "wordpress": {
+    "enabled": true,
+    "wp_min_interval_days": 2,
+    "wp_max_interval_days": 3,
+    "target_days_of_week": ["monday", "wednesday", "friday"],
+    "publish_hour_local": "07:30",
+    "default_status": "draft",
+    "atomize_to_social": true,
+    "slot": "articulo_principal"
+  },
+  "instagram": {
+    "enabled": true,
+    "daily_slots": {
+      "stories_diarias": {
+        "days_of_week": ["monday", "tuesday", "wednesday", "thursday", "friday", "saturday", "sunday"],
+        "publish_hour_local": "06:45",
+        "template": "instagram/stories_diarias.md",
+        "frames_min": 3,
+        "frames_max": 5
+      },
+      "feed_principal": {
+        "days_of_week": ["monday", "tuesday", "wednesday", "thursday", "friday", "saturday", "sunday"],
+        "publish_hour_local": "12:30",
+        "schedule_by_weekday": {
+          "monday": "instagram/carousel_slides.md",
+          "tuesday": "instagram/reel_script.md",
+          "wednesday": "instagram/caption_local.md",
+          "thursday": "instagram/reel_script.md",
+          "friday": "instagram/carousel_slides.md",
+          "saturday": "instagram/reel_script.md",
+          "sunday": "instagram/caption_local.md"
+        }
+      }
+    },
+    "constraints": {
+      "max_caption_chars": 2200,
+      "recommended_reel_caption_chars": 1000,
+      "max_hashtags": 30,
+      "recommended_hashtags_min": 5,
+      "recommended_hashtags_max": 10,
+      "max_mentions": 20,
+      "min_carousel_slides": 2,
+      "max_carousel_slides": 10,
+      "allowed_image_extensions": [".jpg", ".jpeg"],
+      "max_image_bytes": 8388608,
+      "native_scheduling_supported": false
+    }
+  },
+  "facebook": {
+    "enabled": true,
+    "daily_slots": {
+      "publicacion_diaria": {
+        "days_of_week": ["monday", "tuesday", "wednesday", "thursday", "friday", "saturday", "sunday"],
+        "publish_hour_local": "13:00",
+        "schedule_by_weekday": {
+          "monday": "facebook/post_articulo_blog.md",
+          "tuesday": "facebook/post_comunidad_local.md",
+          "wednesday": "facebook/post_articulo_blog.md",
+          "thursday": "facebook/evento_rodada.md",
+          "friday": "facebook/post_articulo_blog.md",
+          "saturday": "facebook/evento_rodada.md",
+          "sunday": "facebook/post_comunidad_local.md"
+        }
+      }
+    },
+    "constraints": {
+      "native_scheduling_supported": true,
+      "schedule_min_minutes": 10,
+      "schedule_max_days": 30,
+      "requires_page_access_token": true,
+      "require_https_link": true
+    }
+  },
+  "weekly_kpi": {
+    "enabled": true,
+    "day_of_week": "sunday",
+    "run_hour_local": "20:00",
+    "slot": "reporte_semanal",
+    "template": "prompts/prompt_reporte_semanal.md",
+    "metrics_source_default": "data/sample_metrics.json"
+  },
+  "human_checkpoints": [
+    {
+      "id": "cp_wp_draft_review",
+      "stage": "wordpress",
+      "frequency": "Cada 2–3 días",
+      "action": "Revisar borrador HTML/MD, infografía SVG/WebP y URL externa de video antes de cambiar status de 'draft' a 'publish'."
+    },
+    {
+      "id": "cp_reel_studio_footage",
+      "stage": "instagram",
+      "frequency": "3 veces por semana (Mar/Jue/Sáb)",
+      "action": "Grabar clips reales en estudio con instructores y bicis (sin marcas de agua de TikTok ni gráficos genéricos sin contexto local)."
+    },
+    {
+      "id": "cp_stories_live_spots",
+      "stage": "instagram",
+      "frequency": "Diaria (06:45 h)",
+      "action": "Confirmar cupos disponibles reales de las 24 bicis antes de publicar Stories del día."
+    },
+    {
+      "id": "cp_dm_keyword_booking",
+      "stage": "instagram_facebook",
+      "frequency": "Diaria (en ventana <30 min)",
+      "action": "Recepción confirma turno por DM/WhatsApp ante palabras clave PRUEBA, HORARIOS o BICI y envía recordatorio de llegada 15 min antes."
+    },
+    {
+      "id": "cp_weekly_kpi_and_tokens",
+      "stage": "weekly_kpi",
+      "frequency": "Semanal (Domingos 20:00 h)",
+      "action": "Revisar Sends/Reach, Show-up % de clases prueba y vigencia de Meta System User Token / Application Password WP."
+    }
+  ]
+}

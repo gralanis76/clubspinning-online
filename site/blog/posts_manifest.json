@@ -1,0 +1,53 @@
+{
+  "schema_version": "1.0",
+  "posts": [
+    {
+      "topic_id": "spin-002",
+      "slug": "que-llevar-primera-rodada-45-minutos",
+      "title": "Qué llevar y cómo preparar tu primera rodada de 40 minutos sin nervios",
+      "meta_description": "Guía práctica para tu primera clase de spinning de 40 minutos: ropa ideal, hidratación, llegada 15 min antes y clase muestra en Cumbres (Plaza Kune).",
+      "cluster": "principiantes_tecnica",
+      "cluster_nombre": "Principiantes y Técnica",
+      "published_date": "2026-12-03",
+      "modified_date": "2026-12-03",
+      "template_type": "articulo_educativo",
+      "reading_minutes": 3,
+      "url_path": "/blog/que-llevar-primera-rodada-45-minutos/",
+      "canonical_url": "https://clubspinning.online/blog/que-llevar-primera-rodada-45-minutos/",
+      "og_image_url": "https://clubspinning.online/ClubSpinning_Foto1.jpg",
+      "svg_asset_path": "/blog/assets/que-llevar-primera-rodada-45-minutos.svg"
+    },
+    {
+      "topic_id": "spin-003",
+      "slug": "cadencia-vs-resistencia-proteger-rodillas",
+      "title": "Cadencia vs. resistencia: domina el botón rojo sin sobrecargar rodillas",
+      "meta_description": "Entiende la relación entre RPM y resistencia en spinning para pedalear con potencia, proteger tus rodillas y aprovechar cada clase.",
+      "cluster": "principiantes_tecnica",
+      "cluster_nombre": "Principiantes y Técnica",
+      "published_date": "2026-12-03",
+      "modified_date": "2026-12-03",
+      "template_type": "post_video",
+      "reading_minutes": 3,
+      "url_path": "/blog/cadencia-vs-resistencia-proteger-rodillas/",
+      "canonical_url": "https://clubspinning.online/blog/cadencia-vs-resistencia-proteger-rodillas/",
+      "og_image_url": "https://clubspinning.online/ClubSpinning_Foto1.jpg",
+      "svg_asset_path": "/blog/assets/cadencia-vs-resistencia-proteger-rodillas.svg"
+    },
+    {
+      "topic_id": "spin-001",
+      "slug": "ajuste-bici-primera-clase-spinning",
+      "title": "Cómo ajustar tu bicicleta de spinning en 4 pasos antes de tu primera clase",
+      "meta_description": "Aprende a ajustar altura del sillín, distancia al manubrio y calas antes de tu primera clase de spinning en Club Spinning Cumbres.",
+      "cluster": "principiantes_tecnica",
+      "cluster_nombre": "Principiantes y Técnica",
+      "published_date": "2026-12-03",
+      "modified_date": "2026-12-03",
+      "template_type": "post_infografia",
+      "reading_minutes": 4,
+      "url_path": "/blog/ajuste-bici-primera-clase-spinning/",
+      "canonical_url": "https://clubspinning.online/blog/ajuste-bici-primera-clase-spinning/",
+      "og_image_url": "https://clubspinning.online/ClubSpinning_Foto1.jpg",
+      "svg_asset_path": "/blog/assets/ajuste-bici-primera-clase-spinning.svg"
+    }
+  ]
+}

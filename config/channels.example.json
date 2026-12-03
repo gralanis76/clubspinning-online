@@ -1,0 +1,73 @@
+{
+  "schema_version": "1.0",
+  "live_publish_guard": {
+    "allow_live_env": "ALLOW_LIVE_PUBLISH",
+    "required_value": "true",
+    "default_mode": "dry_run"
+  },
+  "wordpress": {
+    "base_url": "https://clubspinning.online",
+    "base_url_env": "WP_BASE_URL",
+    "require_https": true,
+    "auth_type": "application_password_basic",
+    "username_env": "WP_USERNAME",
+    "password_env": "WP_APP_PASSWORD",
+    "default_post_status": "draft",
+    "default_post_status_env": "WP_DEFAULT_STATUS",
+    "allowed_post_statuses": ["draft", "future", "publish", "pending", "private"],
+    "endpoints": {
+      "posts": "/wp-json/wp/v2/posts",
+      "media": "/wp-json/wp/v2/media",
+      "categories": "/wp-json/wp/v2/categories",
+      "tags": "/wp-json/wp/v2/tags",
+      "users_me": "/wp-json/wp/v2/users/me"
+    },
+    "category_ids": {
+      "principiantes_tecnica": 2,
+      "salud_rendimiento": 3,
+      "guia_local_comunidad": 4,
+      "musica_mindset_retos": 5
+    },
+    "public_media_base_url": "https://clubspinning.online/wp-content/uploads"
+  },
+  "cloudflare_pages": {
+    "enabled": true,
+    "site_url": "https://clubspinning.online",
+    "blog_path": "/blog",
+    "output_dir": "site",
+    "deploy_method": "github_push",
+    "git_remote_env": "CF_PAGES_GIT_REMOTE",
+    "git_branch_env": "CF_PAGES_GIT_BRANCH",
+    "project_name_env": "CF_PAGES_PROJECT_NAME",
+    "default_og_image_url": "https://clubspinning.online/ClubSpinning_Foto1.jpg"
+  },
+  "meta": {
+    "graph_api_version": "v25.0",
+    "graph_api_version_env": "META_GRAPH_API_VERSION",
+    "graph_base_url": "https://graph.facebook.com",
+    "access_token_env": "META_ACCESS_TOKEN",
+    "forbidden_legacy_params_v26_plus": ["pretty", "debug", "date_format", "ids", "If-None-Match"],
+    "instagram": {
+      "ig_user_id_env": "META_IG_USER_ID",
+      "endpoints": {
+        "create_container": "/{version}/{ig_user_id}/media",
+        "check_status": "/{version}/{container_id}?fields=status_code",
+        "publish_container": "/{version}/{ig_user_id}/media_publish",
+        "publishing_limit": "/{version}/{ig_user_id}/content_publishing_limit"
+      },
+      "max_posts_per_24h": 100,
+      "max_containers_per_24h": 400,
+      "container_ttl_hours": 24
+    },
+    "facebook": {
+      "page_id_env": "META_PAGE_ID",
+      "endpoints": {
+        "feed": "/{version}/{page_id}/feed",
+        "photos": "/{version}/{page_id}/photos",
+        "videos": "/{version}/{page_id}/videos"
+      },
+      "schedule_min_minutes": 10,
+      "schedule_max_days": 30
+    }
+  }
+}
