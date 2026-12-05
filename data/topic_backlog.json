@@ -30,7 +30,7 @@
       "cluster_nombre": "Principiantes y Técnica",
       "wp_template_type": "post_infografia",
       "titulo": "Cómo ajustar tu bicicleta de spinning en 4 pasos antes de tu primera clase",
-      "meta_description": "Aprende a ajustar altura del sillín, distancia al manubrio y calas antes de tu primera clase de spinning en Club Spinning Cumbres.",
+      "meta_description": "Aprende a ajustar altura del sillín, distancia al manubrio y pedales antes de tu primera clase de spinning en Club Spinning Cumbres.",
       "palabra_clave_principal": "cómo ajustar bicicleta de spinning",
       "palabras_clave_secundarias": [
         "primera clase de spinning",
@@ -51,15 +51,15 @@
           "punto_accion": "Desliza el carro del asiento hasta sentir peso equilibrado en los isquiones y cero tensión en muñecas."
         },
         {
-          "subtitulo": "3. Altura del manubrio y ajuste seguro del calzado",
-          "contenido": "Si estás empezando o tienes poca movilidad lumbar, coloca el manubrio ligeramente por encima del nivel del sillín para cuidar cuello y espalda baja. Asegura tus tenis en la jaula o engancha las calas SPD que prestamos en recepción para repartir fuerza al empujar y jalar.",
-          "punto_accion": "Llega 15 minutos antes a tu clase muestra en Cumbres (Plaza Kune) para probar sin prisa tu talla de calzado SPD."
+          "subtitulo": "3. Altura del manubrio y ajuste seguro de tus tenis",
+          "contenido": "Si estás empezando o tienes poca movilidad lumbar, coloca el manubrio ligeramente por encima del nivel del sillín para cuidar cuello y espalda baja. Coloca tus tenis deportivos habituales dentro de la canastilla ajustable del pedal y ajusta la correa sobre el metatarso para pedalear firme y cómodo sin necesidad de calzado especial.",
+          "punto_accion": "Llega 15 minutos antes a tu clase muestra en Cumbres (Plaza Kune) para calibrar tu bici con tu coach usando tus propios tenis deportivos."
         }
       ],
       "faq": [
         {
           "pregunta": "¿Necesito comprar tenis especiales para mi primera clase?",
-          "respuesta": "No. En Club Spinning Cumbres prestamos tenis con calas SPD sin costo en tu clase de prueba y nuestras bicis también cuentan con jaula ajustable para tus tenis deportivos."
+          "respuesta": "No. No prestamos tenis con calas porque nuestras bicicletas cuentan con pedales de canastilla ajustable que aceptan cualquier tenis deportivo cómodo."
         },
         {
           "pregunta": "¿Qué pasa si no recuerdo cómo mover los seguros de la bici?",
@@ -95,7 +95,7 @@
           {
             "numero": "04",
             "titulo": "Pie firme en pedal",
-            "detalle": "Ajusta calas SPD o correa de jaula sobre el metatarso antes de añadir resistencia."
+            "detalle": "Acomoda tus tenis deportivos en la canastilla del pedal sobre el metatarso antes de añadir resistencia."
           }
         ],
         "alt_text": "Infografía de 4 pasos para ajustar la bicicleta de spinning: altura de sillín, distancia al manubrio, altura del manubrio y sujeción del pie.",
@@ -124,8 +124,8 @@
           },
           {
             "tiempo": "0:14–0:24",
-            "visual": "Detalle de ajuste de manubrio y colocación de tenis con cala SPD",
-            "audio_texto": "Tres: manubrio cómodo. Cuatro: pie firme en el pedal o cala SPD prestada."
+            "visual": "Detalle de ajuste de manubrio y colocación de tenis deportivos en la canastilla del pedal",
+            "audio_texto": "Tres: manubrio cómodo. Cuatro: tus tenis deportivos bien firmes en la canastilla del pedal."
           },
           {
             "tiempo": "0:24–0:32",
@@ -164,8 +164,8 @@
           {
             "numero": 5,
             "encabezado": "Paso 4: Ajuste del pie",
-            "cuerpo": "Apoya el metatarso sobre el eje del pedal; prestamos tenis con calas SPD.",
-            "visual_nota": "Primer plano de calzado ajustado en pedal."
+            "cuerpo": "Apoya el metatarso sobre el eje del pedal; nuestras bicis aceptan cualquier tenis deportivo.",
+            "visual_nota": "Primer plano de tenis deportivos ajustados en pedal."
           },
           {
             "numero": 6,
@@ -194,7 +194,7 @@
             "frame": 2,
             "tipo": "encuesta",
             "texto_pantalla": "Si vinieras esta semana, ¿qué te gustaría resolver primero?",
-            "sticker": "Encuesta: Ajuste de bici / Tenis SPD"
+            "sticker": "Encuesta: Ajuste de bici / Qué llevar"
           },
           {
             "frame": 3,
@@ -242,14 +242,14 @@
       "introduccion": "Dar el paso de reservar tu primera bicicleta en un estudio físico suele venir acompañado de pequeñas dudas prácticas: qué ropa usar, cuánto tiempo antes llegar o qué hacer si necesitas bajar el ritmo a mitad de una canción. En Club Spinning Cumbres diseñamos una experiencia amigable donde cada persona controla su perilla de resistencia mientras comparte la energía de una sala de 12 bicis.",
       "secciones": [
         {
-          "subtitulo": "Ropa cómoda, botella de agua y lo que el estudio incluye",
-          "contenido": "Elige licras o shorts ajustados para evitar rozaduras con el sillín y una playera transpirable. Trae una botella reutilizable de al menos 750 ml; en nuestra sala de Cumbres (Plaza Kune) te incluimos toalla de mano, casilleros y préstamo de tenis con calas SPD.",
-          "punto_accion": "Prepara tu mochila desde la noche anterior con agua, cambio ligero y liga para el cabello si lo usas largo."
+          "subtitulo": "Ropa cómoda, tus tenis habituales y botella de 600 ml",
+          "contenido": "Elige licras o shorts cómodos para evitar rozaduras con el sillín y una playera transpirable. Ven con tus tenis deportivos habituales: no necesitas comprar calzado especial ni contamos con préstamo de tenis con calas, ya que nuestras bicicletas aceptan cualquier tenis deportivo con canastilla ajustable. Trae una botella de agua de 600 ml para hidratarte durante la sesión y ten en cuenta que no contamos con lockers ni regaderas, por lo que te sugerimos llegar ya con tu ropa deportiva y traer solo lo esencial.",
+          "punto_accion": "Prepara desde la noche anterior tu ropa deportiva, tus tenis cómodos, una toalla pequeña personal y tu botella de agua de 600 ml."
         },
         {
           "subtitulo": "Hidratación y snack ligero 60 minutos antes",
           "contenido": "Evita entrenar completamente en ayunas si es tu primera vez o justo después de una comida pesada. Un plátano, medio pan tostado o un puñado pequeño de nueces una hora antes te dará energía estable durante los 40 minutos.",
-          "punto_accion": "Toma sorbos pequeños de agua cada dos canciones sin esperar a sentir sed."
+          "punto_accion": "Toma sorbos pequeños de tu botella de 600 ml cada dos canciones sin esperar a sentir sed."
         },
         {
           "subtitulo": "Tu ritmo vale más que la velocidad del grupo",
@@ -268,38 +268,38 @@
         },
         {
           "pregunta": "¿Hay regaderas y lockers en el estudio?",
-          "respuesta": "Contamos con lockers para tus pertenencias, vestidores y amenidades básicas para que puedas regresar a tu oficina o casa en Cumbres (Plaza Kune)."
+          "respuesta": "No contamos con lockers ni regaderas en el estudio. Te recomendamos venir ya vestido con tu ropa deportiva y traer únicamente lo esencial (tu botella de 600 ml, llaves y celular), ya que puedes mantener tus cosas cerca de tu bici durante la clase."
         }
       ],
       "cta_estudio_local": "¿Listo para vivir tus primeros 40 minutos sobre la bici? Reserva tu clase muestra presencial en Cumbres (Plaza Kune) enviando PRUEBA por DM o eligiendo turno en línea.",
       "dm_keyword": "PRUEBA",
       "infografia": {
         "titulo": "Kit Esencial para tu Primera Rodada",
-        "subtitulo": "Qué traer de casa y qué te prestamos en estudio",
+        "subtitulo": "Qué traer de casa para disfrutar tus 40 minutos en Plaza Kune",
         "metrica_destacada": "15 min de anticipación = ingreso tranquilo y bici ajustada",
         "pasos": [
           {
             "numero": "01",
             "titulo": "Ropa transpirable",
-            "detalle": "Shorts o leggings cómodos sin costuras gruesas y playera ligera."
+            "detalle": "Ven ya con shorts o leggings cómodos y playera ligera (no contamos con lockers ni regaderas)."
           },
           {
             "numero": "02",
-            "titulo": "Botella de 750 ml",
-            "detalle": "Tenemos estación de rellenado de agua purificada antes de entrar a sala."
+            "titulo": "Botella de 600 ml",
+            "detalle": "Trae tu botella de agua de 600 ml para mantenerte hidratado durante los 40 minutos."
           },
           {
             "numero": "03",
-            "titulo": "Calzado incluido",
-            "detalle": "Te prestamos tenis con calas SPD en tu primera clase o traes tenis deportivos."
+            "titulo": "Tus tenis deportivos",
+            "detalle": "No necesitas calzado especial: nuestras bicis aceptan cualquier tenis deportivo."
           },
           {
             "numero": "04",
             "titulo": "Llega 15 min antes",
-            "detalle": "Tiempo clave para check-in, locker y ajuste personalizado con tu coach."
+            "detalle": "Tiempo clave para check-in y ajuste personalizado de tu bici con tu coach."
           }
         ],
-        "alt_text": "Guía visual de qué llevar a tu primera clase de spinning de 40 minutos: ropa deportiva, agua, calzado SPD prestado y llegada 15 minutos antes.",
+        "alt_text": "Guía visual de qué llevar a tu primera clase de spinning de 40 minutos: ropa deportiva cómoda, botella de 600 ml, tus tenis deportivos y llegada 15 minutos antes.",
         "archivo_svg_sugerido": "infografia-spin-002.svg",
         "imagen_url_ejemplo": "https://clubspinning.online/blog/assets/spin-002-card.jpg"
       },
@@ -310,18 +310,18 @@
         "reel_video_url_ejemplo": "https://clubspinning.online/media-preview/spin-002-reel.mp4",
         "cover_url_ejemplo": "https://clubspinning.online/blog/assets/spin-002-cover.jpg",
         "duracion_segundos": 28,
-        "hook_3s": "Si mañana es tu primera clase de spinning, solo necesitas meter estas 3 cosas en tu mochila.",
+        "hook_3s": "Si mañana es tu primera clase de spinning, solo necesitas estas 3 cosas.",
         "musica_mood": "Pop electrónico motivador 126 BPM",
         "guion_escenas": [
           {
             "tiempo": "0:00–0:04",
-            "visual": "Persona guardando botella y playera en mochila frente a recepción del estudio",
+            "visual": "Persona llegando con ropa deportiva, tenis habituales y botella de 600 ml",
             "audio_texto": "¿Primera clase de spinning? No compres nada extra, solo trae esto."
           },
           {
             "tiempo": "0:04–0:12",
-            "visual": "Mostrando ropa deportiva, botella de agua y tenis SPD del estudio",
-            "audio_texto": "Ropa cómoda, botella de agua y ganas de moverte. Los tenis SPD y toalla van por nuestra cuenta."
+            "visual": "Mostrando ropa deportiva, botella de agua de 600 ml y tenis deportivos normales",
+            "audio_texto": "Ropa cómoda, botella de 600 ml y tus tenis deportivos de siempre: nuestras bicis aceptan cualquier tenis."
           },
           {
             "tiempo": "0:12–0:21",
@@ -346,21 +346,21 @@
           },
           {
             "numero": 2,
-            "encabezado": "1. Qué ponerte",
-            "cuerpo": "Leggings o shorts ajustados y playera fresca que permita transpirar.",
+            "encabezado": "1. Ven ya con ropa cómoda",
+            "cuerpo": "Leggings o shorts cómodos y playera fresca (no contamos con lockers ni regaderas).",
             "visual_nota": "Iconografía de vestimenta cómoda."
           },
           {
             "numero": 3,
-            "encabezado": "2. Qué incluye el estudio",
-            "cuerpo": "Préstamo de tenis con calas SPD, toalla fresca y locker durante tu clase.",
-            "visual_nota": "Foto de estante con tenis SPD limpios."
+            "encabezado": "2. Tus tenis deportivos",
+            "cuerpo": "No necesitas calzado especial ni calas: nuestras bicis aceptan cualquier tenis.",
+            "visual_nota": "Foto de tenis deportivos en pedal de bici."
           },
           {
             "numero": 4,
-            "encabezado": "3. Qué traer de casa",
-            "cuerpo": "Botella de agua de 750 ml y un snack ligero 1 hora antes de rodar.",
-            "visual_nota": "Botella reutilizable junto a bici."
+            "encabezado": "3. Botella de 600 ml",
+            "cuerpo": "Trae tu botella de agua de 600 ml y un snack ligero 1 hora antes de rodar.",
+            "visual_nota": "Botella de 600 ml junto a bici."
           },
           {
             "numero": 5,
@@ -388,7 +388,7 @@
           {
             "frame": 1,
             "tipo": "apertura",
-            "texto_pantalla": "¿Primer día en el estudio? Te quitamos el estrés: toalla y tenis SPD ya están listos aquí.",
+            "texto_pantalla": "¿Primer día en el estudio? No necesitas tenis especiales: nuestras bicis aceptan cualquier tenis deportivo.",
             "sticker": "Ubicación: Cumbres (Plaza Kune), Monterrey"
           },
           {
@@ -400,7 +400,7 @@
           {
             "frame": 3,
             "tipo": "valor",
-            "texto_pantalla": "Solo trae agua, ropa cómoda y llega 15 min antes para tu ajuste tranquilo.",
+            "texto_pantalla": "Ven con ropa cómoda, tu botella de 600 ml y llega 15 min antes (no contamos con lockers ni regaderas).",
             "sticker": "Cupo limitado: 12 bicis por turno"
           },
           {
@@ -414,8 +414,8 @@
       "facebook": {
         "gancho_comunidad": "¿Te gustaría empezar spinning pero te da pena ser la única persona nueva en el salón?",
         "pregunta_debate": "Quienes ya ruedan con nosotros: ¿qué consejo le darían a alguien que viene a su primera clase esta semana?",
-        "evento_titulo": "Semana de Bienvenida: Clases Muestra de 45 Minutos",
-        "evento_horario": "Lunes a Viernes 08:30 h y 19:00 h",
+        "evento_titulo": "Semana de Bienvenida: Clases Muestra de 40 Minutos",
+        "evento_horario": "Lunes a Viernes 08:00 h y 19:00 h",
         "evento_cupos": 10
       },
       "hashtags_tema": [
@@ -1236,7 +1236,7 @@
       "cluster_nombre": "Guía Local y Comunidad Presencial",
       "wp_template_type": "articulo_educativo",
       "titulo": "Clases de spinning en Cumbres (Plaza Kune) Monterrey: horarios, bici de prueba y qué esperar",
-      "meta_description": "Conoce los horarios, ubicación en Plaza Kune, Local 208-A, préstamo de tenis SPD y cómo apartar tu clase de prueba en Cumbres (Plaza Kune).",
+      "meta_description": "Conoce los horarios, ubicación en Plaza Kune, Local 208-A, bicis aptas para cualquier tenis y cómo apartar tu clase muestra gratis en Cumbres.",
       "palabra_clave_principal": "clases de spinning en Cumbres (Plaza Kune) Monterrey",
       "palabras_clave_secundarias": [
         "estudio spinning Monterrey",
@@ -1258,14 +1258,14 @@
         },
         {
           "subtitulo": "Qué incluye tu primera clase de prueba presencial",
-          "contenido": "Tu primera visita incluye reserva de una de nuestras 24 bicicletas, ajuste ergonómico personalizado con el equipo, préstamo de tenis con calas SPD y toalla. No necesitas experiencia previa ni equipo propio.",
+          "contenido": "Tu primera visita incluye reserva de una de nuestras 12 bicicletas y ajuste ergonómico personalizado con tu coach. No necesitas experiencia previa ni calzado especial: nuestras bicis aceptan cualquier tenis deportivo (solo trae tu botella de 600 ml; no contamos con lockers ni regaderas).",
           "punto_accion": "Aparta tu lugar en dos minutos enviando HORARIOS por DM o reservando directo en línea."
         }
       ],
       "faq": [
         {
           "pregunta": "¿Cuántas bicicletas tiene la sala?",
-          "respuesta": "Contamos con 24 bicicletas para mantener atención cercana de nuestros coaches en cada fila."
+          "respuesta": "Contamos con 12 bicicletas para mantener atención cercana de nuestros coaches en cada fila."
         },
         {
           "pregunta": "¿Tienen estacionamiento para bicicleta o auto?",
@@ -1301,7 +1301,7 @@
           {
             "numero": "04",
             "titulo": "Clase muestra lista",
-            "detalle": "Tenis SPD prestados, toalla y ajuste guiado 15 min antes."
+            "detalle": "Ajuste guiado 15 min antes; nuestras bicis aceptan cualquier tenis deportivo."
           }
         ],
         "alt_text": "Guía visual con horarios de Club Spinning Cumbres, ubicación en Plaza Kune, Local 208-A y beneficios de clase muestra.",
@@ -1325,8 +1325,8 @@
           },
           {
             "tiempo": "0:05–0:14",
-            "visual": "Recepción mostrando horarios de mañana y tarde y estante de tenis SPD",
-            "audio_texto": "Turnos desde las 6 de la mañana y hasta las 8 de la noche, con préstamo de calzado incluido."
+            "visual": "Recepción mostrando horarios de mañana y tarde y sala boutique de 12 bicis",
+            "audio_texto": "Turnos de mañana desde las 6 AM y de tarde hasta las 8 PM; ven con cualquier tenis deportivo."
           },
           {
             "tiempo": "0:14–0:21",
@@ -1376,7 +1376,7 @@
           {
             "numero": 6,
             "encabezado": "Primera clase todo incluido",
-            "cuerpo": "Ajuste ergonómico 15 min antes, préstamo de tenis SPD y toalla.",
+            "cuerpo": "Ajuste ergonómico 15 min antes; nuestras bicis aceptan cualquier tenis deportivo.",
             "visual_nota": "Checklist de bienvenida."
           },
           {
@@ -1405,7 +1405,7 @@
           {
             "frame": 3,
             "tipo": "valor",
-            "texto_pantalla": "Tenemos espacio para bici/auto y préstamo de tenis SPD en tu clase muestra.",
+            "texto_pantalla": "Tenemos estacionamiento gratis en Plaza Kune y nuestras bicis aceptan cualquier tenis en tu clase muestra.",
             "sticker": "40 min efectivos de rodada"
           },
           {
@@ -1474,7 +1474,7 @@
         },
         {
           "pregunta": "¿Qué amenidades suman valor real al estudio?",
-          "respuesta": "Préstamo de calzado SPD, toallas limpias, agua purificada, lockers seguros y alianzas con negocios locales del barrio."
+          "respuesta": "Grupos boutique de máximo 12 bicis, ajuste ergonómico personalizado, estacionamiento gratis en Plaza Kune y pedales que aceptan cualquier tenis deportivo (no contamos con lockers ni regaderas)."
         }
       ],
       "cta_estudio_local": "Pon a prueba estos 5 criterios en persona visitando Club Spinning Cumbres en Cumbres (Plaza Kune). Escribe PRUEBA por DM y agenda tu primera rodada hoy.",
@@ -1526,8 +1526,8 @@
           },
           {
             "tiempo": "0:05–0:16",
-            "visual": "Tomas rápidas de ajuste de bici, ventilación y tenis SPD limpios",
-            "audio_texto": "Uno: bicis firmes sin ruidos. Dos: préstamo de tenis SPD y buena ventilación."
+            "visual": "Tomas rápidas de ajuste de bici, ventilación y bicis impecables en sala",
+            "audio_texto": "Uno: bicis firmes sin ruidos. Dos: bicis que aceptan cualquier tenis deportivo y buena ventilación."
           },
           {
             "tiempo": "0:16–0:25",
@@ -1607,7 +1607,7 @@
             "frame": 3,
             "tipo": "valor",
             "texto_pantalla": "Aquí combinamos ambos: 12 bicis mantenidas al día, coaches cercanos y ubicación a 2 cuadras del metro.",
-            "sticker": "Préstamo de tenis SPD incluido"
+            "sticker": "Aceptamos cualquier tenis deportivo"
           },
           {
             "frame": 4,
@@ -1649,8 +1649,8 @@
       "introduccion": "A veces lo único que falta para animarte a reservar es visualizar cómo será tu primera visita minuto a minuto. No hay sorpresas incómodas ni rituales complicados: diseñamos un recorrido claro desde recepción hasta la sala para que tanto quienes ruedan por primera vez como nuestros socios frecuentes se sientan en casa.",
       "secciones": [
         {
-          "subtitulo": "Minuto -15: Bienvenida, tenis SPD y tu lugar reservado",
-          "contenido": "Al llegar das tu nombre en recepción, recibes tu par de tenis con calas SPD de tu talla (si los necesitas), guardas tus cosas en locker y entras a conocer tu bicicleta ya apartada.",
+          "subtitulo": "Minuto -15: Bienvenida, ajuste de bici y tu lugar reservado",
+          "contenido": "Al llegar das tu nombre en recepción, dejas tu botella de 600 ml y pertenencias ligeras junto a tu lugar (no contamos con lockers ni regaderas) y calibras tu bicicleta usando tus propios tenis deportivos.",
           "punto_accion": "Avisa al staff si es tu primera visita para acompañarte directo a calibrar sillín y manubrio."
         },
         {
@@ -1688,7 +1688,7 @@
           {
             "numero": "01",
             "titulo": "Llegada (-15 min)",
-            "detalle": "Check-in, préstamo de tenis SPD, locker y llenado de botella de agua."
+            "detalle": "Check-in, acomodo de tu botella de 600 ml y ajuste personalizado de bici de agua."
           },
           {
             "numero": "02",
@@ -1722,8 +1722,8 @@
         "guion_escenas": [
           {
             "tiempo": "0:00–0:07",
-            "visual": "Entrada al estudio a las 06:45 h, recibiendo tenis SPD y toalla en recepción",
-            "audio_texto": "6:45 de la mañana: llegas, recibes tenis SPD y toalla sin complicaciones."
+            "visual": "Entrada al estudio a las 06:45 h, saludando al coach con botella de 600 ml y tenis deportivos en recepción",
+            "audio_texto": "Llegas con tus tenis deportivos y botella de 600 ml, ajustamos tu bici y arrancamos sin complicaciones."
           },
           {
             "tiempo": "0:07–0:16",
@@ -1754,7 +1754,7 @@
           {
             "numero": 2,
             "encabezado": "06:45 — Check-in sin prisas",
-            "cuerpo": "Recoges tu toalla, tus tenis SPD prestados y guardas todo en locker.",
+            "cuerpo": "Acomodas tu botella de 600 ml junto a tu bici y ajustas tus tenis deportivos en el pedal.",
             "visual_nota": "Mostrador de recepción ordenado."
           },
           {
@@ -1862,7 +1862,7 @@
         {
           "subtitulo": "Desconexión mental de pantallas por 40 minutos",
           "contenido": "Sin notificaciones ni correos durante tres cuartos de hora, el enfoque en el ritmo y la respiración funciona como una meditación activa en movimiento que despeja la mente después del trabajo.",
-          "punto_accion": "Deja el celular guardado en el locker y regálate 40 minutos continuos solo para ti."
+          "punto_accion": "Deja el celular en silencio junto a tu bici y regálate 40 minutos continuos solo para ti."
         }
       ],
       "faq": [
@@ -1974,7 +1974,7 @@
             "numero": 5,
             "encabezado": "40 min sin pantallas",
             "cuerpo": "Desconexión mental total del trabajo y tráfico de la ciudad.",
-            "visual_nota": "Locker cerrado y botella lista."
+            "visual_nota": "Botella de 600 ml junto a la bici lista."
           },
           {
             "numero": 6,
@@ -2020,7 +2020,7 @@
         ]
       },
       "facebook": {
-        "gancho_comunidad": "La música correcta en una sala de 24 bicicletas convierte el ejercicio pendiente en tu mejor hora del día.",
+        "gancho_comunidad": "La música correcta en una sala de 12 bicicletas convierte el ejercicio pendiente en tu mejor hora del día.",
         "pregunta_debate": "¿Qué canción nunca puede faltar en una playlist de spinning para darte el último empujón en la recta final?",
         "evento_titulo": "Rodada Temática: Electrónica & Pop Anthems",
         "evento_horario": "Viernes 19:00 h",
@@ -2296,7 +2296,7 @@
           {
             "numero": "02",
             "titulo": "Dos bicis juntas",
-            "detalle": "Apartamos sus lugares lado a lado y prestamos tenis SPD a ambos."
+            "detalle": "Apartamos sus lugares lado a lado; solo traigan tenis deportivos y botella de 600 ml."
           },
           {
             "numero": "03",
@@ -2410,7 +2410,7 @@
           {
             "frame": 3,
             "tipo": "valor",
-            "texto_pantalla": "Les apartamos dos bicis juntas y tenis SPD para ambos. Al salir, beneficio en café vecino.",
+            "texto_pantalla": "Les apartamos dos bicis juntas; solo traigan sus tenis deportivos y botella de 600 ml. Al salir, beneficio en café vecino.",
             "sticker": "Sáb 07:30, 09:00, 10:30 h | Dom 08:30, 10:00 h"
           },
           {

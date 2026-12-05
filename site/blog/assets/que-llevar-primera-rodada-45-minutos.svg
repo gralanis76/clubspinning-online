@@ -14,7 +14,7 @@
 
   <text x="60" y="115" fill="#fb923c" font-family="Arial, Helvetica, sans-serif" font-size="26" font-weight="700">Club Spinning Cumbres · Cumbres (Plaza Kune)</text>
   <text x="60" y="185" fill="#ffffff" font-family="Arial, Helvetica, sans-serif" font-size="44" font-weight="700">Kit Esencial para tu Primera Rodada</text>
-  <text x="60" y="235" fill="#cbd5e1" font-family="Arial, Helvetica, sans-serif" font-size="26">Qué traer de casa y qué te prestamos en estudio</text>
+  <text x="60" y="235" fill="#cbd5e1" font-family="Arial, Helvetica, sans-serif" font-size="26">Qué traer de casa para disfrutar tus 40 minutos en Plaza Kune</text>
 
   <rect x="60" y="275" width="960" height="76" rx="14" fill="#334155"/>
   <text x="90" y="323" fill="#fde047" font-family="Arial, Helvetica, sans-serif" font-size="24" font-weight="700">15 min de anticipación = ingreso tranquilo y bici ajustada</text>
@@ -23,25 +23,25 @@
   <circle cx="130" cy="477" r="40" fill="url(#accentGrad)"/>
   <text x="130" y="489" text-anchor="middle" fill="#ffffff" font-family="Arial, Helvetica, sans-serif" font-size="30" font-weight="700">01</text>
   <text x="200" y="458" fill="#ffffff" font-family="Arial, Helvetica, sans-serif" font-size="30" font-weight="700">Ropa transpirable</text>
-  <text x="200" y="505" fill="#cbd5e1" font-family="Arial, Helvetica, sans-serif" font-size="22">Shorts o leggings cómodos sin costuras gruesas y playera ligera.</text>
+  <text x="200" y="505" fill="#cbd5e1" font-family="Arial, Helvetica, sans-serif" font-size="22">Ven ya con shorts o leggings cómodos y playera ligera (no contamos con lockers ni regaderas).</text>
 
   <rect x="60" y="590" width="960" height="175" rx="18" fill="#1e293b" stroke="#475569" stroke-width="2"/>
   <circle cx="130" cy="677" r="40" fill="url(#accentGrad)"/>
   <text x="130" y="689" text-anchor="middle" fill="#ffffff" font-family="Arial, Helvetica, sans-serif" font-size="30" font-weight="700">02</text>
-  <text x="200" y="658" fill="#ffffff" font-family="Arial, Helvetica, sans-serif" font-size="30" font-weight="700">Botella de 750 ml</text>
-  <text x="200" y="705" fill="#cbd5e1" font-family="Arial, Helvetica, sans-serif" font-size="22">Tenemos estación de rellenado de agua purificada antes de entrar a sala.</text>
+  <text x="200" y="658" fill="#ffffff" font-family="Arial, Helvetica, sans-serif" font-size="30" font-weight="700">Botella de 600 ml</text>
+  <text x="200" y="705" fill="#cbd5e1" font-family="Arial, Helvetica, sans-serif" font-size="22">Trae tu botella de agua de 600 ml para mantenerte hidratado durante los 40 minutos.</text>
 
   <rect x="60" y="790" width="960" height="175" rx="18" fill="#1e293b" stroke="#475569" stroke-width="2"/>
   <circle cx="130" cy="877" r="40" fill="url(#accentGrad)"/>
   <text x="130" y="889" text-anchor="middle" fill="#ffffff" font-family="Arial, Helvetica, sans-serif" font-size="30" font-weight="700">03</text>
-  <text x="200" y="858" fill="#ffffff" font-family="Arial, Helvetica, sans-serif" font-size="30" font-weight="700">Calzado incluido</text>
-  <text x="200" y="905" fill="#cbd5e1" font-family="Arial, Helvetica, sans-serif" font-size="22">Te prestamos tenis con calas SPD en tu primera clase o traes tenis deportivos.</text>
+  <text x="200" y="858" fill="#ffffff" font-family="Arial, Helvetica, sans-serif" font-size="30" font-weight="700">Tus tenis deportivos</text>
+  <text x="200" y="905" fill="#cbd5e1" font-family="Arial, Helvetica, sans-serif" font-size="22">No necesitas calzado especial: nuestras bicis aceptan cualquier tenis deportivo.</text>
 
   <rect x="60" y="990" width="960" height="175" rx="18" fill="#1e293b" stroke="#475569" stroke-width="2"/>
   <circle cx="130" cy="1077" r="40" fill="url(#accentGrad)"/>
   <text x="130" y="1089" text-anchor="middle" fill="#ffffff" font-family="Arial, Helvetica, sans-serif" font-size="30" font-weight="700">04</text>
   <text x="200" y="1058" fill="#ffffff" font-family="Arial, Helvetica, sans-serif" font-size="30" font-weight="700">Llega 15 min antes</text>
-  <text x="200" y="1105" fill="#cbd5e1" font-family="Arial, Helvetica, sans-serif" font-size="22">Tiempo clave para check-in, locker y ajuste personalizado con tu coach.</text>
+  <text x="200" y="1105" fill="#cbd5e1" font-family="Arial, Helvetica, sans-serif" font-size="22">Tiempo clave para check-in y ajuste personalizado de tu bici con tu coach.</text>
 
   <rect x="60" y="1195" width="960" height="105" rx="16" fill="url(#accentGrad)"/>
   <text x="90" y="1240" fill="#ffffff" font-family="Arial, Helvetica, sans-serif" font-size="24" font-weight="700">Lun–Vie Mañanas 6, 7, 8 y 9 AM | Tardes 6, 7 y 8 PM (40 min)</text>
