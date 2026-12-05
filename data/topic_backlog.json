@@ -444,7 +444,7 @@
       "secciones": [
         {
           "subtitulo": "Qué es la cadencia (RPM) y cómo seguir el beat",
-          "contenido": "La cadencia mide cuántas vueltas completas dan tus pedales en un minuto. En planos rápidos solemos trabajar entre 90 y 110 RPM siguiendo el pulso de la música, mientras que en subidas de montaña bajamos entre 60 y 75 RPM con mayor empuje.",
+          "contenido": "La cadencia es qué tan rápido giran tus pedales siguiendo el pulso de la música (alrededor de 90 a 110 RPM en planos rápidos y 60 a 75 RPM en subidas de montaña). Nuestras bicis no tienen consola con RPM, pero los instructores marcan el ritmo exacto en cada canción para que te desconectes de las pantallas y pedalees con técnica segura.",
           "punto_accion": "Si notas que tu cadera rebota sobre el asiento, agrega de inmediato un cuarto o medio giro de resistencia."
         },
         {
@@ -469,7 +469,7 @@
         },
         {
           "pregunta": "¿Las bicis del estudio muestran RPM en consola?",
-          "respuesta": "Sí, además nuestros instructores marcan el ritmo musical exacto para que te sea natural mantener una cadencia estable."
+          "respuesta": "No. Nuestras bicis no tienen consola con RPM, pero nuestros instructores marcan el ritmo musical en cada bloque para que te sea natural mantener una cadencia estable sin mirar pantallas."
         }
       ],
       "cta_estudio_local": "Aprende a sentir la mezcla exacta de ritmo y resistencia con corrección en vivo de nuestros coaches en Cumbres (Plaza Kune). Manda BICI por DM y agenda tu clase de prueba.",
@@ -617,7 +617,7 @@
         "pregunta_debate": "En clase, ¿eres team sprints veloces en plano o team montañas pesadas con ritmo lento?",
         "evento_titulo": "Clínica Práctica de Técnica y Potencia en Bici",
         "evento_horario": "Jueves 19:00 h (turno guiado 40 min)",
-        "evento_cupos": 14
+        "evento_cupos": 12
       },
       "hashtags_tema": [
         "#CadenciaYResistencia",
@@ -717,7 +717,7 @@
         "guion_escenas": [
           {
             "tiempo": "0:00–0:05",
-            "visual": "Coach señalando curva de zonas de pulso en pantalla del estudio",
+            "visual": "Coach explicando zonas de intensidad y ritmo en la sala del estudio",
             "audio_texto": "Entrenar al tope los 40 minutos no es la vía más rápida para mejorar tu condición."
           },
           {
@@ -818,7 +818,7 @@
         "pregunta_debate": "¿Notas mejor tu progreso cuando mides pulsaciones o cuando ves que aguantas más canciones sin bajar la perilla?",
         "evento_titulo": "Rodada de Resistencia Inteligente — Intervalos Zona 3/4",
         "evento_horario": "Martes y Jueves 19:00 h",
-        "evento_cupos": 14
+        "evento_cupos": 12
       },
       "hashtags_tema": [
         "#CienciaDelCardio",
@@ -1622,7 +1622,7 @@
         "pregunta_debate": "Para ti, ¿qué detalle convierte una clase de ejercicio en un lugar al que sí te dan ganas de regresar cada semana?",
         "evento_titulo": "Mañana de Café Post-Rodada con Aliado Local Cumbres (Plaza Kune)",
         "evento_horario": "Sábado 09:00 h (café de especialidad vecino al salir)",
-        "evento_cupos": 14
+        "evento_cupos": 12
       },
       "hashtags_tema": [
         "#EstudioLocal",
@@ -1823,7 +1823,7 @@
         "pregunta_debate": "Cuando sales de entrenar, ¿eres de los que corren directo a bañarse para la oficina o se quedan cinco minutos platicando y tomando café?",
         "evento_titulo": "Rodada Matutina Comunitaria + Descuento Café Aliado",
         "evento_horario": "Viernes 07:00 h y Sábado 09:00 h",
-        "evento_cupos": 14
+        "evento_cupos": 12
       },
       "hashtags_tema": [
         "#UnDiaEnElEstudio",
@@ -2024,7 +2024,7 @@
         "pregunta_debate": "¿Qué canción nunca puede faltar en una playlist de spinning para darte el último empujón en la recta final?",
         "evento_titulo": "Rodada Temática: Electrónica & Pop Anthems",
         "evento_horario": "Viernes 19:00 h",
-        "evento_cupos": 14
+        "evento_cupos": 12
       },
       "hashtags_tema": [
         "#PoderDelBeat",
@@ -2225,7 +2225,7 @@
         "pregunta_debate": "¿Con quién te comprometerías a completar 3 clases a la semana este mes? Etiquétalo en comentarios si viven o trabajan cerca.",
         "evento_titulo": "Arranque del Reto 12 Rodadas en 30 Días — Cumbres (Plaza Kune)",
         "evento_horario": "Lunes 07:00 h y 19:00 h",
-        "evento_cupos": 14
+        "evento_cupos": 12
       },
       "hashtags_tema": [
         "#Reto12Rodadas",
