@@ -30,36 +30,36 @@
       "cluster_nombre": "Principiantes y Técnica",
       "wp_template_type": "post_infografia",
       "titulo": "Cómo ajustar tu bicicleta de spinning en 4 pasos antes de tu primera clase",
-      "meta_description": "Aprende a ajustar altura del sillín, distancia al manubrio y pedales antes de tu primera clase de spinning en Club Spinning Cumbres.",
+      "meta_description": "Aprende a ajustar altura del asiento, distancia al manubrio y pedales antes de tu primera clase de spinning en Club Spinning Cumbres.",
       "palabra_clave_principal": "cómo ajustar bicicleta de spinning",
       "palabras_clave_secundarias": [
         "primera clase de spinning",
-        "ajuste sillín indoor cycling",
+        "ajuste asiento indoor cycling",
         "spinning principiantes Cumbres (Plaza Kune)"
       ],
       "resumen_ejecutivo": "Un ajuste ergonómico correcto evita molestias en rodillas y zona lumbar desde el primer minuto. Sigue estos cuatro puntos de referencia en el estudio antes de iniciar tu rodada de 40 minutos.",
-      "introduccion": "El mayor freno de quienes quieren probar su primera clase presencial de spinning es pensar que no aguantarán la postura o que terminarán con dolor de rodilla. En nueve de cada diez casos, la incomodidad no proviene de la condición física, sino de un sillín demasiado bajo o un manubrio mal alineado. En Club Spinning Cumbres te acompañamos quince minutos antes de cada turno para calibrar tu bici y que solo te concentres en disfrutar la música.",
+      "introduccion": "El mayor freno de quienes quieren probar su primera clase presencial de spinning es pensar que no aguantarán la postura o que terminarán con dolor de rodilla. En nueve de cada diez casos, la incomodidad no proviene de la condición física, sino de un asiento demasiado bajo o un manubrio mal alineado. En Club Spinning Cumbres te acompañamos quince minutos antes de cada turno para calibrar tu bici y que solo te concentres en disfrutar la música.",
       "secciones": [
         {
-          "subtitulo": "1. Altura del sillín alineada con tu cresta ilíaca",
+          "subtitulo": "1. Altura del asiento alineada con tu cresta ilíaca",
           "contenido": "Colócate de pie junto a la bicicleta y sube o baja el poste del asiento hasta que quede a la altura de la parte superior de tu hueso de la cadera. Al subirte y colocar el pedal en el punto más bajo, tu rodilla debe mantener una ligera flexión de 25 a 30 grados sin bloquearse.",
           "punto_accion": "Pide al instructor verificar el número de poste en tu primera visita para recordarlo en tus siguientes rodadas."
         },
         {
-          "subtitulo": "2. Distancia horizontal entre sillín y manubrio",
-          "contenido": "Apoya el antebrazo desde la punta del sillín hacia el manubrio: la distancia ideal equivale aproximadamente al largo de tu codo a la punta de los dedos. Con los pedales paralelos al piso, la rótula de la pierna delantera debe caer alineada sobre el eje del pedal.",
+          "subtitulo": "2. Distancia horizontal entre asiento y manubrio",
+          "contenido": "Apoya el antebrazo desde la punta del asiento hacia el manubrio: la distancia ideal equivale aproximadamente al largo de tu codo a la punta de los dedos. Con los pedales paralelos al piso, la rótula de la pierna delantera debe caer alineada sobre el eje del pedal.",
           "punto_accion": "Desliza el carro del asiento hasta sentir peso equilibrado en los isquiones y cero tensión en muñecas."
         },
         {
           "subtitulo": "3. Altura del manubrio y ajuste seguro de tus tenis",
-          "contenido": "Si estás empezando o tienes poca movilidad lumbar, coloca el manubrio ligeramente por encima del nivel del sillín para cuidar cuello y espalda baja. Coloca tus tenis deportivos habituales dentro de la canastilla ajustable del pedal y ajusta la correa sobre el metatarso para pedalear firme y cómodo sin necesidad de calzado especial.",
+          "contenido": "Si estás empezando o tienes poca movilidad lumbar, coloca el manubrio ligeramente por encima del nivel del asiento para cuidar cuello y espalda baja. No prestamos tenis, pero puedes usar cualquier tenis deportivo (de preferencia con suela dura): colócalos dentro de la canastilla ajustable del pedal y ajusta la correa sobre el metatarso para pedalear firme y cómodo.",
           "punto_accion": "Llega 15 minutos antes a tu clase muestra en Cumbres (Plaza Kune) para calibrar tu bici con tu coach usando tus propios tenis deportivos."
         }
       ],
       "faq": [
         {
           "pregunta": "¿Necesito comprar tenis especiales para mi primera clase?",
-          "respuesta": "No. No prestamos tenis con calas porque nuestras bicicletas cuentan con pedales de canastilla ajustable que aceptan cualquier tenis deportivo cómodo."
+          "respuesta": "No. No prestamos tenis, pero puedes usar cualquier tenis deportivo (de preferencia con suela dura), ya que nuestras bicicletas cuentan con pedales de canastilla ajustable."
         },
         {
           "pregunta": "¿Qué pasa si no recuerdo cómo mover los seguros de la bici?",
@@ -79,26 +79,26 @@
         "pasos": [
           {
             "numero": "01",
-            "titulo": "Sillín a la cadera",
+            "titulo": "Asiento a la cadera",
             "detalle": "Nivela el asiento con la cresta ilíaca de pie; flexión suave de 25°–30° al pedalear."
           },
           {
             "numero": "02",
             "titulo": "Distancia codo-dedos",
-            "detalle": "Mide del borde del sillín al manubrio y alinea la rótula sobre el eje del pedal."
+            "detalle": "Mide del borde del asiento al manubrio y alinea la rótula sobre el eje del pedal."
           },
           {
             "numero": "03",
             "titulo": "Manubrio cómodo",
-            "detalle": "Súbelo 2–3 cm sobre el sillín en tus primeras rodadas para relajar hombros y cuello."
+            "detalle": "Súbelo 2–3 cm sobre el asiento en tus primeras rodadas para relajar hombros y cuello."
           },
           {
             "numero": "04",
             "titulo": "Pie firme en pedal",
-            "detalle": "Acomoda tus tenis deportivos en la canastilla del pedal sobre el metatarso antes de añadir resistencia."
+            "detalle": "Usa cualquier tenis (de preferencia con suela dura) y ajústalos en la canastilla del pedal sobre el metatarso."
           }
         ],
-        "alt_text": "Infografía de 4 pasos para ajustar la bicicleta de spinning: altura de sillín, distancia al manubrio, altura del manubrio y sujeción del pie.",
+        "alt_text": "Infografía de 4 pasos para ajustar la bicicleta de spinning: altura de asiento, distancia al manubrio, altura del manubrio y sujeción del pie.",
         "archivo_svg_sugerido": "infografia-spin-001.svg",
         "imagen_url_ejemplo": "https://clubspinning.online/blog/assets/spin-001-card.jpg"
       },
@@ -119,8 +119,8 @@
           },
           {
             "tiempo": "0:04–0:14",
-            "visual": "Demostración rápida de altura de sillín a la cadera y medición con antebrazo",
-            "audio_texto": "Uno: sillín a tu cadera. Dos: distancia de tu codo al manubrio para cuidar rodillas."
+            "visual": "Demostración rápida de altura de asiento a la cadera y medición con antebrazo",
+            "audio_texto": "Uno: asiento a tu cadera. Dos: distancia de tu codo al manubrio para cuidar rodillas."
           },
           {
             "tiempo": "0:14–0:24",
@@ -145,32 +145,32 @@
           },
           {
             "numero": 2,
-            "encabezado": "Paso 1: Altura del sillín",
+            "encabezado": "Paso 1: Altura del asiento",
             "cuerpo": "Alinéalo con tu cadera de pie; abajo tu rodilla queda con flexión suave de 25°.",
             "visual_nota": "Diagrama lateral señalando cresta ilíaca y ángulo de rodilla."
           },
           {
             "numero": 3,
-            "encabezado": "Paso 2: Sillín adelante/atrás",
-            "cuerpo": "Mide del pico del sillín al manubrio con tu antebrazo y dedos.",
+            "encabezado": "Paso 2: Asiento adelante/atrás",
+            "cuerpo": "Mide del pico del asiento al manubrio con tu antebrazo y dedos.",
             "visual_nota": "Instructor midiendo distancia con antebrazo."
           },
           {
             "numero": 4,
             "encabezado": "Paso 3: Altura del manubrio",
-            "cuerpo": "Si vas empezando, déjalo un poco más alto que el sillín para liberar hombros.",
+            "cuerpo": "Si vas empezando, déjalo un poco más alto que el asiento para liberar hombros.",
             "visual_nota": "Zoom a perilla numerada del poste frontal."
           },
           {
             "numero": 5,
             "encabezado": "Paso 4: Ajuste del pie",
-            "cuerpo": "Apoya el metatarso sobre el eje del pedal; nuestras bicis aceptan cualquier tenis deportivo.",
+            "cuerpo": "Apoya el metatarso sobre el eje del pedal; usa cualquier tenis (de preferencia con suela dura).",
             "visual_nota": "Primer plano de tenis deportivos ajustados en pedal."
           },
           {
             "numero": 6,
             "encabezado": "Guarda tus números",
-            "cuerpo": "Anota tus medidas (ej. Sillín 14 / Manubrio 6) para llegar directo a tu bici.",
+            "cuerpo": "Anota tus medidas (ej. Asiento 14 / Manubrio 6) para llegar directo a tu bici.",
             "visual_nota": "Tarjeta visual con ejemplo de medidas."
           },
           {
@@ -199,7 +199,7 @@
           {
             "frame": 3,
             "tipo": "valor",
-            "texto_pantalla": "Tip rápido: el sillín va a la altura de tu hueso de la cadera, nunca más bajo.",
+            "texto_pantalla": "Tip rápido: el asiento va a la altura de tu hueso de la cadera, nunca más bajo.",
             "sticker": "Cupos hoy: Bicis disponibles mañana y tarde"
           },
           {
@@ -212,7 +212,7 @@
       },
       "facebook": {
         "gancho_comunidad": "Muchos vecinos de Cumbres (Plaza Kune) nos preguntan si necesitan experiencia previa o equipo especial para su primera clase de spinning.",
-        "pregunta_debate": "Cuando probaste bicicleta fija por primera vez, ¿qué ajuste te costó más trabajo: altura del sillín o la resistencia?",
+        "pregunta_debate": "Cuando probaste bicicleta fija por primera vez, ¿qué ajuste te costó más trabajo: altura del asiento o la resistencia?",
         "evento_titulo": "Rodada de Inducción y Ajuste Personalizado — Principiantes Cumbres (Plaza Kune)",
         "evento_horario": "Sábado 10:30 h (llegar 10:15 h para ajuste de bici)",
         "evento_cupos": 12
@@ -243,7 +243,7 @@
       "secciones": [
         {
           "subtitulo": "Ropa cómoda, tus tenis habituales y botella de 600 ml",
-          "contenido": "Elige licras o shorts cómodos para evitar rozaduras con el sillín y una playera transpirable. Ven con tus tenis deportivos habituales: no necesitas comprar calzado especial ni contamos con préstamo de tenis con calas, ya que nuestras bicicletas aceptan cualquier tenis deportivo con canastilla ajustable. Trae una botella de agua de 600 ml para hidratarte durante la sesión y ten en cuenta que no contamos con lockers ni regaderas, por lo que te sugerimos llegar ya con tu ropa deportiva y traer solo lo esencial.",
+          "contenido": "Elige licras o shorts cómodos para evitar rozaduras con el asiento y una playera transpirable. Ven con tus tenis deportivos habituales: no prestamos tenis, pero puedes usar cualquier tenis deportivo (de preferencia con suela dura), ya que nuestras bicicletas cuentan con canastilla ajustable. Trae una botella de agua de 600 ml para hidratarte durante la sesión y ten en cuenta que no contamos con lockers ni regaderas, por lo que te sugerimos llegar ya con tu ropa deportiva y traer solo lo esencial.",
           "punto_accion": "Prepara desde la noche anterior tu ropa deportiva, tus tenis cómodos, una toalla pequeña personal y tu botella de agua de 600 ml."
         },
         {
@@ -291,7 +291,7 @@
           {
             "numero": "03",
             "titulo": "Tus tenis deportivos",
-            "detalle": "No necesitas calzado especial: nuestras bicis aceptan cualquier tenis deportivo."
+            "detalle": "No prestamos tenis: puedes usar cualquier tenis deportivo (de preferencia con suela dura)."
           },
           {
             "numero": "04",
@@ -353,7 +353,7 @@
           {
             "numero": 3,
             "encabezado": "2. Tus tenis deportivos",
-            "cuerpo": "No necesitas calzado especial ni calas: nuestras bicis aceptan cualquier tenis.",
+            "cuerpo": "No prestamos tenis, pero puedes usar cualquier tenis (de preferencia con suela dura).",
             "visual_nota": "Foto de tenis deportivos en pedal de bici."
           },
           {
@@ -439,13 +439,13 @@
         "RPM indoor cycling",
         "técnica de pedaleo spinning"
       ],
-      "resumen_ejecutivo": "Pedalear rápido sin carga provoca rebotes en el sillín y estrés articular. Aprende a equilibrar revoluciones por minuto (RPM) y resistencia en la perilla para entrenar seguro.",
+      "resumen_ejecutivo": "Pedalear rápido sin carga provoca rebotes en el asiento y estrés articular. Aprende a equilibrar revoluciones por minuto (RPM) y resistencia en la perilla para entrenar seguro.",
       "introduccion": "Uno de los errores más comunes al iniciar en el ciclismo indoor es dejar la perilla totalmente suelta para alcanzar el ritmo de la canción. Cuando la rueda gira sin freno, tus articulaciones absorben el impacto del rebote y desaprovechas el trabajo muscular. En nuestras clases presenciales de Club Spinning enseñamos desde el minuto uno cómo sentir la carga justa bajo tus pies.",
       "secciones": [
         {
           "subtitulo": "Qué es la cadencia (RPM) y cómo seguir el beat",
           "contenido": "La cadencia mide cuántas vueltas completas dan tus pedales en un minuto. En planos rápidos solemos trabajar entre 90 y 110 RPM siguiendo el pulso de la música, mientras que en subidas de montaña bajamos entre 60 y 75 RPM con mayor empuje.",
-          "punto_accion": "Si notas que tu cadera rebota sobre el sillín, agrega de inmediato un cuarto o medio giro de resistencia."
+          "punto_accion": "Si notas que tu cadera rebota sobre el asiento, agrega de inmediato un cuarto o medio giro de resistencia."
         },
         {
           "subtitulo": "La base mínima de resistencia: tu cinturón de seguridad",
@@ -454,14 +454,14 @@
         },
         {
           "subtitulo": "Subidas de pie sin recargar el peso sobre el manubrio",
-          "contenido": "Al ponerte de pie en montaña, añade resistencia suficiente para sostener tu peso corporal con piernas y abdomen activo, sin colgar las muñecas ni bloquear codos. La cadera se mantiene atrás, cerca de la punta del sillín.",
+          "contenido": "Al ponerte de pie en montaña, añade resistencia suficiente para sostener tu peso corporal con piernas y abdomen activo, sin colgar las muñecas ni bloquear codos. La cadera se mantiene atrás, cerca de la punta del asiento.",
           "punto_accion": "Practica transiciones suaves sentado-de pie guiado por nuestros instructores en estudio."
         }
       ],
       "faq": [
         {
           "pregunta": "¿El spinning lastima las rodillas si tuve molestias al correr?",
-          "respuesta": "Al ser un ejercicio sin impacto contra el pavimento, suele ser muy amigable con las rodillas siempre que el sillín esté bien ajustado y mantengas resistencia mínima."
+          "respuesta": "Al ser un ejercicio sin impacto contra el pavimento, suele ser muy amigable con las rodillas siempre que el asiento esté bien ajustado y mantengas resistencia mínima."
         },
         {
           "pregunta": "¿Cuántas vueltas debo girar el botón en una subida?",
@@ -482,7 +482,7 @@
           {
             "numero": "01",
             "titulo": "Base siempre activa",
-            "detalle": "Nunca pedalees sin resistencia; evita rebotes en sillín y tirones articulares."
+            "detalle": "Nunca pedalees sin resistencia; evita rebotes en asiento y tirones articulares."
           },
           {
             "numero": "02",
@@ -560,7 +560,7 @@
           {
             "numero": 4,
             "encabezado": "Señal de alerta: rebote",
-            "cuerpo": "Si tu cadera salta en el sillín, te falta resistencia inmediata.",
+            "cuerpo": "Si tu cadera salta en el asiento, te falta resistencia inmediata.",
             "visual_nota": "Comparativa postura inestable vs estable."
           },
           {
@@ -601,7 +601,7 @@
           {
             "frame": 3,
             "tipo": "valor",
-            "texto_pantalla": "Regla de oro hoy: antes de levantarte del sillín, gira un cuarto extra tu perilla.",
+            "texto_pantalla": "Regla de oro hoy: antes de levantarte del asiento, gira un cuarto extra tu perilla.",
             "sticker": "Cupos hoy disponibles"
           },
           {
@@ -1047,7 +1047,7 @@
       "secciones": [
         {
           "subtitulo": "Cero impacto repetitivo contra el asfalto",
-          "contenido": "Cada zancada al correr multiplica entre dos y tres veces tu peso corporal sobre tobillos y rodillas. En la bicicleta estática el peso descansa sobre el sillín y el movimiento circular fluido cuida las articulaciones.",
+          "contenido": "Cada zancada al correr multiplica entre dos y tres veces tu peso corporal sobre tobillos y rodillas. En la bicicleta estática el peso descansa sobre el asiento y el movimiento circular fluido cuida las articulaciones.",
           "punto_accion": "Si vienes de una pausa larga o tienes historial de molestias articulares, inicia en estudio antes de sumar kilómetros."
         },
         {
@@ -1560,7 +1560,7 @@
             "numero": 3,
             "encabezado": "2. Guía para principiantes",
             "cuerpo": "Que alguien te reciba 15 min antes y te enseñe ajuste y resistencia.",
-            "visual_nota": "Coach ajustando sillín con alumna."
+            "visual_nota": "Coach ajustando asiento con alumna."
           },
           {
             "numero": 4,
@@ -1651,7 +1651,7 @@
         {
           "subtitulo": "Minuto -15: Bienvenida, ajuste de bici y tu lugar reservado",
           "contenido": "Al llegar das tu nombre en recepción, dejas tu botella de 600 ml y pertenencias ligeras junto a tu lugar (no contamos con lockers ni regaderas) y calibras tu bicicleta usando tus propios tenis deportivos.",
-          "punto_accion": "Avisa al staff si es tu primera visita para acompañarte directo a calibrar sillín y manubrio."
+          "punto_accion": "Avisa al staff si es tu primera visita para acompañarte directo a calibrar asiento y manubrio."
         },
         {
           "subtitulo": "Minuto 0 a 45: Música, bloques guiados y luces bajas",
@@ -1693,7 +1693,7 @@
           {
             "numero": "02",
             "titulo": "Ajuste (-5 min)",
-            "detalle": "Calibración de sillín, manubrio y explicación rápida de la perilla."
+            "detalle": "Calibración de asiento, manubrio y explicación rápida de la perilla."
           },
           {
             "numero": "03",
@@ -1760,7 +1760,7 @@
           {
             "numero": 3,
             "encabezado": "06:50 — Tu bici a la medida",
-            "cuerpo": "Calibramos sillín y manubrio contigo antes de arrancar.",
+            "cuerpo": "Calibramos asiento y manubrio contigo antes de arrancar.",
             "visual_nota": "Coach ajustando bici junto a alumna."
           },
           {

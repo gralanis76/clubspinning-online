@@ -23,7 +23,7 @@
   <circle cx="130" cy="477" r="40" fill="url(#accentGrad)"/>
   <text x="130" y="489" text-anchor="middle" fill="#ffffff" font-family="Arial, Helvetica, sans-serif" font-size="30" font-weight="700">01</text>
   <text x="200" y="458" fill="#ffffff" font-family="Arial, Helvetica, sans-serif" font-size="30" font-weight="700">Base siempre activa</text>
-  <text x="200" y="505" fill="#cbd5e1" font-family="Arial, Helvetica, sans-serif" font-size="22">Nunca pedalees sin resistencia; evita rebotes en sillín y tirones articulares.</text>
+  <text x="200" y="505" fill="#cbd5e1" font-family="Arial, Helvetica, sans-serif" font-size="22">Nunca pedalees sin resistencia; evita rebotes en asiento y tirones articulares.</text>
 
   <rect x="60" y="590" width="960" height="175" rx="18" fill="#1e293b" stroke="#475569" stroke-width="2"/>
   <circle cx="130" cy="677" r="40" fill="url(#accentGrad)"/>

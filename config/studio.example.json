@@ -34,7 +34,7 @@
   "capacidad_bicis": 12,
   "duracion_clase_min": 40,
   "oferta_primera_clase": "1ra Clase Muestra GRATIS + $0 Costo de Inscripción (grupos boutique de máximo 12 bicis, 40 min)",
-  "requisitos_primera_visita": "Llega 10–15 minutos antes para ajustar tu bici a tu estatura; no necesitas calzado especial, trae tenis cómodos y botella de agua.",
+  "requisitos_primera_visita": "Llega 10–15 minutos antes para ajustar tu bici a tu estatura; no prestamos tenis, pero puedes usar cualquier tenis deportivo (de preferencia con suela dura) y trae tu botella de agua de 600 ml.",
   "utm_defaults": {
     "utm_medium": "organic",
     "utm_campaign_prefix": "clubspinning",
@@ -68,7 +68,7 @@
     "BICI": {
       "keyword": "BICI",
       "intent": "Dudas de principiantes sobre ajuste de bici, calzado y nivel",
-      "respuesta_corta": "No necesitas experiencia previa ni calzado especial: puedes venir con tus tenis deportivos y tu coach ajusta tu bici a tu medida desde el minuto 1 (máximo 12 bicis).",
+      "respuesta_corta": "No necesitas experiencia previa ni calzado especial: no prestamos tenis, pero puedes usar cualquier tenis deportivo (de preferencia con suela dura) y tu coach ajusta tu bici a tu medida desde el minuto 1 (máximo 12 bicis).",
       "cta_siguiente_paso": "Dinos si prefieres mañana o tarde para apartar tu primera clase muestra gratis."
     }
   },
