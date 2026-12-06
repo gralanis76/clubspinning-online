@@ -12,7 +12,7 @@
 
 {{topic_cta_local}}
 
-Si vives o trabajas cerca de {{studio_colonia}}, ven a rodar 45 minutos con nosotros en {{studio_nombre}}.
+Si vives o trabajas cerca de {{studio_colonia}}, ven a rodar {{studio_duracion_min}} minutos con nosotros en {{studio_nombre}}.
 
 - **Agenda tu clase muestra aquí:** {{utm_fb_url}}
 - **Escríbenos por WhatsApp:** {{whatsapp_cta_url}}

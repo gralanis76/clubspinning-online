@@ -27,7 +27,7 @@
 
 {{topic_cta_local}}
 
-En {{studio_nombre}} ({{studio_colonia}}, {{studio_ciudad}}) cuidamos cada detalle de tus 45 minutos sobre la bici.
+En {{studio_nombre}} ({{studio_colonia}}, {{studio_ciudad}}) cuidamos cada detalle de tus {{studio_duracion_min}} minutos sobre la bici.
 
 Envía "{{dm_keyword}}" por DM o aparta tu bici de prueba presencial aquí: {{utm_ig_url}}
 
