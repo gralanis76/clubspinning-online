@@ -1008,11 +1008,12 @@ def test_meta_connection(config: AppConfig, *, timeout: float = 20.0) -> dict[st
         raise LiveGuardError(f"Faltan variables Meta válidas en .env: {', '.join(missing)}")
 
     known_secrets = [token]
-    pub = LivePublisher(timeout=timeout, max_retries=1)
+    pub = LivePublisher()
     headers = {"Authorization": f"Bearer {token}"}
+    req_timeout = int(timeout)
 
     page_url = f"{base_graph}/{ver}/{page_id}?fields=id,name,access_token,instagram_business_account"
-    page_resp = pub._http_json("GET", page_url, headers=headers, known_secrets=known_secrets)
+    page_resp = pub._http_json("GET", page_url, headers=headers, timeout=req_timeout, known_secrets=known_secrets)
     page_token_present = bool(str(page_resp.get("access_token") or "").strip())
     if page_token_present:
         known_secrets.append(str(page_resp["access_token"]))
@@ -1020,10 +1021,10 @@ def test_meta_connection(config: AppConfig, *, timeout: float = 20.0) -> dict[st
     linked_ig_id = str(linked_ig.get("id") or "") if isinstance(linked_ig, Mapping) else ""
 
     ig_url = f"{base_graph}/{ver}/{ig_id}?fields=id,username,media_count"
-    ig_resp = pub._http_json("GET", ig_url, headers=headers, known_secrets=known_secrets)
+    ig_resp = pub._http_json("GET", ig_url, headers=headers, timeout=req_timeout, known_secrets=known_secrets)
 
     limit_url = f"{base_graph}/{ver}/{ig_id}/content_publishing_limit?fields=config,quota_usage"
-    limit_resp = pub._http_json("GET", limit_url, headers=headers, known_secrets=known_secrets)
+    limit_resp = pub._http_json("GET", limit_url, headers=headers, timeout=req_timeout, known_secrets=known_secrets)
 
     return {
         "graph_api_version": ver,
