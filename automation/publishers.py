@@ -716,7 +716,15 @@ class LivePublisher:
 
         elif deliverable.channel == "fb":
             meta_token = env[ch.meta_access_token_env]
-            auth_headers = {"Authorization": f"Bearer {meta_token}", "Content-Type": "application/json"}
+            explicit_page_token = env.get("META_PAGE_ACCESS_TOKEN", "").strip()
+            active_fb_token = (
+                explicit_page_token
+                if explicit_page_token and not is_placeholder_value(explicit_page_token)
+                else meta_token
+            )
+            if active_fb_token and active_fb_token not in known_secrets:
+                known_secrets = [*known_secrets, active_fb_token]
+            auth_headers = {"Authorization": f"Bearer {active_fb_token}", "Content-Type": "application/json"}
             ver = ch.meta_graph_api_version
             page_id = env[ch.fb_page_id_env].strip()
             base_graph = ch.meta_graph_base_url.rstrip("/")
@@ -729,9 +737,32 @@ class LivePublisher:
             fb_ep = ep_map[ep_key].format(version=ver, page_id=page_id)
             fb_url = f"{base_graph}{fb_ep}"
             fb_body = {k: v for k, v in deliverable.api_payload.items() if k != "endpoint"}
-            fb_resp = self._http_json(
-                "POST", fb_url, headers=auth_headers, body=fb_body, known_secrets=known_secrets
-            )
+            try:
+                fb_resp = self._http_json(
+                    "POST", fb_url, headers=auth_headers, body=fb_body, known_secrets=known_secrets
+                )
+            except PublishError as first_exc:
+                # Si se usó un System User Token directo y Meta exige Page Access Token, resolverlo vía GET /{page_id}?fields=access_token
+                if explicit_page_token or ("HTTP 400" not in str(first_exc) and "HTTP 403" not in str(first_exc)):
+                    raise
+                token_url = f"{base_graph}/{ver}/{page_id}?fields=access_token"
+                page_info = self._http_json(
+                    "GET",
+                    token_url,
+                    headers={"Authorization": f"Bearer {meta_token}"},
+                    known_secrets=known_secrets,
+                )
+                resolved_page_token = str(page_info.get("access_token") or "").strip()
+                if not resolved_page_token:
+                    raise first_exc
+                known_secrets = [*known_secrets, resolved_page_token]
+                page_headers = {
+                    "Authorization": f"Bearer {resolved_page_token}",
+                    "Content-Type": "application/json",
+                }
+                fb_resp = self._http_json(
+                    "POST", fb_url, headers=page_headers, body=fb_body, known_secrets=known_secrets
+                )
             remote_id = str(fb_resp.get("id") or f"fb-{deliverable.slug}")
             executed_specs.append(
                 {
@@ -954,6 +985,59 @@ class CloudflarePagesPublisher:
         return pub_res, build_res
 
 
+def test_meta_connection(config: AppConfig, *, timeout: float = 20.0) -> dict[str, Any]:
+    """Valida en modo solo lectura la conexión con Meta Graph API (Page, Page Token, IG y cuota)."""
+    ch = config.channels
+    env = config.env
+    ver = ch.meta_graph_api_version
+    base_graph = ch.meta_graph_base_url.rstrip("/")
+
+    token = (env.get(ch.meta_access_token_env) or "").strip()
+    page_id = (env.get(ch.fb_page_id_env) or "").strip()
+    ig_id = (env.get(ch.ig_user_id_env) or "").strip()
+    missing = [
+        name
+        for name, val in (
+            (ch.meta_access_token_env, token),
+            (ch.fb_page_id_env, page_id),
+            (ch.ig_user_id_env, ig_id),
+        )
+        if not val or is_placeholder_value(val)
+    ]
+    if missing:
+        raise LiveGuardError(f"Faltan variables Meta válidas en .env: {', '.join(missing)}")
+
+    known_secrets = [token]
+    pub = LivePublisher(timeout=timeout, max_retries=1)
+    headers = {"Authorization": f"Bearer {token}"}
+
+    page_url = f"{base_graph}/{ver}/{page_id}?fields=id,name,access_token,instagram_business_account"
+    page_resp = pub._http_json("GET", page_url, headers=headers, known_secrets=known_secrets)
+    page_token_present = bool(str(page_resp.get("access_token") or "").strip())
+    if page_token_present:
+        known_secrets.append(str(page_resp["access_token"]))
+    linked_ig = page_resp.get("instagram_business_account")
+    linked_ig_id = str(linked_ig.get("id") or "") if isinstance(linked_ig, Mapping) else ""
+
+    ig_url = f"{base_graph}/{ver}/{ig_id}?fields=id,username,media_count"
+    ig_resp = pub._http_json("GET", ig_url, headers=headers, known_secrets=known_secrets)
+
+    limit_url = f"{base_graph}/{ver}/{ig_id}/content_publishing_limit?fields=config,quota_usage"
+    limit_resp = pub._http_json("GET", limit_url, headers=headers, known_secrets=known_secrets)
+
+    return {
+        "graph_api_version": ver,
+        "page_id": str(page_resp.get("id") or page_id),
+        "page_name": str(page_resp.get("name") or ""),
+        "page_access_token_resolved": page_token_present,
+        "page_linked_ig_id": linked_ig_id,
+        "ig_user_id": str(ig_resp.get("id") or ig_id),
+        "ig_username": str(ig_resp.get("username") or ""),
+        "ig_media_count": ig_resp.get("media_count"),
+        "ig_publishing_limit": redact_data(limit_resp, known_secrets),
+    }
+
+
 __all__ = [
     "CloudflarePagesPublisher",
     "DryRunPublisher",
@@ -967,6 +1051,7 @@ __all__ = [
     "deploy_site_via_github",
     "redact_data",
     "redact_text",
+    "test_meta_connection",
     "verify_live_guard",
     "verify_pages_live_guard",
 ]

@@ -860,12 +860,27 @@ def generate_deliverable(
 
     elif task.channel == "ig":
         utm_url = ctx["utm_ig_url"]
+        raw_photos = config.studio.raw.get("studio_photos_https")
+        use_live_photos = (config.env.get("USE_STUDIO_PHOTOS_FOR_IG") or "").strip().lower() == "true"
+        live_photos = (
+            [
+                str(u).strip()
+                for u in (raw_photos if isinstance(raw_photos, list) else [])
+                if isinstance(u, str) and _is_valid_jpeg_https_url(u.strip())
+            ]
+            if use_live_photos
+            else []
+        )
+        topic_seed = sum(ord(ch) for ch in str(ctx["topic_slug"]))
+        primary_photo = live_photos[topic_seed % len(live_photos)] if live_photos else ctx["infografia_imagen_url"]
+
         if task.template_name.endswith("reel_script.md"):
             caption = _extract_caption(rendered_md)
+            cover_url = primary_photo if live_photos else ctx["video_cover_url"]
             api_payload = {
                 "media_type": "REELS",
                 "video_url": ctx["video_reel_url"],
-                "cover_url": ctx["video_cover_url"],
+                "cover_url": cover_url,
                 "caption": caption,
                 "share_to_feed": True,
             }
@@ -875,7 +890,12 @@ def generate_deliverable(
             yyyy, mm, _ = task.run_date.split("-")
             children = []
             for idx, slide in enumerate(slides_list, start=1):
-                slide_img = f"{config.channels.wp_public_media_base_url}/{yyyy}/{mm}/{ctx['topic_slug']}-slide-{idx:02d}.jpg"
+                if live_photos:
+                    slide_img = live_photos[(topic_seed + idx - 1) % len(live_photos)]
+                else:
+                    slide_img = (
+                        f"{config.channels.wp_public_media_base_url}/{yyyy}/{mm}/{ctx['topic_slug']}-slide-{idx:02d}.jpg"
+                    )
                 slide_alt = f"{slide['encabezado']}: {slide['cuerpo']}"[:950]
                 children.append(
                     {
@@ -892,13 +912,13 @@ def generate_deliverable(
         elif task.template_name.endswith("stories_diarias.md"):
             api_payload = {
                 "media_type": "STORIES",
-                "image_url": ctx["infografia_imagen_url"],
+                "image_url": primary_photo,
             }
         else:
             caption = _extract_caption(rendered_md)
             api_payload = {
                 "media_type": "IMAGE",
-                "image_url": ctx["infografia_imagen_url"],
+                "image_url": primary_photo,
                 "alt_text": ctx["infografia_alt_text"][:950],
                 "caption": caption,
             }

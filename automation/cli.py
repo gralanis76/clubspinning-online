@@ -26,6 +26,7 @@ from automation.publishers import (
     DryRunPublisher,
     LivePublisher,
     PublishContext,
+    test_meta_connection,
     verify_live_guard,
     verify_pages_live_guard,
 )
@@ -178,8 +179,24 @@ def _execute_single_day(
             continue
 
         topic, deliverable = prepared_deliverables[task.idempotency_key]
+        skip_placeholder_reels = (config.env.get("SKIP_UNPUBLISHED_REELS") or "").strip().lower() == "true"
+        is_placeholder_reel = (
+            live
+            and skip_placeholder_reels
+            and deliverable.channel == "ig"
+            and deliverable.api_payload.get("media_type") == "REELS"
+            and "/media-preview/" in str(deliverable.api_payload.get("video_url") or "")
+        )
         if pages_publisher is not None and deliverable.channel == "wp":
             pub_res, _ = pages_publisher.publish_article(deliverable, topic, ctx)
+        elif is_placeholder_reel:
+            dry_ctx = PublishContext(
+                config=config,
+                out_dir=out_dir,
+                run_date=run_date.isoformat(),
+                live=False,
+            )
+            pub_res = DryRunPublisher().publish(deliverable, dry_ctx)
         else:
             pub_res = publisher.publish(deliverable, ctx)
         mark_task_executed(
@@ -419,6 +436,17 @@ def _cmd_publish_pages(args: argparse.Namespace) -> int:
     return 0
 
 
+def _cmd_test_meta(args: argparse.Namespace) -> int:
+    config = load_config(Path(args.config_dir).expanduser())
+    res = test_meta_connection(config)
+    print(f"[OK] Meta Graph API {res['graph_api_version']}")
+    print(f"[OK] Facebook Page: {res['page_name']} (ID: {res['page_id']}) | Page Token resuelto: {'Sí' if res['page_access_token_resolved'] else 'No'}")
+    print(f"[OK] Instagram Business: @{res['ig_username']} (ID: {res['ig_user_id']}, vinculado a Page: {res['page_linked_ig_id'] or 'N/A'})")
+    limit_data = res.get("ig_publishing_limit") or {}
+    print(f"[OK] Cuota publicación IG 24h: {json.dumps(limit_data, ensure_ascii=False)}")
+    return 0
+
+
 def _cmd_weekly_report(args: argparse.Namespace) -> int:
     report_dt = _parse_date(args.date)
     config = load_config(Path(args.config_dir).expanduser())
@@ -507,6 +535,12 @@ def build_parser() -> argparse.ArgumentParser:
     p_pages.add_argument("--data-dir", default="data", help="Directorio de datos.")
     p_pages.add_argument("--templates-dir", default="templates", help="Directorio de plantillas.")
 
+    p_meta = sub.add_parser(
+        "test-meta",
+        help="Prueba en modo solo lectura la conexión de .env con Facebook Page e Instagram Business (Graph API v25.0).",
+    )
+    p_meta.add_argument("--config-dir", default="config", help="Directorio de configuración.")
+
     p_kpi = sub.add_parser("weekly-report", help="Genera el reporte semanal de KPIs y conversión a estudio físico.")
     p_kpi.add_argument("--metrics", default="data/sample_metrics.json", help="Archivo JSON de métricas.")
     p_kpi.add_argument("--date", default=None, help="Fecha del reporte YYYY-MM-DD.")
@@ -532,6 +566,8 @@ def main(argv: Sequence[str] | None = None) -> int:
             return _cmd_build_site(args)
         if args.command == "publish-pages":
             return _cmd_publish_pages(args)
+        if args.command == "test-meta":
+            return _cmd_test_meta(args)
         if args.command == "weekly-report":
             return _cmd_weekly_report(args)
         parser.print_help()

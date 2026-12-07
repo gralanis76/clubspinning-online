@@ -29,8 +29,15 @@
   "url_blog": "https://clubspinning.online/blog",
   "whatsapp_e164": "+528110352529",
   "whatsapp_url_base": "https://wa.me/528110352529",
-  "instagram_handle": "@clubspinning.online",
-  "facebook_page_name": "Club Spinning Cumbres",
+  "instagram_handle": "@clubspinning_",
+  "facebook_page_name": "ClubSpinning",
+  "studio_photos_https": [
+    "https://clubspinning.online/ClubSpinning_Foto1.jpg",
+    "https://clubspinning.online/Clase_Spinning.jpeg",
+    "https://clubspinning.online/Entrada.jpeg",
+    "https://clubspinning.online/PlazaKune.jpeg",
+    "https://clubspinning.online/Spinning_Mensajes.jpeg"
+  ],
   "capacidad_bicis": 12,
   "duracion_clase_min": 40,
   "oferta_primera_clase": "1ra Clase Muestra GRATIS + $0 Costo de Inscripción (grupos boutique de máximo 12 bicis, 40 min)",
