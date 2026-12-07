@@ -7,7 +7,10 @@ from datetime import date, timedelta
 import json
 from pathlib import Path
 import sys
+import time
 from typing import Sequence
+import urllib.error
+import urllib.request
 
 from automation import AutomationError
 from automation.cadence_engine import (
@@ -26,10 +29,12 @@ from automation.publishers import (
     DryRunPublisher,
     LivePublisher,
     PublishContext,
+    deploy_site_via_github,
     test_meta_connection,
     verify_live_guard,
     verify_pages_live_guard,
 )
+from automation.reel_builder import build_reel_mp4
 from automation.site_builder import build_site_from_topics
 from automation.validators import validate_workspace
 
@@ -71,6 +76,23 @@ def _cmd_validate(args: argparse.Namespace) -> int:
 
     print("Validación completada exitosamente (0 errores).")
     return 0
+
+
+def _wait_for_public_media_url(url: str, *, max_wait_seconds: int = 90, poll_interval: float = 5.0) -> None:
+    """Espera a que Cloudflare sirva 200 OK para el archivo MP4/JPG antes de llamar a Instagram Graph API."""
+    deadline = time.monotonic() + max_wait_seconds
+    last_err = "timeout"
+    while time.monotonic() <= deadline:
+        try:
+            req = urllib.request.Request(url, method="HEAD", headers={"User-Agent": "ClubSpinningBot/1.0"})
+            with urllib.request.urlopen(req, timeout=10) as resp:
+                if 200 <= resp.status < 300:
+                    return
+                last_err = f"HTTP {resp.status}"
+        except (urllib.error.URLError, urllib.error.HTTPError, OSError) as exc:
+            last_err = str(exc)
+        time.sleep(poll_interval)
+    raise AutomationError(f"El video Reel '{url}' no estuvo disponible en Cloudflare tras {max_wait_seconds}s ({last_err})")
 
 
 def _execute_single_day(
@@ -179,12 +201,27 @@ def _execute_single_day(
             continue
 
         topic, deliverable = prepared_deliverables[task.idempotency_key]
+        auto_gen_reels = (config.env.get("AUTO_GENERATE_REELS") or "").strip().lower() == "true"
         skip_placeholder_reels = (config.env.get("SKIP_UNPUBLISHED_REELS") or "").strip().lower() == "true"
+        is_ig_reel = deliverable.channel == "ig" and deliverable.api_payload.get("media_type") == "REELS"
+
+        if is_ig_reel and auto_gen_reels:
+            reel_site = site_dir if site_dir is not None else Path("site")
+            reel_res = build_reel_mp4(topic, config, reel_site)
+            deliverable.api_payload["video_url"] = reel_res.public_url
+            if live:
+                deploy_site_via_github(
+                    reel_site,
+                    ctx,
+                    commit_message=f"media({run_date.isoformat()}): publicar reel {deliverable.slug}.mp4 en Cloudflare",
+                )
+                _wait_for_public_media_url(reel_res.public_url, max_wait_seconds=120, poll_interval=5.0)
+
         is_placeholder_reel = (
             live
+            and not auto_gen_reels
             and skip_placeholder_reels
-            and deliverable.channel == "ig"
-            and deliverable.api_payload.get("media_type") == "REELS"
+            and is_ig_reel
             and "/media-preview/" in str(deliverable.api_payload.get("video_url") or "")
         )
         if pages_publisher is not None and deliverable.channel == "wp":
@@ -436,6 +473,21 @@ def _cmd_publish_pages(args: argparse.Namespace) -> int:
     return 0
 
 
+def _cmd_build_reel(args: argparse.Namespace) -> int:
+    config = load_config(Path(args.config_dir).expanduser())
+    backlog = load_backlog(Path(args.data_dir).expanduser())
+    site_dir = Path(args.site_dir).expanduser()
+    matches = [t for t in backlog if str(t["id"]) == args.topic_id or str(t["slug"]) == args.topic_id]
+    if not matches:
+        raise AutomationError(f"No se encontró el tema '{args.topic_id}' en topic_backlog.json")
+    res = build_reel_mp4(matches[0], config, site_dir, scene_seconds=float(args.scene_seconds))
+    print(
+        f"[OK] Reel generado: {res.output_path} | {res.duration_seconds}s | "
+        f"{res.size_bytes // 1024} KB | URL: {res.public_url} | Audio propio: {'Sí' if res.used_custom_audio else 'Sintético'}"
+    )
+    return 0
+
+
 def _cmd_test_meta(args: argparse.Namespace) -> int:
     config = load_config(Path(args.config_dir).expanduser())
     res = test_meta_connection(config)
@@ -535,6 +587,16 @@ def build_parser() -> argparse.ArgumentParser:
     p_pages.add_argument("--data-dir", default="data", help="Directorio de datos.")
     p_pages.add_argument("--templates-dir", default="templates", help="Directorio de plantillas.")
 
+    p_reel = sub.add_parser(
+        "build-reel",
+        help="Genera un video MP4 vertical 1080x1920 para Instagram Reels en site/media-preview/<slug>-reel.mp4.",
+    )
+    p_reel.add_argument("--topic-id", required=True, help="ID o slug del tema en topic_backlog.json (ej. spin-001).")
+    p_reel.add_argument("--site-dir", default="site", help="Directorio del sitio estático (contiene las fotos reales).")
+    p_reel.add_argument("--scene-seconds", type=float, default=4.5, help="Duración en segundos por escena (4 escenas).")
+    p_reel.add_argument("--config-dir", default="config", help="Directorio de configuración.")
+    p_reel.add_argument("--data-dir", default="data", help="Directorio de datos.")
+
     p_meta = sub.add_parser(
         "test-meta",
         help="Prueba en modo solo lectura la conexión de .env con Facebook Page e Instagram Business (Graph API v25.0).",
@@ -566,6 +628,8 @@ def main(argv: Sequence[str] | None = None) -> int:
             return _cmd_build_site(args)
         if args.command == "publish-pages":
             return _cmd_publish_pages(args)
+        if args.command == "build-reel":
+            return _cmd_build_reel(args)
         if args.command == "test-meta":
             return _cmd_test_meta(args)
         if args.command == "weekly-report":

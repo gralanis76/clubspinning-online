@@ -1018,6 +1018,9 @@ def render_cloudflare_headers() -> str:
 
 /*.svg
   Cache-Control: public, max-age=31536000, immutable
+
+/*.mp4
+  Cache-Control: public, max-age=86400
 """
 
 
