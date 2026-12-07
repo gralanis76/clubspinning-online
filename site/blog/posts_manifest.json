@@ -2,6 +2,22 @@
   "schema_version": "1.0",
   "posts": [
     {
+      "topic_id": "spin-004",
+      "slug": "zonas-frecuencia-cardiaca-spinning-vo2",
+      "title": "Zonas de frecuencia cardíaca en spinning: quema grasa y mejora tu VO2 máx",
+      "meta_description": "Descubre cómo alternar zonas 2, 3 y 4 en una clase de spinning de 40 minutos para mejorar tu resistencia y capacidad cardiovascular.",
+      "cluster": "salud_rendimiento",
+      "cluster_nombre": "Salud, Ciencia y Rendimiento",
+      "published_date": "2026-12-07",
+      "modified_date": "2026-12-07",
+      "template_type": "articulo_educativo",
+      "reading_minutes": 3,
+      "url_path": "/blog/zonas-frecuencia-cardiaca-spinning-vo2/",
+      "canonical_url": "https://clubspinning.online/blog/zonas-frecuencia-cardiaca-spinning-vo2/",
+      "og_image_url": "https://clubspinning.online/ClubSpinning_Foto1.jpg",
+      "svg_asset_path": "/blog/assets/zonas-frecuencia-cardiaca-spinning-vo2.svg"
+    },
+    {
       "topic_id": "spin-002",
       "slug": "que-llevar-primera-rodada-45-minutos",
       "title": "Qué llevar y cómo preparar tu primera rodada de 40 minutos sin nervios",

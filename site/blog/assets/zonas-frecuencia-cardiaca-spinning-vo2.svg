@@ -1,0 +1,49 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1080 1350" width="1080" height="1350" role="img" aria-label="Mapa de Zonas Cardíacas en 45 Minutos">
+  <defs>
+    <linearGradient id="bgGrad" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#0f172a"/>
+      <stop offset="100%" stop-color="#1e293b"/>
+    </linearGradient>
+    <linearGradient id="accentGrad" x1="0%" y1="0%" x2="100%" y2="0%">
+      <stop offset="0%" stop-color="#f97316"/>
+      <stop offset="100%" stop-color="#ef4444"/>
+    </linearGradient>
+  </defs>
+  <rect width="1080" height="1350" fill="url(#bgGrad)"/>
+  <rect x="60" y="55" width="960" height="10" rx="5" fill="url(#accentGrad)"/>
+
+  <text x="60" y="115" fill="#fb923c" font-family="Arial, Helvetica, sans-serif" font-size="26" font-weight="700">Club Spinning Cumbres · Cumbres (Plaza Kune)</text>
+  <text x="60" y="185" fill="#ffffff" font-family="Arial, Helvetica, sans-serif" font-size="44" font-weight="700">Mapa de Zonas Cardíacas en 45 Minutos</text>
+  <text x="60" y="235" fill="#cbd5e1" font-family="Arial, Helvetica, sans-serif" font-size="26">Cómo se distribuye una rodada equilibrada en estudio</text>
+
+  <rect x="60" y="275" width="960" height="76" rx="14" fill="#334155"/>
+  <text x="90" y="323" fill="#fde047" font-family="Arial, Helvetica, sans-serif" font-size="24" font-weight="700">Alternancia de zonas 2–4 optimiza resistencia y gasto energético</text>
+
+  <rect x="60" y="390" width="960" height="175" rx="18" fill="#1e293b" stroke="#475569" stroke-width="2"/>
+  <circle cx="130" cy="477" r="40" fill="url(#accentGrad)"/>
+  <text x="130" y="489" text-anchor="middle" fill="#ffffff" font-family="Arial, Helvetica, sans-serif" font-size="30" font-weight="700">01</text>
+  <text x="200" y="458" fill="#ffffff" font-family="Arial, Helvetica, sans-serif" font-size="30" font-weight="700">Zona 2 (60–70%)</text>
+  <text x="200" y="505" fill="#cbd5e1" font-family="Arial, Helvetica, sans-serif" font-size="22">Calentamiento y base aeróbica; respiración cómoda y constante.</text>
+
+  <rect x="60" y="590" width="960" height="175" rx="18" fill="#1e293b" stroke="#475569" stroke-width="2"/>
+  <circle cx="130" cy="677" r="40" fill="url(#accentGrad)"/>
+  <text x="130" y="689" text-anchor="middle" fill="#ffffff" font-family="Arial, Helvetica, sans-serif" font-size="30" font-weight="700">02</text>
+  <text x="200" y="658" fill="#ffffff" font-family="Arial, Helvetica, sans-serif" font-size="30" font-weight="700">Zona 3 (70–80%)</text>
+  <text x="200" y="705" fill="#cbd5e1" font-family="Arial, Helvetica, sans-serif" font-size="22">Ritmo sostenido; mejora capacidad de trabajo sin fatiga prematura.</text>
+
+  <rect x="60" y="790" width="960" height="175" rx="18" fill="#1e293b" stroke="#475569" stroke-width="2"/>
+  <circle cx="130" cy="877" r="40" fill="url(#accentGrad)"/>
+  <text x="130" y="889" text-anchor="middle" fill="#ffffff" font-family="Arial, Helvetica, sans-serif" font-size="30" font-weight="700">03</text>
+  <text x="200" y="858" fill="#ffffff" font-family="Arial, Helvetica, sans-serif" font-size="30" font-weight="700">Zona 4 (80–90%)</text>
+  <text x="200" y="905" fill="#cbd5e1" font-family="Arial, Helvetica, sans-serif" font-size="22">Montañas e intervalos intensos; impulsa tu VO2 máx y resistencia.</text>
+
+  <rect x="60" y="990" width="960" height="175" rx="18" fill="#1e293b" stroke="#475569" stroke-width="2"/>
+  <circle cx="130" cy="1077" r="40" fill="url(#accentGrad)"/>
+  <text x="130" y="1089" text-anchor="middle" fill="#ffffff" font-family="Arial, Helvetica, sans-serif" font-size="30" font-weight="700">04</text>
+  <text x="200" y="1058" fill="#ffffff" font-family="Arial, Helvetica, sans-serif" font-size="30" font-weight="700">Recuperación activa</text>
+  <text x="200" y="1105" fill="#cbd5e1" font-family="Arial, Helvetica, sans-serif" font-size="22">Baja carga y respira profundo; aquí se consolida la adaptación cardíaca.</text>
+
+  <rect x="60" y="1195" width="960" height="105" rx="16" fill="url(#accentGrad)"/>
+  <text x="90" y="1240" fill="#ffffff" font-family="Arial, Helvetica, sans-serif" font-size="24" font-weight="700">Lun–Vie Mañanas 6, 7, 8 y 9 AM | Tardes 6, 7 y 8 PM (40 min)</text>
+  <text x="90" y="1276" fill="#fff7ed" font-family="Arial, Helvetica, sans-serif" font-size="22">Reserva tu primera rodada presencial: https://clubspinning.online/#horarios</text>
+</svg>
