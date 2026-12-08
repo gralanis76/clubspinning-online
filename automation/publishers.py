@@ -514,7 +514,14 @@ class LivePublisher:
                     delay = float(retry_after) if retry_after and retry_after.isdigit() else float(attempt + 1)
                     time.sleep(min(delay, 5.0))
                     continue
-                raise PublishError(f"Error HTTP {exc.code} al llamar {safe_url}") from exc
+                err_detail = ""
+                try:
+                    raw_err = exc.read().decode("utf-8", errors="replace").strip()
+                    if raw_err:
+                        err_detail = f" — {redact_text(raw_err[:400], secrets_list)}"
+                except Exception:
+                    err_detail = ""
+                raise PublishError(f"Error HTTP {exc.code} al llamar {safe_url}{err_detail}") from exc
             except urllib.error.URLError as exc:
                 if attempt < 2:
                     time.sleep(float(attempt + 1))

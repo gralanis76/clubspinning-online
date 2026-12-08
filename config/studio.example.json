@@ -32,11 +32,11 @@
   "instagram_handle": "@clubspinning_",
   "facebook_page_name": "ClubSpinning",
   "studio_photos_https": [
-    "https://clubspinning.online/ClubSpinning_Foto1.jpg",
-    "https://clubspinning.online/Clase_Spinning.jpeg",
-    "https://clubspinning.online/Entrada.jpeg",
-    "https://clubspinning.online/PlazaKune.jpeg",
-    "https://clubspinning.online/Spinning_Mensajes.jpeg"
+    "https://clubspinning.online/ig-feed/ClubSpinning_Foto1.jpg",
+    "https://clubspinning.online/ig-feed/Clase_Spinning.jpg",
+    "https://clubspinning.online/ig-feed/Entrada.jpg",
+    "https://clubspinning.online/ig-feed/PlazaKune.jpg",
+    "https://clubspinning.online/ig-feed/Spinning_Mensajes.jpg"
   ],
   "capacidad_bicis": 12,
   "duracion_clase_min": 40,
