@@ -29,7 +29,9 @@ from automation.publishers import (
     DryRunPublisher,
     LivePublisher,
     PublishContext,
+    collect_known_secrets,
     deploy_site_via_github,
+    redact_text,
     test_meta_connection,
     verify_live_guard,
     verify_pages_live_guard,
@@ -78,19 +80,39 @@ def _cmd_validate(args: argparse.Namespace) -> int:
     return 0
 
 
+def _check_public_media_url(url: str, *, timeout: int = 10) -> tuple[bool, str]:
+    """Verifica con HEAD que la URL pública devuelva 200 OK con Content-Type multimedia real (no HTML)."""
+    try:
+        req = urllib.request.Request(url, method="HEAD", headers={"User-Agent": "ClubSpinningBot/1.0"})
+        with urllib.request.urlopen(req, timeout=timeout) as resp:
+            status = getattr(resp, "status", 200)
+            if not (200 <= status < 300):
+                return False, f"HTTP {status}"
+            headers = getattr(resp, "headers", None)
+            content_type = str(headers.get("Content-Type") or "").lower() if headers is not None else ""
+            content_len_raw = str(headers.get("Content-Length") or "").strip() if headers is not None else ""
+            if content_type.startswith("text/html"):
+                return False, f"Content-Type inesperado '{content_type}'"
+            lower_url = url.lower().split("?", 1)[0]
+            if lower_url.endswith((".mp4", ".mov")) and content_type:
+                if not (content_type.startswith("video/") or content_type.startswith("application/octet-stream")):
+                    return False, f"Content-Type no es video ('{content_type}')"
+            if content_len_raw.isdigit() and int(content_len_raw) <= 0:
+                return False, "Content-Length=0"
+            return True, "OK"
+    except (urllib.error.URLError, urllib.error.HTTPError, OSError) as exc:
+        return False, str(exc)
+
+
 def _wait_for_public_media_url(url: str, *, max_wait_seconds: int = 90, poll_interval: float = 5.0) -> None:
-    """Espera a que Cloudflare sirva 200 OK para el archivo MP4/JPG antes de llamar a Instagram Graph API."""
+    """Espera a que Cloudflare sirva 200 OK multimedia real para el archivo MP4/JPG antes de llamar a Instagram Graph API."""
     deadline = time.monotonic() + max_wait_seconds
     last_err = "timeout"
     while time.monotonic() <= deadline:
-        try:
-            req = urllib.request.Request(url, method="HEAD", headers={"User-Agent": "ClubSpinningBot/1.0"})
-            with urllib.request.urlopen(req, timeout=10) as resp:
-                if 200 <= resp.status < 300:
-                    return
-                last_err = f"HTTP {resp.status}"
-        except (urllib.error.URLError, urllib.error.HTTPError, OSError) as exc:
-            last_err = str(exc)
+        ok, detail = _check_public_media_url(url)
+        if ok:
+            return
+        last_err = detail
         time.sleep(poll_interval)
     raise AutomationError(f"El video Reel '{url}' no estuvo disponible en Cloudflare tras {max_wait_seconds}s ({last_err})")
 
@@ -155,7 +177,10 @@ def _execute_single_day(
 
     executed_count = 0
     skipped_count = 0
+    failed_count = 0
+    failed_errors: list[str] = []
     results_summary: list[dict[str, object]] = []
+    known_secrets = collect_known_secrets(config)
 
     for task in tasks:
         if task.status == "skipped_idempotent":
@@ -171,19 +196,89 @@ def _execute_single_day(
             )
             continue
 
-        if task.channel == "kpi":
-            kpi_summary, md_path, json_path = generate_weekly_report(
-                metrics_path,
-                config,
-                run_date,
-                out_dir / run_date.isoformat(),
+        try:
+            if task.channel == "kpi":
+                kpi_summary, md_path, json_path = generate_weekly_report(
+                    metrics_path,
+                    config,
+                    run_date,
+                    out_dir / run_date.isoformat(),
+                )
+                mark_task_executed(
+                    state,
+                    task,
+                    mode="dry_run" if not live else "live",
+                    artifact_paths=[str(md_path), str(json_path)],
+                    remote_id=f"kpi-{run_date.isoformat()}",
+                )
+                if live:
+                    save_state(state_file, state)
+                executed_count += 1
+                results_summary.append(
+                    {
+                        "idempotency_key": task.idempotency_key,
+                        "channel": "kpi",
+                        "slot": task.slot,
+                        "status": "executed",
+                        "show_up_pct": kpi_summary.show_up_pct,
+                        "artifacts": [str(md_path), str(json_path)],
+                    }
+                )
+                continue
+
+            topic, deliverable = prepared_deliverables[task.idempotency_key]
+            auto_gen_reels = (config.env.get("AUTO_GENERATE_REELS") or "").strip().lower() == "true"
+            skip_placeholder_reels = (config.env.get("SKIP_UNPUBLISHED_REELS") or "").strip().lower() == "true"
+            is_ig_reel = deliverable.channel == "ig" and deliverable.api_payload.get("media_type") == "REELS"
+
+            if live and is_ig_reel and auto_gen_reels:
+                reel_site = site_dir if site_dir is not None else Path("site")
+                expected_reel_path = reel_site / "media-preview" / f"{deliverable.slug}-reel.mp4"
+                expected_public_url = f"{config.studio.sitio_web.rstrip('/')}/media-preview/{deliverable.slug}-reel.mp4"
+                if (
+                    expected_reel_path.exists()
+                    and expected_reel_path.stat().st_size > 10_000
+                    and _check_public_media_url(expected_public_url)[0]
+                ):
+                    deliverable.api_payload["video_url"] = expected_public_url
+                else:
+                    reel_res = build_reel_mp4(topic, config, reel_site)
+                    deliverable.api_payload["video_url"] = reel_res.public_url
+                    deploy_site_via_github(
+                        reel_site,
+                        ctx,
+                        commit_message=f"media({run_date.isoformat()}): publicar reel {deliverable.slug}.mp4 en Cloudflare",
+                    )
+                    _wait_for_public_media_url(reel_res.public_url, max_wait_seconds=120, poll_interval=5.0)
+
+            is_placeholder_reel = (
+                live
+                and not auto_gen_reels
+                and skip_placeholder_reels
+                and is_ig_reel
+                and "/media-preview/" in str(deliverable.api_payload.get("video_url") or "")
             )
+            if pages_publisher is not None and deliverable.channel == "wp":
+                pub_res, _ = pages_publisher.publish_article(deliverable, topic, ctx)
+            elif is_placeholder_reel:
+                dry_ctx = PublishContext(
+                    config=config,
+                    out_dir=out_dir,
+                    run_date=run_date.isoformat(),
+                    live=False,
+                )
+                pub_res = DryRunPublisher().publish(deliverable, dry_ctx)
+            else:
+                pub_res = publisher.publish(deliverable, ctx)
             mark_task_executed(
                 state,
                 task,
-                mode="dry_run" if not live else "live",
-                artifact_paths=[str(md_path), str(json_path)],
-                remote_id=f"kpi-{run_date.isoformat()}",
+                mode=pub_res.mode,
+                topic_cluster=str(topic.get("cluster") or ""),
+                content_hash=deliverable.content_hash,
+                artifact_paths=[str(p) for p in pub_res.artifact_paths],
+                remote_id=pub_res.remote_id,
+                backlog_size=len(backlog),
             )
             if live:
                 save_state(state_file, state)
@@ -191,76 +286,32 @@ def _execute_single_day(
             results_summary.append(
                 {
                     "idempotency_key": task.idempotency_key,
-                    "channel": "kpi",
+                    "channel": task.channel,
                     "slot": task.slot,
                     "status": "executed",
-                    "show_up_pct": kpi_summary.show_up_pct,
-                    "artifacts": [str(md_path), str(json_path)],
+                    "topic_id": task.topic_id,
+                    "slug": deliverable.slug,
+                    "remote_id": pub_res.remote_id,
+                    "requires_human_checkpoint": task.requires_human_checkpoint,
                 }
             )
-            continue
-
-        topic, deliverable = prepared_deliverables[task.idempotency_key]
-        auto_gen_reels = (config.env.get("AUTO_GENERATE_REELS") or "").strip().lower() == "true"
-        skip_placeholder_reels = (config.env.get("SKIP_UNPUBLISHED_REELS") or "").strip().lower() == "true"
-        is_ig_reel = deliverable.channel == "ig" and deliverable.api_payload.get("media_type") == "REELS"
-
-        if is_ig_reel and auto_gen_reels:
-            reel_site = site_dir if site_dir is not None else Path("site")
-            reel_res = build_reel_mp4(topic, config, reel_site)
-            deliverable.api_payload["video_url"] = reel_res.public_url
-            if live:
-                deploy_site_via_github(
-                    reel_site,
-                    ctx,
-                    commit_message=f"media({run_date.isoformat()}): publicar reel {deliverable.slug}.mp4 en Cloudflare",
-                )
-                _wait_for_public_media_url(reel_res.public_url, max_wait_seconds=120, poll_interval=5.0)
-
-        is_placeholder_reel = (
-            live
-            and not auto_gen_reels
-            and skip_placeholder_reels
-            and is_ig_reel
-            and "/media-preview/" in str(deliverable.api_payload.get("video_url") or "")
-        )
-        if pages_publisher is not None and deliverable.channel == "wp":
-            pub_res, _ = pages_publisher.publish_article(deliverable, topic, ctx)
-        elif is_placeholder_reel:
-            dry_ctx = PublishContext(
-                config=config,
-                out_dir=out_dir,
-                run_date=run_date.isoformat(),
-                live=False,
+        except (AutomationError, ValueError, OSError) as exc:
+            if not live:
+                raise
+            safe_err = redact_text(str(exc), known_secrets)
+            failed_count += 1
+            failed_errors.append(f"{task.idempotency_key}: {safe_err}")
+            print(f"[ERROR] {task.idempotency_key}: {safe_err}", file=sys.stderr)
+            results_summary.append(
+                {
+                    "idempotency_key": task.idempotency_key,
+                    "channel": task.channel,
+                    "slot": task.slot,
+                    "status": "failed",
+                    "topic_id": task.topic_id,
+                    "error": safe_err,
+                }
             )
-            pub_res = DryRunPublisher().publish(deliverable, dry_ctx)
-        else:
-            pub_res = publisher.publish(deliverable, ctx)
-        mark_task_executed(
-            state,
-            task,
-            mode=pub_res.mode,
-            topic_cluster=str(topic.get("cluster") or ""),
-            content_hash=deliverable.content_hash,
-            artifact_paths=[str(p) for p in pub_res.artifact_paths],
-            remote_id=pub_res.remote_id,
-            backlog_size=len(backlog),
-        )
-        if live:
-            save_state(state_file, state)
-        executed_count += 1
-        results_summary.append(
-            {
-                "idempotency_key": task.idempotency_key,
-                "channel": task.channel,
-                "slot": task.slot,
-                "status": "executed",
-                "topic_id": task.topic_id,
-                "slug": deliverable.slug,
-                "remote_id": pub_res.remote_id,
-                "requires_human_checkpoint": task.requires_human_checkpoint,
-            }
-        )
 
     save_state(state_file, state)
     return {
@@ -269,6 +320,8 @@ def _execute_single_day(
         "web_target": web_target,
         "executed": executed_count,
         "skipped_idempotent": skipped_count,
+        "failed": failed_count,
+        "errors": failed_errors,
         "tasks": results_summary,
     }
 
@@ -297,11 +350,13 @@ def _cmd_run_cycle(args: argparse.Namespace) -> int:
         web_target=args.web_target,
         site_dir=site_dir,
     )
+    failed = int(summary.get("failed") or 0)
+    failed_suffix = f", {failed} fallidas" if failed else ""
     print(
         f"Ciclo {summary['date']} ({summary['mode']}, web={summary['web_target']}): "
-        f"{summary['executed']} ejecutadas, {summary['skipped_idempotent']} omitidas por idempotencia."
+        f"{summary['executed']} ejecutadas, {summary['skipped_idempotent']} omitidas por idempotencia{failed_suffix}."
     )
-    return 0
+    return 1 if failed > 0 else 0
 
 
 def _cmd_simulate(args: argparse.Namespace) -> int:

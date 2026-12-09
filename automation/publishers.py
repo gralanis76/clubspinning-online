@@ -476,9 +476,51 @@ def verify_live_guard(deliverable: Deliverable, ctx: PublishContext) -> None:
 class LivePublisher:
     """Publicador real HTTPS vía urllib.request protegido por verify_live_guard."""
 
-    def __init__(self, *, max_status_polls: int = 5, status_poll_interval: float = 1.0) -> None:
-        self.max_status_polls = max(1, int(max_status_polls))
-        self.status_poll_interval = max(0.0, float(status_poll_interval))
+    def __init__(
+        self,
+        *,
+        max_status_polls: int | None = None,
+        status_poll_interval: float | None = None,
+        video_max_status_polls: int = 36,
+        video_status_poll_interval: float = 5.0,
+        image_max_status_polls: int = 15,
+        image_status_poll_interval: float = 2.0,
+        publish_retry_attempts: int = 3,
+        publish_retry_interval: float = 3.0,
+    ) -> None:
+        self._explicit_max_status_polls = max(1, int(max_status_polls)) if max_status_polls is not None else None
+        self._explicit_status_poll_interval = (
+            max(0.0, float(status_poll_interval)) if status_poll_interval is not None else None
+        )
+        self.video_max_status_polls = max(1, int(video_max_status_polls))
+        self.video_status_poll_interval = max(0.0, float(video_status_poll_interval))
+        self.image_max_status_polls = max(1, int(image_max_status_polls))
+        self.image_status_poll_interval = max(0.0, float(image_status_poll_interval))
+        self.max_status_polls = (
+            self._explicit_max_status_polls
+            if self._explicit_max_status_polls is not None
+            else self.image_max_status_polls
+        )
+        self.status_poll_interval = (
+            self._explicit_status_poll_interval
+            if self._explicit_status_poll_interval is not None
+            else self.image_status_poll_interval
+        )
+        self.publish_retry_attempts = max(1, int(publish_retry_attempts))
+        self.publish_retry_interval = max(0.0, float(publish_retry_interval))
+
+    def _resolve_ig_polling(self, media_type: str, payload: Mapping[str, Any]) -> tuple[int, float]:
+        """Devuelve (max_polls, interval_s) adaptado a video/Reels vs imagen, respetando overrides explícitos."""
+        is_video = media_type.upper() == "REELS" or bool(payload.get("video_url"))
+        default_polls = self.video_max_status_polls if is_video else self.image_max_status_polls
+        default_interval = self.video_status_poll_interval if is_video else self.image_status_poll_interval
+        polls = self._explicit_max_status_polls if self._explicit_max_status_polls is not None else default_polls
+        interval = (
+            self._explicit_status_poll_interval
+            if self._explicit_status_poll_interval is not None
+            else default_interval
+        )
+        return polls, interval
 
     def _http_json(
         self,
@@ -669,8 +711,9 @@ class LivePublisher:
 
             status_ep = ch.ig_check_status_endpoint.format(version=ver, container_id=parent_id)
             status_url = f"{base_graph}{status_ep}"
+            max_polls, poll_interval = self._resolve_ig_polling(media_type, deliverable.api_payload)
             final_status = ""
-            for poll_idx in range(self.max_status_polls):
+            for poll_idx in range(max_polls):
                 status_resp = self._http_json(
                     "GET", status_url, headers=get_headers, body=None, known_secrets=known_secrets
                 )
@@ -687,28 +730,59 @@ class LivePublisher:
                 if final_status == "FINISHED":
                     break
                 if final_status in {"ERROR", "EXPIRED"}:
+                    detail_resp = status_resp
+                    if final_status == "ERROR" and "status" not in status_resp:
+                        try:
+                            detail_url = f"{base_graph}/{ver}/{parent_id}?fields=status_code,status"
+                            fetched = self._http_json(
+                                "GET", detail_url, headers=get_headers, body=None, known_secrets=known_secrets
+                            )
+                            if isinstance(fetched, dict) and fetched.get("status"):
+                                detail_resp = fetched
+                        except Exception:
+                            pass
                     raise PublishError(
                         redact_text(
-                            f"Contenedor IG '{parent_id}' falló con status_code='{final_status}': {status_resp!r}",
+                            f"Contenedor IG '{parent_id}' falló con status_code='{final_status}': {detail_resp!r}",
                             known_secrets,
                         )
                     )
                 if final_status in {"IN_PROGRESS", ""}:
-                    if poll_idx < self.max_status_polls - 1:
-                        if self.status_poll_interval > 0:
-                            time.sleep(self.status_poll_interval)
+                    if poll_idx < max_polls - 1:
+                        if poll_interval > 0:
+                            time.sleep(poll_interval)
                         continue
                     raise PublishError(
-                        f"Timeout esperando contenedor IG '{parent_id}' (último status_code='{final_status or 'vacío'}')"
+                        f"Timeout esperando contenedor IG '{parent_id}' "
+                        f"(último status_code='{final_status or 'vacío'}', intentos={max_polls})"
                     )
                 raise PublishError(
                     f"Estado inesperado del contenedor IG '{parent_id}': '{final_status}'"
                 )
 
             pub_body = {"creation_id": parent_id}
-            pub_resp = self._http_json(
-                "POST", pub_url, headers=auth_headers, body=pub_body, known_secrets=known_secrets
-            )
+            pub_resp: dict[str, Any] = {}
+            retry_sleep = 0.0 if poll_interval == 0.0 else self.publish_retry_interval
+            for pub_attempt in range(self.publish_retry_attempts):
+                try:
+                    pub_resp = self._http_json(
+                        "POST", pub_url, headers=auth_headers, body=pub_body, known_secrets=known_secrets
+                    )
+                    break
+                except PublishError as pub_exc:
+                    err_txt = str(pub_exc)
+                    is_not_ready = (
+                        "2207027" in err_txt
+                        or '"code": 9007' in err_txt
+                        or '"code":9007' in err_txt
+                        or "not ready for publishing" in err_txt.lower()
+                        or "media id is not available" in err_txt.lower()
+                    )
+                    if is_not_ready and pub_attempt < self.publish_retry_attempts - 1:
+                        if retry_sleep > 0:
+                            time.sleep(retry_sleep)
+                        continue
+                    raise
             executed_specs.append(
                 {
                     "step": "ig_publish_media",
@@ -750,7 +824,8 @@ class LivePublisher:
                 )
             except PublishError as first_exc:
                 # Si se usó un System User Token directo y Meta exige Page Access Token, resolverlo vía GET /{page_id}?fields=access_token
-                if explicit_page_token or ("HTTP 400" not in str(first_exc) and "HTTP 403" not in str(first_exc)):
+                first_err = str(first_exc)
+                if explicit_page_token or not any(code in first_err for code in ("HTTP 400", "HTTP 401", "HTTP 403")):
                     raise
                 token_url = f"{base_graph}/{ver}/{page_id}?fields=access_token"
                 page_info = self._http_json(

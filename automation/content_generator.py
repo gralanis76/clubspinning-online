@@ -411,7 +411,7 @@ def build_template_context(
         ig_source = studio.utm_defaults.get("ig_source", "instagram")
         fb_source = studio.utm_defaults.get("fb_source", "facebook")
 
-        wp_post_url = f"{studio.sitio_web.rstrip('/')}/{slug}/"
+        wp_post_url = f"{studio.url_blog.rstrip('/')}/{slug}/"
         utm_wp_url = build_utm_url(studio.url_reservas, None, wp_source, utm_medium, slug)
         utm_ig_url = build_utm_url(studio.url_reservas, None, ig_source, utm_medium, slug)
         utm_fb_url = build_utm_url(wp_post_url, None, fb_source, utm_medium, slug)
@@ -926,6 +926,10 @@ def generate_deliverable(
     elif task.channel == "fb":
         if task.template_name.endswith("evento_rodada.md"):
             utm_url = ctx["utm_fb_evento_url"]
+        elif task.template_name.endswith("post_comunidad_local.md"):
+            fb_source = config.studio.utm_defaults.get("fb_source", "facebook")
+            utm_medium = config.studio.utm_defaults.get("utm_medium", "organic")
+            utm_url = build_utm_url(config.studio.url_reservas, None, fb_source, utm_medium, ctx["topic_slug"])
         else:
             utm_url = ctx["utm_fb_url"]
 
