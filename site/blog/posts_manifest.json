@@ -2,6 +2,22 @@
   "schema_version": "1.0",
   "posts": [
     {
+      "topic_id": "spin-005",
+      "slug": "recuperacion-post-rodada-frecuencia-semanal",
+      "title": "Recuperación post-rodada: hidratación, estiramientos y frecuencia ideal semanal",
+      "meta_description": "Cuántas veces a la semana hacer spinning y qué hábitos de recuperación aceleran tus resultados sin fatiga muscular.",
+      "cluster": "salud_rendimiento",
+      "cluster_nombre": "Salud, Ciencia y Rendimiento",
+      "published_date": "2026-12-14",
+      "modified_date": "2026-12-14",
+      "template_type": "post_infografia",
+      "reading_minutes": 3,
+      "url_path": "/blog/recuperacion-post-rodada-frecuencia-semanal/",
+      "canonical_url": "https://clubspinning.online/blog/recuperacion-post-rodada-frecuencia-semanal/",
+      "og_image_url": "https://clubspinning.online/blog/assets/recuperacion-post-rodada-frecuencia-semanal-og.jpg",
+      "svg_asset_path": "/blog/assets/recuperacion-post-rodada-frecuencia-semanal.svg"
+    },
+    {
       "topic_id": "spin-009",
       "slug": "un-dia-dentro-club-spinning-cumbres",
       "title": "Un día dentro de Club Spinning: llegada, ajuste, rodada y comunidad",
