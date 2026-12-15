@@ -1,4 +1,4 @@
-<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1080 1350" width="1080" height="1350" role="img" aria-label="Mapa de Zonas Cardíacas en 45 Minutos">
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1080 1350" width="1080" height="1350" role="img" aria-label="Mapa de Zonas Cardíacas en 40 Minutos">
   <defs>
     <linearGradient id="bgGrad" x1="0%" y1="0%" x2="100%" y2="100%">
       <stop offset="0%" stop-color="#0f172a"/>
@@ -13,7 +13,7 @@
   <rect x="60" y="55" width="960" height="10" rx="5" fill="url(#accentGrad)"/>
 
   <text x="60" y="115" fill="#fb923c" font-family="Arial, Helvetica, sans-serif" font-size="26" font-weight="700">Club Spinning Cumbres · Cumbres (Plaza Kune)</text>
-  <text x="60" y="185" fill="#ffffff" font-family="Arial, Helvetica, sans-serif" font-size="44" font-weight="700">Mapa de Zonas Cardíacas en 45 Minutos</text>
+  <text x="60" y="185" fill="#ffffff" font-family="Arial, Helvetica, sans-serif" font-size="44" font-weight="700">Mapa de Zonas Cardíacas en 40 Minutos</text>
   <text x="60" y="235" fill="#cbd5e1" font-family="Arial, Helvetica, sans-serif" font-size="26">Cómo se distribuye una rodada equilibrada en estudio</text>
 
   <rect x="60" y="275" width="960" height="76" rx="14" fill="#334155"/>
