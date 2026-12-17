@@ -68,7 +68,7 @@
   window.dataLayer = window.dataLayer || [];
   function gtag(){dataLayer.push(arguments);}
   gtag('js', new Date());
-  gtag('config', 'AW-1059777596');
+  gtag('config', 'AW-1059777596', { 'allow_enhanced_conversions': true });
 </script>
 
 <style>
@@ -1416,18 +1416,29 @@
     if (stickySub) stickySub.textContent = "Horario elegido: " + time + " · Cupo 12 bicis";
   }
 
-  function registrarWhatsapp() {
+  function registrarWhatsapp(callback) {
     if (typeof gtag === 'function') {
       gtag('event', 'conversion', {
         'send_to': 'AW-1059777596/0cZ5CPblkpUdELzYq_kD',
-        'transport_type': 'beacon'
+        'transport_type': 'beacon',
+        'event_callback': typeof callback === 'function' ? callback : undefined,
+        'event_timeout': 350
       });
+    } else if (typeof callback === 'function') {
+      callback();
     }
   }
 
   function enviarConversionWhatsApp(url) {
-    registrarWhatsapp();
-    window.open(url, '_blank');
+    var navigated = false;
+    var go = function () {
+      if (navigated) return;
+      navigated = true;
+      window.location.href = url;
+    };
+    setTimeout(go, 350);
+    registrarWhatsapp(go);
+    return false;
   }
 </script>
 </body>
