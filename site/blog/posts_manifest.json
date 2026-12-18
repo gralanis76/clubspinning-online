@@ -2,6 +2,22 @@
   "schema_version": "1.0",
   "posts": [
     {
+      "topic_id": "spin-006",
+      "slug": "spinning-vs-correr-impacto-beneficios",
+      "title": "Spinning vs. correr en asfalto: impacto articular y beneficios reales",
+      "meta_description": "Comparativa objetiva entre spinning indoor y correr en calle: impacto en articulaciones, capacidad aeróbica y continuidad todo el año.",
+      "cluster": "salud_rendimiento",
+      "cluster_nombre": "Salud, Ciencia y Rendimiento",
+      "published_date": "2026-12-18",
+      "modified_date": "2026-12-18",
+      "template_type": "post_video",
+      "reading_minutes": 3,
+      "url_path": "/blog/spinning-vs-correr-impacto-beneficios/",
+      "canonical_url": "https://clubspinning.online/blog/spinning-vs-correr-impacto-beneficios/",
+      "og_image_url": "https://clubspinning.online/blog/assets/spinning-vs-correr-impacto-beneficios-og.jpg",
+      "svg_asset_path": "/blog/assets/spinning-vs-correr-impacto-beneficios.svg"
+    },
+    {
       "topic_id": "spin-010",
       "slug": "poder-del-beat-ritmo-musical-spinning",
       "title": "El poder del beat: cómo el ritmo sincroniza tu pedalada y energía",
