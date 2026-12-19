@@ -224,6 +224,25 @@
     padding: 20px 22px;
     margin: 22px 0 28px;
   }
+  .article-hero {
+    margin: 0 0 24px;
+    border-radius: 18px;
+    overflow: hidden;
+    border: 1px solid var(--border);
+    background: var(--surface);
+    box-shadow: 0 18px 42px rgba(0, 0, 0, 0.35);
+  }
+  .article-hero img { width: 100%; height: auto; display: block; aspect-ratio: 1200 / 630; object-fit: cover; }
+  .card-thumb {
+    display: block;
+    margin: -22px -22px 8px;
+    overflow: hidden;
+    border-radius: 16px 16px 0 0;
+    border-bottom: 1px solid var(--border);
+    background: var(--bg-alt);
+  }
+  .card-thumb img { width: 100%; height: auto; display: block; aspect-ratio: 1200 / 630; object-fit: cover; transition: transform 0.25s ease; }
+  .card:hover .card-thumb img { transform: scale(1.03); }
   .summary-box strong { color: var(--neon); display: block; margin-bottom: 8px; text-transform: uppercase; font-size: 0.85rem; letter-spacing: 0.04em; }
   .action-tip {
     background: rgba(56, 189, 248, 0.08);
@@ -355,6 +374,7 @@
 
   <section class="grid" id="blog-grid" aria-label="Artículos publicados">
     <article class="card" data-cluster="salud_rendimiento">
+  <a class="card-thumb" href="/blog/spinning-vs-correr-impacto-beneficios/" aria-hidden="true" tabindex="-1"><img src="/blog/assets/spinning-vs-correr-impacto-beneficios-og.jpg" alt="" width="1200" height="630" loading="lazy" decoding="async"></a>
   <span class="badge">Salud, Ciencia y Rendimiento</span>
   <h2><a href="/blog/spinning-vs-correr-impacto-beneficios/">Spinning vs. correr en asfalto: impacto articular y beneficios reales</a></h2>
   <p>Comparativa objetiva entre spinning indoor y correr en calle: impacto en articulaciones, capacidad aeróbica y continuidad todo el año.</p>
@@ -363,6 +383,7 @@
     <span>~3 min · <a href="/blog/spinning-vs-correr-impacto-beneficios/">Leer guía →</a></span>
   </div>
 </article><article class="card" data-cluster="musica_mindset_retos">
+  <a class="card-thumb" href="/blog/poder-del-beat-ritmo-musical-spinning/" aria-hidden="true" tabindex="-1"><img src="/blog/assets/poder-del-beat-ritmo-musical-spinning-og.jpg" alt="" width="1200" height="630" loading="lazy" decoding="async"></a>
   <span class="badge">Música, Mindset y Retos de Estudio</span>
   <h2><a href="/blog/poder-del-beat-ritmo-musical-spinning/">El poder del beat: cómo el ritmo sincroniza tu pedalada y energía</a></h2>
   <p>Descubre la ciencia detrás de pedalear al ritmo de la música en spinning: menor percepción de fatiga, enfoque mental y energía grupal.</p>
@@ -371,6 +392,7 @@
     <span>~3 min · <a href="/blog/poder-del-beat-ritmo-musical-spinning/">Leer guía →</a></span>
   </div>
 </article><article class="card" data-cluster="salud_rendimiento">
+  <a class="card-thumb" href="/blog/recuperacion-post-rodada-frecuencia-semanal/" aria-hidden="true" tabindex="-1"><img src="/blog/assets/recuperacion-post-rodada-frecuencia-semanal-og.jpg" alt="" width="1200" height="630" loading="lazy" decoding="async"></a>
   <span class="badge">Salud, Ciencia y Rendimiento</span>
   <h2><a href="/blog/recuperacion-post-rodada-frecuencia-semanal/">Recuperación post-rodada: hidratación, estiramientos y frecuencia ideal semanal</a></h2>
   <p>Cuántas veces a la semana hacer spinning y qué hábitos de recuperación aceleran tus resultados sin fatiga muscular.</p>
@@ -379,14 +401,16 @@
     <span>~3 min · <a href="/blog/recuperacion-post-rodada-frecuencia-semanal/">Leer guía →</a></span>
   </div>
 </article><article class="card" data-cluster="guia_local_comunidad">
+  <a class="card-thumb" href="/blog/un-dia-dentro-club-spinning-cumbres/" aria-hidden="true" tabindex="-1"><img src="/blog/assets/un-dia-dentro-club-spinning-cumbres-og.jpg" alt="" width="1200" height="630" loading="lazy" decoding="async"></a>
   <span class="badge">Guía Local y Comunidad Presencial</span>
   <h2><a href="/blog/un-dia-dentro-club-spinning-cumbres/">Un día dentro de Club Spinning: llegada, ajuste, rodada y comunidad</a></h2>
-  <p>Recorre paso a paso cómo se vive una sesión presencial de 40 minutos en Club Spinning Cumbres desde que llegas hasta que sales.</p>
+  <p>Descubre paso a paso cómo se vive una clase presencial de 40 min en Plaza Kune, Cumbres: ajuste 1 a 1, música y 1ra clase muestra GRATIS ($0 inscripción).</p>
   <div class="card-meta">
     <span>2026-12-12</span>
     <span>~3 min · <a href="/blog/un-dia-dentro-club-spinning-cumbres/">Leer guía →</a></span>
   </div>
 </article><article class="card" data-cluster="guia_local_comunidad">
+  <a class="card-thumb" href="/blog/como-elegir-estudio-presencial-indoor-cycling/" aria-hidden="true" tabindex="-1"><img src="/blog/assets/como-elegir-estudio-presencial-indoor-cycling-og.jpg" alt="" width="1200" height="630" loading="lazy" decoding="async"></a>
   <span class="badge">Guía Local y Comunidad Presencial</span>
   <h2><a href="/blog/como-elegir-estudio-presencial-indoor-cycling/">Cómo elegir estudio presencial de indoor cycling cerca de tu casa</a></h2>
   <p>5 criterios clave para elegir un buen estudio de spinning presencial: mantenimiento de bicis, guía técnica, acústica y cercanía local.</p>
@@ -395,22 +419,25 @@
     <span>~3 min · <a href="/blog/como-elegir-estudio-presencial-indoor-cycling/">Leer guía →</a></span>
   </div>
 </article><article class="card" data-cluster="guia_local_comunidad">
+  <a class="card-thumb" href="/blog/clases-spinning-cumbres-monterrey-horarios/" aria-hidden="true" tabindex="-1"><img src="/blog/assets/clases-spinning-cumbres-monterrey-horarios-og.jpg" alt="" width="1200" height="630" loading="lazy" decoding="async"></a>
   <span class="badge">Guía Local y Comunidad Presencial</span>
   <h2><a href="/blog/clases-spinning-cumbres-monterrey-horarios/">Clases de spinning en Cumbres (Plaza Kune) Monterrey: horarios, bici de prueba y qué esperar</a></h2>
-  <p>Conoce los horarios, ubicación en Plaza Kune, Local 208-A, bicis aptas para cualquier tenis y cómo apartar tu clase muestra gratis en Cumbres.</p>
+  <p>7 turnos Lun–Vie (6–9 AM y 6–8 PM) en Plaza Kune, Local 208-A frente a Patio Lincoln. 12 bicis boutique, cualquier tenis deportivo y 1ra clase GRATIS.</p>
   <div class="card-meta">
     <span>2026-12-12</span>
     <span>~3 min · <a href="/blog/clases-spinning-cumbres-monterrey-horarios/">Leer guía →</a></span>
   </div>
 </article><article class="card" data-cluster="salud_rendimiento">
+  <a class="card-thumb" href="/blog/zonas-frecuencia-cardiaca-spinning-vo2/" aria-hidden="true" tabindex="-1"><img src="/blog/assets/zonas-frecuencia-cardiaca-spinning-vo2-og.jpg" alt="" width="1200" height="630" loading="lazy" decoding="async"></a>
   <span class="badge">Salud, Ciencia y Rendimiento</span>
   <h2><a href="/blog/zonas-frecuencia-cardiaca-spinning-vo2/">Zonas de frecuencia cardíaca en spinning: quema grasa y mejora tu VO2 máx</a></h2>
-  <p>Descubre cómo alternar zonas 2, 3 y 4 en una clase de spinning de 40 minutos para mejorar tu resistencia y capacidad cardiovascular.</p>
+  <p>Mapa visual de zonas cardíacas Z1–Z5 en una rodada de 40 min: quema grasa en Z2 y dispara tu VO2 máx en Z4. Prueba tu 1ra clase gratis en Cumbres.</p>
   <div class="card-meta">
     <span>2026-12-07</span>
     <span>~3 min · <a href="/blog/zonas-frecuencia-cardiaca-spinning-vo2/">Leer guía →</a></span>
   </div>
 </article><article class="card" data-cluster="principiantes_tecnica">
+  <a class="card-thumb" href="/blog/que-llevar-primera-rodada-45-minutos/" aria-hidden="true" tabindex="-1"><img src="/blog/assets/que-llevar-primera-rodada-45-minutos-og.jpg" alt="" width="1200" height="630" loading="lazy" decoding="async"></a>
   <span class="badge">Principiantes y Técnica</span>
   <h2><a href="/blog/que-llevar-primera-rodada-45-minutos/">Qué llevar y cómo preparar tu primera rodada de 40 minutos sin nervios</a></h2>
   <p>Guía práctica para tu primera clase de spinning de 40 minutos: ropa ideal, hidratación, llegada 15 min antes y clase muestra en Cumbres (Plaza Kune).</p>
@@ -419,17 +446,19 @@
     <span>~4 min · <a href="/blog/que-llevar-primera-rodada-45-minutos/">Leer guía →</a></span>
   </div>
 </article><article class="card" data-cluster="principiantes_tecnica">
+  <a class="card-thumb" href="/blog/cadencia-vs-resistencia-proteger-rodillas/" aria-hidden="true" tabindex="-1"><img src="/blog/assets/cadencia-vs-resistencia-proteger-rodillas-og.jpg" alt="" width="1200" height="630" loading="lazy" decoding="async"></a>
   <span class="badge">Principiantes y Técnica</span>
   <h2><a href="/blog/cadencia-vs-resistencia-proteger-rodillas/">Cadencia vs. resistencia: domina el botón rojo sin sobrecargar rodillas</a></h2>
-  <p>Entiende la relación entre RPM y resistencia en spinning para pedalear con potencia, proteger tus rodillas y aprovechar cada clase.</p>
+  <p>Domina el equilibrio entre RPM (80–100) y perilla de resistencia para proteger tus rodillas y quemar más calorías en 40 min. Guía práctica + infografía.</p>
   <div class="card-meta">
     <span>2026-12-06</span>
     <span>~3 min · <a href="/blog/cadencia-vs-resistencia-proteger-rodillas/">Leer guía →</a></span>
   </div>
 </article><article class="card" data-cluster="principiantes_tecnica">
+  <a class="card-thumb" href="/blog/ajuste-bici-primera-clase-spinning/" aria-hidden="true" tabindex="-1"><img src="/blog/assets/ajuste-bici-primera-clase-spinning-og.jpg" alt="" width="1200" height="630" loading="lazy" decoding="async"></a>
   <span class="badge">Principiantes y Técnica</span>
   <h2><a href="/blog/ajuste-bici-primera-clase-spinning/">Cómo ajustar tu bicicleta de spinning en 4 pasos antes de tu primera clase</a></h2>
-  <p>Aprende a ajustar altura del asiento, distancia al manubrio y pedales antes de tu primera clase de spinning en Club Spinning Cumbres.</p>
+  <p>Guía visual + infografía en 4 pasos para ajustar asiento, manubrio y pedales sin dolor de rodillas. 1ra clase muestra GRATIS en Cumbres (Plaza Kune).</p>
   <div class="card-meta">
     <span>2026-12-06</span>
     <span>~4 min · <a href="/blog/ajuste-bici-primera-clase-spinning/">Leer guía →</a></span>
