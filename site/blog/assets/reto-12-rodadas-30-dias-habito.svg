@@ -1,0 +1,108 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1080 1350" width="1080" height="1350" role="img" aria-label="Ruta del Reto: 12 Rodadas en 30 Días">
+  <defs>
+    <linearGradient id="bgGrad" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#060911"/>
+      <stop offset="55%" stop-color="#0d1729"/>
+      <stop offset="100%" stop-color="#11223a"/>
+    </linearGradient>
+    <radialGradient id="glowTop" cx="14%" cy="10%" r="48%">
+      <stop offset="0%" stop-color="#a3e635" stop-opacity="0.26"/>
+      <stop offset="100%" stop-color="#a3e635" stop-opacity="0"/>
+    </radialGradient>
+    <radialGradient id="glowBot" cx="88%" cy="88%" r="48%">
+      <stop offset="0%" stop-color="#38bdf8" stop-opacity="0.24"/>
+      <stop offset="100%" stop-color="#38bdf8" stop-opacity="0"/>
+    </radialGradient>
+    <linearGradient id="accentGrad" x1="0%" y1="0%" x2="100%" y2="0%">
+      <stop offset="0%" stop-color="#a3e635"/>
+      <stop offset="100%" stop-color="#10b981"/>
+    </linearGradient>
+    <linearGradient id="cyanGrad" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#38bdf8"/>
+      <stop offset="100%" stop-color="#818cf8"/>
+    </linearGradient>
+    <pattern id="dotGrid" width="32" height="32" patternUnits="userSpaceOnUse">
+      <circle cx="2" cy="2" r="1.4" fill="#ffffff" fill-opacity="0.07"/>
+    </pattern>
+  </defs>
+
+  <!-- Fondo atmosférico con patrón y aros cinéticos -->
+  <rect width="1080" height="1350" fill="url(#bgGrad)"/>
+  <rect width="1080" height="1350" fill="url(#glowTop)"/>
+  <rect width="1080" height="1350" fill="url(#glowBot)"/>
+  <rect width="1080" height="1350" fill="url(#dotGrid)"/>
+  <circle cx="1010" cy="110" r="240" fill="none" stroke="#a3e635" stroke-opacity="0.14" stroke-width="2"/>
+  <circle cx="1010" cy="110" r="190" fill="none" stroke="#38bdf8" stroke-opacity="0.14" stroke-width="1.5" stroke-dasharray="8 8"/>
+
+  <!-- Encabezado y marca -->
+  <rect x="56" y="48" width="520" height="44" rx="22" fill="#132238" stroke="#a3e635" stroke-opacity="0.4" stroke-width="1.5"/>
+  <circle cx="82" cy="70" r="6" fill="#a3e635"/>
+  <text x="100" y="77" fill="#a3e635" font-family="Bahnschrift, Segoe UI, Arial, sans-serif" font-size="19" font-weight="700" letter-spacing="1.2">Club Spinning Cumbres · Cumbres (Plaza Kune)</text>
+
+  <rect x="744" y="48" width="280" height="44" rx="22" fill="#0d1829" stroke="#38bdf8" stroke-opacity="0.35" stroke-width="1.5"/>
+  <text x="884" y="77" text-anchor="middle" fill="#38bdf8" font-family="Consolas, monospace" font-size="17" font-weight="700">12 BICIS · 40 MIN · $0 INSC.</text>
+
+  <rect x="56" y="118" width="124" height="8" rx="4" fill="url(#accentGrad)"/>
+  <text x="56" y="182" fill="#f8fafc" font-family="Bahnschrift, Segoe UI, Arial, sans-serif" font-size="44" font-weight="800">Ruta del Reto: 12 Rodadas en 30 Días</text>
+  <text x="56" y="226" fill="#cbd5e1" font-family="Segoe UI, Arial, sans-serif" font-size="24" font-weight="500">3 sesiones de 40 min/semana = hábito sostenible</text>
+
+  <!-- Cinta métrica destacada -->
+  <rect x="56" y="262" width="968" height="86" rx="20" fill="#111d32" stroke="#a3e635" stroke-opacity="0.38" stroke-width="2"/>
+  <rect x="56" y="262" width="10" height="86" rx="5" fill="url(#accentGrad)"/>
+  <text x="88" y="294" fill="#a3e635" font-family="Consolas, monospace" font-size="15" font-weight="700" letter-spacing="1.5">DATO CLAVE EN SALA</text>
+  <text x="88" y="328" fill="#ffffff" font-family="Bahnschrift, Segoe UI, Arial, sans-serif" font-size="25" font-weight="700">12 clases/mes = 9 horas reales de salud cardiovascular</text>
+
+  <!-- Paso 01 -->
+  <rect x="56" y="378" width="968" height="174" rx="24" fill="#0f1a2d" stroke="#a3e635" stroke-opacity="0.28" stroke-width="1.8"/>
+  <rect x="56" y="378" width="8" height="174" rx="4" fill="url(#accentGrad)"/>
+  <rect x="88" y="421" width="88" height="88" rx="22" fill="url(#accentGrad)"/>
+  <text x="132" y="476" text-anchor="middle" fill="#04130b" font-family="Bahnschrift, Segoe UI, sans-serif" font-size="36" font-weight="900">01</text>
+  <text x="204" y="438" fill="#ffffff" font-family="Bahnschrift, Segoe UI, sans-serif" font-size="30" font-weight="800">Semana 1 (Rodadas 1–3)</text>
+  <text x="204" y="482" fill="#cbd5e1" font-family="Segoe UI, Arial, sans-serif" font-size="23">Aprende ajuste de bici, conoce coaches y establece tus 3</text>
+  <text x="204" y="514" fill="#cbd5e1" font-family="Segoe UI, Arial, sans-serif" font-size="23">horarios fijos.</text>
+  <circle cx="964" cy="465" r="26" fill="#a3e635" fill-opacity="0.14"/>
+  <circle cx="964" cy="465" r="10" fill="none" stroke="#a3e635" stroke-width="3"/>
+  <circle cx="964" cy="465" r="3.5" fill="#a3e635"/>
+
+  <!-- Paso 02 -->
+  <rect x="56" y="572" width="968" height="174" rx="24" fill="#0f1a2d" stroke="#38bdf8" stroke-opacity="0.30" stroke-width="1.8"/>
+  <rect x="56" y="572" width="8" height="174" rx="4" fill="url(#cyanGrad)"/>
+  <rect x="88" y="615" width="88" height="88" rx="22" fill="url(#cyanGrad)"/>
+  <text x="132" y="670" text-anchor="middle" fill="#041320" font-family="Bahnschrift, Segoe UI, sans-serif" font-size="36" font-weight="900">02</text>
+  <text x="204" y="632" fill="#ffffff" font-family="Bahnschrift, Segoe UI, sans-serif" font-size="30" font-weight="800">Semana 2 (Rodadas 4–6)</text>
+  <text x="204" y="676" fill="#cbd5e1" font-family="Segoe UI, Arial, sans-serif" font-size="23">Domina tu respiración y el control básico de cadencia sin</text>
+  <text x="204" y="708" fill="#cbd5e1" font-family="Segoe UI, Arial, sans-serif" font-size="23">rebotes.</text>
+  <circle cx="964" cy="659" r="26" fill="#38bdf8" fill-opacity="0.14"/>
+  <path d="M966 645 L954 661 H963 L962 674 L974 657 H965 Z" fill="#38bdf8"/>
+
+  <!-- Paso 03 -->
+  <rect x="56" y="766" width="968" height="174" rx="24" fill="#0f1a2d" stroke="#a3e635" stroke-opacity="0.28" stroke-width="1.8"/>
+  <rect x="56" y="766" width="8" height="174" rx="4" fill="url(#accentGrad)"/>
+  <rect x="88" y="809" width="88" height="88" rx="22" fill="url(#accentGrad)"/>
+  <text x="132" y="864" text-anchor="middle" fill="#04130b" font-family="Bahnschrift, Segoe UI, sans-serif" font-size="36" font-weight="900">03</text>
+  <text x="204" y="826" fill="#ffffff" font-family="Bahnschrift, Segoe UI, sans-serif" font-size="30" font-weight="800">Semana 3 (Rodadas 7–9)</text>
+  <text x="204" y="870" fill="#cbd5e1" font-family="Segoe UI, Arial, sans-serif" font-size="23">Suma 1/4 de giro extra en montañas; nota cómo recuperas</text>
+  <text x="204" y="902" fill="#cbd5e1" font-family="Segoe UI, Arial, sans-serif" font-size="23">más rápido.</text>
+  <circle cx="964" cy="853" r="26" fill="#a3e635" fill-opacity="0.14"/>
+  <path d="M954 854 L961 861 L975 846" fill="none" stroke="#a3e635" stroke-width="3.5" stroke-linecap="round" stroke-linejoin="round"/>
+
+  <!-- Paso 04 -->
+  <rect x="56" y="960" width="968" height="174" rx="24" fill="#0f1a2d" stroke="#38bdf8" stroke-opacity="0.30" stroke-width="1.8"/>
+  <rect x="56" y="960" width="8" height="174" rx="4" fill="url(#cyanGrad)"/>
+  <rect x="88" y="1003" width="88" height="88" rx="22" fill="url(#cyanGrad)"/>
+  <text x="132" y="1058" text-anchor="middle" fill="#041320" font-family="Bahnschrift, Segoe UI, sans-serif" font-size="36" font-weight="900">04</text>
+  <text x="204" y="1020" fill="#ffffff" font-family="Bahnschrift, Segoe UI, sans-serif" font-size="30" font-weight="800">Semana 4 (Rodadas 10–12)</text>
+  <text x="204" y="1064" fill="#cbd5e1" font-family="Segoe UI, Arial, sans-serif" font-size="23">Cierra tus 12 clases, invita a una dupla y consolida tu</text>
+  <text x="204" y="1096" fill="#cbd5e1" font-family="Segoe UI, Arial, sans-serif" font-size="23">hábito.</text>
+  <circle cx="964" cy="1047" r="26" fill="#38bdf8" fill-opacity="0.14"/>
+  <circle cx="964" cy="1047" r="11" fill="none" stroke="#38bdf8" stroke-width="2.8"/>
+  <path d="M964 1041 V1047 L969 1050" fill="none" stroke="#38bdf8" stroke-width="2.6" stroke-linecap="round"/>
+
+  <!-- Banner CTA inferior -->
+  <rect x="56" y="1166" width="968" height="134" rx="24" fill="#111d32" stroke="#a3e635" stroke-opacity="0.45" stroke-width="2"/>
+  <text x="86" y="1212" fill="#a3e635" font-family="Bahnschrift, Segoe UI, sans-serif" font-size="24" font-weight="800">1RA CLASE MUESTRA GRATIS · Lun–Vie Mañanas 6, 7, 8 y 9 AM | Tardes 6, 7 y 8 PM (40 min)</text>
+  <text x="86" y="1250" fill="#e2e8f0" font-family="Segoe UI, Arial, sans-serif" font-size="21" font-weight="600">Plaza Kune, Local 208-A (frente a Patio Lincoln) · @clubspinning_</text>
+  <text x="86" y="1282" fill="#94a3b8" font-family="Consolas, monospace" font-size="18">Reserva en línea: https://clubspinning.online/#horarios</text>
+  <rect x="814" y="1202" width="184" height="60" rx="30" fill="url(#accentGrad)"/>
+  <text x="906" y="1240" text-anchor="middle" fill="#04130b" font-family="Bahnschrift, Segoe UI, sans-serif" font-size="23" font-weight="900">DM: PRUEBA</text>
+</svg>

@@ -2,6 +2,22 @@
   "schema_version": "1.0",
   "posts": [
     {
+      "topic_id": "spin-011",
+      "slug": "reto-12-rodadas-30-dias-habito",
+      "title": "Reto 12 rodadas en 30 días: plan realista para crear el hábito",
+      "meta_description": "Completa 12 clases de spinning en 30 días (3 por semana) con este plan sostenible para transformar tu energía y condición física.",
+      "cluster": "musica_mindset_retos",
+      "cluster_nombre": "Música, Mindset y Retos de Estudio",
+      "published_date": "2026-12-21",
+      "modified_date": "2026-12-21",
+      "template_type": "articulo_educativo",
+      "reading_minutes": 3,
+      "url_path": "/blog/reto-12-rodadas-30-dias-habito/",
+      "canonical_url": "https://clubspinning.online/blog/reto-12-rodadas-30-dias-habito/",
+      "og_image_url": "https://clubspinning.online/blog/assets/reto-12-rodadas-30-dias-habito-og.jpg",
+      "svg_asset_path": "/blog/assets/reto-12-rodadas-30-dias-habito.svg"
+    },
+    {
       "topic_id": "spin-006",
       "slug": "spinning-vs-correr-impacto-beneficios",
       "title": "Spinning vs. correr en asfalto: impacto articular y beneficios reales",
