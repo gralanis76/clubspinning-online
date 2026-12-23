@@ -2,6 +2,22 @@
   "schema_version": "1.0",
   "posts": [
     {
+      "topic_id": "spin-012",
+      "slug": "rodadas-tematicas-dupla-cumbres",
+      "title": "Rodadas temáticas en dupla de lunes a viernes: invita a tu pareja o amigo",
+      "meta_description": "Entrenar en pareja o con amigos aumenta la adherencia. Conoce nuestras rodadas temáticas de lunes a viernes en Club Spinning Cumbres.",
+      "cluster": "musica_mindset_retos",
+      "cluster_nombre": "Música, Mindset y Retos de Estudio",
+      "published_date": "2026-12-23",
+      "modified_date": "2026-12-23",
+      "template_type": "post_infografia",
+      "reading_minutes": 3,
+      "url_path": "/blog/rodadas-tematicas-dupla-cumbres/",
+      "canonical_url": "https://clubspinning.online/blog/rodadas-tematicas-dupla-cumbres/",
+      "og_image_url": "https://clubspinning.online/blog/assets/rodadas-tematicas-dupla-cumbres-og.jpg",
+      "svg_asset_path": "/blog/assets/rodadas-tematicas-dupla-cumbres.svg"
+    },
+    {
       "topic_id": "spin-011",
       "slug": "reto-12-rodadas-30-dias-habito",
       "title": "Reto 12 rodadas en 30 días: plan realista para crear el hábito",
